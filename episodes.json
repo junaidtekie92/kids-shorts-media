@@ -1019,5 +1019,328 @@
     "moons"
    ]
   }
+ },
+ {
+  "id": "e033",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f433",
+  "n": 4,
+  "title": "Let's Count Whales!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 whales!",
+  "yt": {
+   "title": "Count to 4 with Whales! 🐳 Counting for Kids",
+   "description": "Let's count whales from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "whales"
+   ]
+  }
+ },
+ {
+  "id": "e034",
+  "type": "cards",
+  "theme": "night",
+  "title": "Space!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "A big, hot star"
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "We see it at night"
+   },
+   {
+    "big": "Star",
+    "icon": "2b50",
+    "sub": "Twinkle, twinkle!"
+   },
+   {
+    "big": "Earth",
+    "icon": "1f30d",
+    "sub": "Our home"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You learned<br>about space!",
+  "yt": {
+   "title": "Sun, Moon, Star, Earth! ☀️🌙⭐🌍 Space for Kids",
+   "description": "Learn about space: the Sun, the Moon, the stars and our home, planet Earth.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "space for kids",
+    "sun",
+    "moon",
+    "earth",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e035",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f36a",
+  "n": 8,
+  "title": "Let's Count Cookies!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>8 cookies!",
+  "yt": {
+   "title": "Count to 8 with Cookies! 🍪 Counting for Kids",
+   "description": "Let's count cookies from 1 to 8! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 8",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "cookies"
+   ]
+  }
+ },
+ {
+  "id": "e036",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Fun Toys!",
+  "items": [
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Soft and cuddly"
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "Kick the ball!"
+   },
+   {
+    "big": "Puzzle",
+    "icon": "1f9e9",
+    "sub": "Fit the pieces"
+   },
+   {
+    "big": "Crayon",
+    "icon": "1f58d",
+    "sub": "Draw a picture"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met<br>fun toys!",
+  "yt": {
+   "title": "Teddy, Ball, Puzzle, Crayon! 🧸⚽🧩🖍️ Toys for Kids",
+   "description": "Let's play! Meet a teddy bear, a ball, a puzzle and a crayon.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "toys for kids",
+    "toy names",
+    "learn words",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e037",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Our Pets!",
+  "items": [
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "sub": "Loves to play"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "sub": "Purr, purr"
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "sub": "Hop, hop!"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Swims in water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met<br>our pets!",
+  "yt": {
+   "title": "Dog, Cat, Rabbit, Fish! 🐶🐱🐰🐟 Pets for Kids",
+   "description": "Meet some pets: a dog, a cat, a rabbit and a fish.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "pets for kids",
+    "animals for kids",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e038",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f989",
+  "n": 5,
+  "title": "Let's Count Owls!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 owls!",
+  "yt": {
+   "title": "Count to 5 with Owls! 🦉 Counting for Kids",
+   "description": "Let's count owls from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "owls"
+   ]
+  }
+ },
+ {
+  "id": "e039",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Reptiles!",
+  "items": [
+   {
+    "big": "Crocodile",
+    "icon": "1f40a",
+    "sub": "Big, snappy jaws"
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "sub": "No legs at all"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "Carries its shell"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met<br>reptiles!",
+  "yt": {
+   "title": "Crocodile, Snake, Turtle! 🐊🐍🐢 Reptiles for Kids",
+   "description": "Meet three reptiles: the crocodile, the snake and the turtle.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "reptiles for kids",
+    "animals for kids",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e040",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f333",
+  "n": 7,
+  "title": "Let's Count Trees!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 trees!",
+  "yt": {
+   "title": "Count to 7 with Trees! 🌳 Counting for Kids",
+   "description": "Let's count trees from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "trees"
+   ]
+  }
+ },
+ {
+  "id": "e041",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Animals That Fly!",
+  "items": [
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Flies at night"
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "sub": "Bright feathers"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "Buzz, buzz!"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "Pretty wings"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met animals<br>that fly!",
+  "yt": {
+   "title": "Owl, Parrot, Bee, Butterfly! 🦉🦜🐝🦋 Animals for Kids",
+   "description": "Meet animals that fly: the owl, the parrot, the bee and the butterfly.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals that fly",
+    "animals for kids",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e042",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Birthday Party!",
+  "items": [
+   {
+    "big": "Cake",
+    "icon": "1f382",
+    "sub": "Make a wish!"
+   },
+   {
+    "big": "Balloon",
+    "icon": "1f388",
+    "sub": "Up, up, up!"
+   },
+   {
+    "big": "Present",
+    "icon": "1f381",
+    "sub": "What is inside?"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "Happy<br>Birthday!",
+  "yt": {
+   "title": "Cake, Balloon, Present! 🎂🎈🎁 Birthday Words for Kids",
+   "description": "It's party time! Learn birthday words: cake, balloon and present.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "birthday for kids",
+    "learn words",
+    "party",
+    "preschool"
+   ]
+  }
  }
 ]
