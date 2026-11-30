@@ -1342,5 +1342,298 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e043",
+  "type": "count",
+  "theme": "candy",
+  "icon": "2764",
+  "n": 6,
+  "title": "Let's Count Hearts!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 hearts!",
+  "yt": {
+   "title": "Count to 6 with Hearts! ❤️ Counting for Kids",
+   "description": "Let's count hearts from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "hearts"
+   ]
+  }
+ },
+ {
+  "id": "e044",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Bugs and Butterflies!",
+  "items": [
+   {
+    "big": "Caterpillar",
+    "icon": "1f41b",
+    "sub": "Crawls on leaves"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "Was a caterpillar!"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "Makes honey"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met<br>little bugs!",
+  "yt": {
+   "title": "Caterpillar, Butterfly, Bee! 🐛🦋🐝 Little Creatures for Kids",
+   "description": "Meet little creatures: the caterpillar, the butterfly and the bee. A caterpillar grows up to be a butterfly!\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bugs for kids",
+    "caterpillar",
+    "butterfly",
+    "animals for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e045",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f965",
+  "n": 4,
+  "title": "Let's Count Coconuts!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 coconuts!",
+  "yt": {
+   "title": "Count to 4 with Coconuts! 🥥 Counting for Kids",
+   "description": "Let's count coconuts from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "coconuts"
+   ]
+  }
+ },
+ {
+  "id": "e046",
+  "type": "cards",
+  "theme": "night",
+  "title": "Big and Small!",
+  "items": [
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Big and furry"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Small and quick"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f434",
+    "sub": "Runs very fast"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You met<br>new animals!",
+  "yt": {
+   "title": "Bear, Mouse, Horse! 🐻🐭🐴 Animals for Kids",
+   "description": "Meet three animals: the big bear, the small mouse and the fast horse.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "learn animals",
+    "bear",
+    "mouse",
+    "horse",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e047",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f3b5",
+  "n": 5,
+  "title": "Let's Count Music Notes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 music notes!",
+  "yt": {
+   "title": "Count to 5 with Music Notes! 🎵 Counting for Kids",
+   "description": "Let's count music notes from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "music"
+   ]
+  }
+ },
+ {
+  "id": "e048",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Look Up!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "Warm and bright"
+   },
+   {
+    "big": "Rainbow",
+    "icon": "1f308",
+    "sub": "Comes after rain"
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "sub": "Bright feathers"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You looked<br>up high!",
+  "yt": {
+   "title": "Sun, Rainbow, Parrot! ☀️🌈🦜 Look Up for Kids",
+   "description": "Look up in the sky! See the warm sun, a rainbow after the rain and a bright parrot.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "sky for kids",
+    "rainbow",
+    "learn words",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e049",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f451",
+  "n": 3,
+  "title": "Let's Count Crowns!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 crowns!",
+  "yt": {
+   "title": "Count to 3 with Crowns! 👑 Counting for Kids",
+   "description": "Let's count crowns from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "crowns"
+   ]
+  }
+ },
+ {
+  "id": "e050",
+  "type": "cards",
+  "theme": "sky",
+  "title": "At Home!",
+  "items": [
+   {
+    "big": "House",
+    "icon": "1f3e0",
+    "sub": "Where we live"
+   },
+   {
+    "big": "Books",
+    "icon": "1f4da",
+    "sub": "Read a story"
+   },
+   {
+    "big": "Key",
+    "icon": "1f511",
+    "sub": "Opens the door"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>home words!",
+  "yt": {
+   "title": "House, Books, Key! 🏠📚🔑 Home Words for Kids",
+   "description": "Learn home words: the house is where we live, books are for stories, a key opens the door.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "home words",
+    "learn words",
+    "vocabulary for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e051",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f3c0",
+  "n": 8,
+  "title": "Let's Count Basketballs!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>8 basketballs!",
+  "yt": {
+   "title": "Count to 8 with Basketballs! 🏀 Counting for Kids",
+   "description": "Let's count basketballs from 1 to 8! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 8",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "basketball"
+   ]
+  }
+ },
+ {
+  "id": "e052",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Yummy Snacks!",
+  "items": [
+   {
+    "big": "Croissant",
+    "icon": "1f950",
+    "sub": "Soft and flaky"
+   },
+   {
+    "big": "Grapes",
+    "icon": "1f347",
+    "sub": "Grow in bunches"
+   },
+   {
+    "big": "Coconut",
+    "icon": "1f965",
+    "sub": "Hard on the outside"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>yummy snacks!",
+  "yt": {
+   "title": "Croissant, Grapes, Coconut! 🥐🍇🥥 Food Words for Kids",
+   "description": "Learn food words: a soft croissant, grapes that grow in bunches and a coconut that is hard on the outside.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "food for kids",
+    "learn words",
+    "fruits",
+    "preschool"
+   ]
+  }
  }
 ]
