@@ -1925,5 +1925,298 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e063",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Fruit Colours!",
+  "items": [
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "sub": "This apple is red",
+    "color": "#e63946"
+   },
+   {
+    "big": "Banana",
+    "icon": "1f34c",
+    "sub": "A banana is yellow",
+    "color": "#f4b400"
+   },
+   {
+    "big": "Orange",
+    "icon": "1f34a",
+    "sub": "An orange is orange",
+    "color": "#f3820f"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>fruit colours!",
+  "yt": {
+   "title": "Apple, Banana, Orange! 🍎🍌🍊 Fruit Colours for Kids",
+   "description": "Learn fruit colours: this apple is red, a banana is yellow, and an orange is orange.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "fruit colours",
+    "learn colours",
+    "fruits for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e064",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f349",
+  "n": 5,
+  "title": "Let's Count Watermelons!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 watermelons!",
+  "yt": {
+   "title": "Count to 5 with Watermelons! 🍉 Counting for Kids",
+   "description": "Let's count watermelons from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "watermelon"
+   ]
+  }
+ },
+ {
+  "id": "e065",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Big and Small!",
+  "items": [
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "So big!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "So small!"
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "sub": "Even bigger!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>big and small!",
+  "yt": {
+   "title": "Elephant, Mouse, Whale! 🐘🐭🐳 Big and Small for Kids",
+   "description": "Learn big and small: an elephant is big, a mouse is small, and a whale is even bigger than an elephant!\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "big and small",
+    "opposites for kids",
+    "animals for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e066",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f431",
+  "n": 7,
+  "title": "Let's Count Cats!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 cats!",
+  "yt": {
+   "title": "Count to 7 with Cats! 🐱 Counting for Kids",
+   "description": "Let's count cats from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "cat"
+   ]
+  }
+ },
+ {
+  "id": "e067",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Thank You, Animals!",
+  "items": [
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "sub": "Gives us eggs"
+   },
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "sub": "Gives us milk"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "Makes honey"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>helpful animals!",
+  "yt": {
+   "title": "Chicken, Cow, Bee! 🐔🐮🐝 Helpful Animals for Kids",
+   "description": "Learn about helpful animals: a chicken gives us eggs, a cow gives us milk, and a bee makes honey.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "farm animals",
+    "learn words",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e068",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f95a",
+  "n": 6,
+  "title": "Let's Count Eggs!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 eggs!",
+  "yt": {
+   "title": "Count to 6 with Eggs! 🥚 Counting for Kids",
+   "description": "Let's count eggs from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "egg"
+   ]
+  }
+ },
+ {
+  "id": "e069",
+  "type": "cards",
+  "theme": "beach",
+  "title": "At the Beach!",
+  "items": [
+   {
+    "big": "Boat",
+    "icon": "26f5",
+    "sub": "Floats on water"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Lives in the sea"
+   },
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "Keeps us warm"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>beach words!",
+  "yt": {
+   "title": "Boat, Fish, Sun! ⛵🐟☀️ Beach Words for Kids",
+   "description": "Learn beach words: a boat floats on water, a fish lives in the sea, and the sun keeps us warm.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "beach for kids",
+    "learn words",
+    "summer words",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e070",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f68c",
+  "n": 3,
+  "title": "Let's Count Buses!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 buses!",
+  "yt": {
+   "title": "Count to 3 with Buses! 🚌 Counting for Kids",
+   "description": "Let's count buses from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "bus"
+   ]
+  }
+ },
+ {
+  "id": "e071",
+  "type": "cards",
+  "theme": "night",
+  "title": "Big Cats, Little Cats!",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "Says roar!"
+   },
+   {
+    "big": "Tiger",
+    "icon": "1f42f",
+    "sub": "Has stripes"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "sub": "Says meow!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>the cat family!",
+  "yt": {
+   "title": "Lion, Tiger, Cat! 🦁🐯🐱 Cat Family for Kids",
+   "description": "Meet the cat family: a lion says roar, a tiger has stripes, and a little cat says meow.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "cat family",
+    "animal sounds",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e072",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f34d",
+  "n": 4,
+  "title": "Let's Count Pineapples!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 pineapples!",
+  "yt": {
+   "title": "Count to 4 with Pineapples! 🍍 Counting for Kids",
+   "description": "Let's count pineapples from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "pineapple"
+   ]
+  }
  }
 ]
