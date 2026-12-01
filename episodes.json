@@ -1635,5 +1635,295 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e053",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f427",
+  "n": 6,
+  "title": "Let's Count Penguins!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 penguins!",
+  "yt": {
+   "title": "Count to 6 with Penguins! 🐧 Counting for Kids",
+   "description": "Let's count penguins from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "penguin"
+   ]
+  }
+ },
+ {
+  "id": "e054",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Farm Animals!",
+  "items": [
+   {
+    "big": "Horse",
+    "icon": "1f434",
+    "sub": "Says neigh"
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "sub": "Lays eggs"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "Has soft wool"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>farm animals!",
+  "yt": {
+   "title": "Horse, Chicken, Sheep! 🐴🐔🐑 Farm Animals for Kids",
+   "description": "Learn farm animals: a horse says neigh, a chicken lays eggs and a sheep has soft wool.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "farm animals",
+    "animals for kids",
+    "learn words",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e055",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f366",
+  "n": 7,
+  "title": "Let's Count Ice Creams!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 ice creams!",
+  "yt": {
+   "title": "Count to 7 with Ice Creams! 🍦 Counting for Kids",
+   "description": "Let's count ice creams from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "ice cream"
+   ]
+  }
+ },
+ {
+  "id": "e056",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Fun Outside!",
+  "items": [
+   {
+    "big": "Bike",
+    "icon": "1f6b2",
+    "sub": "Pedal and ride"
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "Kick it!"
+   },
+   {
+    "big": "Boat",
+    "icon": "26f5",
+    "sub": "Sails on water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>outside fun!",
+  "yt": {
+   "title": "Bike, Ball, Boat! 🚲⚽⛵ Outdoor Words for Kids",
+   "description": "Learn outdoor words: pedal and ride a bike, kick a ball, and a boat sails on water.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "outdoor play",
+    "learn words",
+    "vocabulary for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e057",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f41d",
+  "n": 5,
+  "title": "Let's Count Bees!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 bees!",
+  "yt": {
+   "title": "Count to 5 with Bees! 🐝 Counting for Kids",
+   "description": "Let's count bees from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "bee"
+   ]
+  }
+ },
+ {
+  "id": "e058",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Sweet Treats!",
+  "items": [
+   {
+    "big": "Cake",
+    "icon": "1f382",
+    "sub": "For birthdays"
+   },
+   {
+    "big": "Ice Cream",
+    "icon": "1f366",
+    "sub": "Cold and sweet"
+   },
+   {
+    "big": "Cookie",
+    "icon": "1f36a",
+    "sub": "Crunchy and yummy"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>sweet treats!",
+  "yt": {
+   "title": "Cake, Ice Cream, Cookie! 🎂🍦🍪 Treat Words for Kids",
+   "description": "Learn treat words: cake for birthdays, ice cream is cold and sweet, and a cookie is crunchy and yummy.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "food for kids",
+    "learn words",
+    "treats",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e059",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f438",
+  "n": 9,
+  "title": "Let's Count Frogs!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>9 frogs!",
+  "yt": {
+   "title": "Count to 9 with Frogs! 🐸 Counting for Kids",
+   "description": "Let's count frogs from 1 to 9! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 9",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "frog"
+   ]
+  }
+ },
+ {
+  "id": "e060",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Who Can Swim?",
+  "items": [
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Swims in water"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "Swims and quacks"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "Swims too!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>who can swim!",
+  "yt": {
+   "title": "Fish, Duck, Turtle! 🐟🦆🐢 Animals That Swim for Kids",
+   "description": "Learn animals that swim: a fish swims in water, a duck swims and quacks, and a turtle can swim too.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "learn words",
+    "animals that swim",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e061",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f351",
+  "n": 4,
+  "title": "Let's Count Peaches!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 peaches!",
+  "yt": {
+   "title": "Count to 4 with Peaches! 🍑 Counting for Kids",
+   "description": "Let's count peaches from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "peach"
+   ]
+  }
+ },
+ {
+  "id": "e062",
+  "type": "cards",
+  "theme": "night",
+  "title": "Day and Night!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "Shines in the day"
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "We see it at night"
+   },
+   {
+    "big": "Star",
+    "icon": "2b50",
+    "sub": "Twinkles in the sky"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>day and night!",
+  "yt": {
+   "title": "Sun, Moon, Star! ☀️🌙⭐ Day and Night for Kids",
+   "description": "Learn sky words: the sun shines in the day, we see the moon at night, and stars twinkle in the sky.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "day and night",
+    "learn words",
+    "sky for kids",
+    "preschool"
+   ]
+  }
  }
 ]
