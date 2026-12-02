@@ -2218,5 +2218,295 @@
     "pineapple"
    ]
   }
+ },
+ {
+  "id": "e073",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f34a",
+  "n": 5,
+  "title": "Let's Count Oranges!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 oranges!",
+  "yt": {
+   "title": "Count to 5 with Oranges! 🍊 Counting for Kids",
+   "description": "Let's count oranges from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "orange"
+   ]
+  }
+ },
+ {
+  "id": "e074",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Who Lives on the Farm?",
+  "items": [
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "sub": "Says oink!"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "Says baa!"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f434",
+    "sub": "Says neigh!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>farm sounds!",
+  "yt": {
+   "title": "Pig, Sheep, Horse! 🐷🐑🐴 Farm Sounds for Kids",
+   "description": "Meet farm friends: a pig says oink, a sheep says baa, and a horse says neigh.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "farm animals",
+    "animal sounds",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e075",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f436",
+  "n": 6,
+  "title": "Let's Count Puppies!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 puppies!",
+  "yt": {
+   "title": "Count to 6 with Puppies! 🐶 Counting for Kids",
+   "description": "Let's count puppies from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "puppy"
+   ]
+  }
+ },
+ {
+  "id": "e076",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Big, Big Animals!",
+  "items": [
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "Has a long trunk"
+   },
+   {
+    "big": "Giraffe",
+    "icon": "1f992",
+    "sub": "Has a long neck"
+   },
+   {
+    "big": "Hippo",
+    "icon": "1f99b",
+    "sub": "Loves the water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>big animals!",
+  "yt": {
+   "title": "Elephant, Giraffe, Hippo! 🐘🦒🦛 Big Animals for Kids",
+   "description": "Meet big animals: an elephant has a long trunk, a giraffe has a long neck, and a hippo loves the water.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "big animals",
+    "wild animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e077",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f382",
+  "n": 3,
+  "title": "Let's Count Cakes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 cakes!",
+  "yt": {
+   "title": "Count to 3 with Cakes! 🎂 Counting for Kids",
+   "description": "Let's count cakes from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "cake"
+   ]
+  }
+ },
+ {
+  "id": "e078",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Colourful Food!",
+  "items": [
+   {
+    "big": "Carrot",
+    "icon": "1f955",
+    "sub": "Is orange"
+   },
+   {
+    "big": "Broccoli",
+    "icon": "1f966",
+    "sub": "Is green"
+   },
+   {
+    "big": "Tomato",
+    "icon": "1f345",
+    "sub": "Is red"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>food colours!",
+  "yt": {
+   "title": "Orange, Green, Red! 🥕🥦🍅 Food Colours for Kids",
+   "description": "Learn colours with food: a carrot is orange, broccoli is green, and a tomato is red.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "learn colors",
+    "vegetables for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e079",
+  "type": "count",
+  "theme": "beach",
+  "icon": "26f5",
+  "n": 4,
+  "title": "Let's Count Sailboats!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 sailboats!",
+  "yt": {
+   "title": "Count to 4 with Sailboats! ⛵ Counting for Kids",
+   "description": "Let's count sailboats from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "sailboat"
+   ]
+  }
+ },
+ {
+  "id": "e080",
+  "type": "cards",
+  "theme": "night",
+  "title": "Trains, Bikes and Boats!",
+  "items": [
+   {
+    "big": "Train",
+    "icon": "1f682",
+    "sub": "Goes choo-choo!"
+   },
+   {
+    "big": "Bike",
+    "icon": "1f6b2",
+    "sub": "Has two wheels"
+   },
+   {
+    "big": "Boat",
+    "icon": "26f5",
+    "sub": "Floats on water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>things that go!",
+  "yt": {
+   "title": "Train, Bike, Boat! 🚂🚲⛵ Things That Go for Kids",
+   "description": "Things that go: a train goes choo-choo, a bike has two wheels, and a boat floats on water.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "vehicles for kids",
+    "things that go",
+    "transport for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e081",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f430",
+  "n": 7,
+  "title": "Let's Count Bunnies!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 bunnies!",
+  "yt": {
+   "title": "Count to 7 with Bunnies! 🐰 Counting for Kids",
+   "description": "Let's count bunnies from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "bunny"
+   ]
+  }
+ },
+ {
+  "id": "e082",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Forest Friends!",
+  "items": [
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "sub": "Has a bushy tail"
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Is big and furry"
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Says hoo-hoo!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>forest friends!",
+  "yt": {
+   "title": "Fox, Bear, Owl! 🦊🐻🦉 Forest Animals for Kids",
+   "description": "Meet forest friends: a fox has a bushy tail, a bear is big and furry, and an owl says hoo-hoo.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "forest animals",
+    "woodland animals",
+    "preschool"
+   ]
+  }
  }
 ]
