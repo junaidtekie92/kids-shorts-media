@@ -2508,5 +2508,303 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e083",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f344",
+  "n": 5,
+  "title": "Let's Count Mushrooms!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 mushrooms!",
+  "yt": {
+   "title": "Count to 5 with Mushrooms! 🍄 Counting for Kids",
+   "description": "Let's count mushrooms from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "mushroom"
+   ]
+  }
+ },
+ {
+  "id": "e084",
+  "type": "cards",
+  "theme": "night",
+  "title": "Who Has Stripes?",
+  "items": [
+   {
+    "big": "Zebra",
+    "icon": "1f993",
+    "sub": "Black and<br>white stripes"
+   },
+   {
+    "big": "Tiger",
+    "icon": "1f42f",
+    "sub": "Orange and<br>black stripes"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "Yellow and<br>black stripes"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>stripy animals!",
+  "yt": {
+   "title": "Zebra, Tiger, Bee! 🦓🐯🐝 Stripy Animals for Kids",
+   "description": "Who has stripes? A zebra has black and white stripes, a tiger has orange and black stripes, and a bee has yellow and black stripes.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "stripes",
+    "zebra",
+    "tiger",
+    "bee",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e085",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f308",
+  "n": 4,
+  "title": "Let's Count Rainbows!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 rainbows!",
+  "yt": {
+   "title": "Count to 4 with Rainbows! 🌈 Counting for Kids",
+   "description": "Let's count rainbows from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "rainbow"
+   ]
+  }
+ },
+ {
+  "id": "e086",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Green Things!",
+  "items": [
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "A frog is green"
+   },
+   {
+    "big": "Broccoli",
+    "icon": "1f966",
+    "sub": "Broccoli is green"
+   },
+   {
+    "big": "Tree",
+    "icon": "1f333",
+    "sub": "Leaves are green"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>green things!",
+  "yt": {
+   "title": "Frog, Broccoli, Tree! 🐸🥦🌳 Green Things for Kids",
+   "description": "Let's find green things: a frog is green, broccoli is green, and leaves are green.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "learn colors",
+    "green",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e087",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f988",
+  "n": 3,
+  "title": "Let's Count Sharks!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 sharks!",
+  "yt": {
+   "title": "Count to 3 with Sharks! 🦈 Counting for Kids",
+   "description": "Let's count sharks from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "shark"
+   ]
+  }
+ },
+ {
+  "id": "e088",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Yellow Things!",
+  "items": [
+   {
+    "big": "Banana",
+    "icon": "1f34c",
+    "sub": "A banana is yellow"
+   },
+   {
+    "big": "Star",
+    "icon": "2b50",
+    "sub": "This star is yellow"
+   },
+   {
+    "big": "Crown",
+    "icon": "1f451",
+    "sub": "This crown is yellow"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>yellow things!",
+  "yt": {
+   "title": "Banana, Star, Crown! 🍌⭐👑 Yellow Things for Kids",
+   "description": "Let's find yellow things: a banana is yellow, this star is yellow, and this crown is yellow.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "learn colors",
+    "yellow",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e089",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f9e9",
+  "n": 6,
+  "title": "Let's Count Puzzle pieces!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 puzzle pieces!",
+  "yt": {
+   "title": "Count to 6 with Puzzle pieces! 🧩 Counting for Kids",
+   "description": "Let's count puzzle pieces from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "puzzle"
+   ]
+  }
+ },
+ {
+  "id": "e090",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Hop, Swim, Fly!",
+  "items": [
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "A frog can hop!"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "A fish can swim!"
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "sub": "A parrot can fly!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know how<br>animals move!",
+  "yt": {
+   "title": "Hop, Swim, Fly! 🐸🐟🦜 How Animals Move for Kids",
+   "description": "How do animals move? A frog can hop, a fish can swim, and a parrot can fly.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "how animals move",
+    "frog",
+    "fish",
+    "parrot",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e091",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f955",
+  "n": 7,
+  "title": "Let's Count Carrots!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 carrots!",
+  "yt": {
+   "title": "Count to 7 with Carrots! 🥕 Counting for Kids",
+   "description": "Let's count carrots from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "carrot"
+   ]
+  }
+ },
+ {
+  "id": "e092",
+  "type": "cards",
+  "theme": "night",
+  "title": "Things With Wheels!",
+  "items": [
+   {
+    "big": "Car",
+    "icon": "1f697",
+    "sub": "A car has<br>four wheels"
+   },
+   {
+    "big": "Bike",
+    "icon": "1f6b2",
+    "sub": "A bike has<br>two wheels"
+   },
+   {
+    "big": "Bus",
+    "icon": "1f68c",
+    "sub": "A bus has<br>big wheels"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>wheels!",
+  "yt": {
+   "title": "Car, Bike, Bus! 🚗🚲🚌 Things With Wheels for Kids",
+   "description": "Things with wheels: a car has four wheels, a bike has two wheels, and a bus has big wheels.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "vehicles for kids",
+    "wheels",
+    "car",
+    "bike",
+    "bus",
+    "preschool"
+   ]
+  }
  }
 ]
