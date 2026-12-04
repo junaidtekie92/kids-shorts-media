@@ -2806,5 +2806,305 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e093",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f411",
+  "n": 5,
+  "title": "Let's Count Sheep!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 sheep!",
+  "yt": {
+   "title": "Count to 5 with Sheep! 🐑 Counting for Kids",
+   "description": "Let's count sheep from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "sheep"
+   ]
+  }
+ },
+ {
+  "id": "e094",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Red Things!",
+  "items": [
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "sub": "An apple<br>can be red"
+   },
+   {
+    "big": "Strawberry",
+    "icon": "1f353",
+    "sub": "A strawberry<br>is red"
+   },
+   {
+    "big": "Tomato",
+    "icon": "1f345",
+    "sub": "A tomato<br>is red"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>red things!",
+  "yt": {
+   "title": "Apple, Strawberry, Tomato! 🍎🍓🍅 Red Things for Kids",
+   "description": "Red things: an apple can be red, a strawberry is red, and a tomato is red.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "red",
+    "apple",
+    "strawberry",
+    "tomato",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e095",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f511",
+  "n": 6,
+  "title": "Let's Count Keys!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 keys!",
+  "yt": {
+   "title": "Count to 6 with Keys! 🔑 Counting for Kids",
+   "description": "Let's count keys from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "key"
+   ]
+  }
+ },
+ {
+  "id": "e096",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Up in the Air!",
+  "items": [
+   {
+    "big": "Helicopter",
+    "icon": "1f681",
+    "sub": "A helicopter<br>can fly"
+   },
+   {
+    "big": "Balloon",
+    "icon": "1f388",
+    "sub": "A balloon<br>floats up"
+   },
+   {
+    "big": "Rocket",
+    "icon": "1f680",
+    "sub": "A rocket goes<br>to space"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know what<br>goes up!",
+  "yt": {
+   "title": "Helicopter, Balloon, Rocket! 🚁🎈🚀 Up in the Air for Kids",
+   "description": "What goes up in the air? A helicopter can fly, a balloon floats up, and a rocket goes to space.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "things that fly",
+    "helicopter",
+    "balloon",
+    "rocket",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e097",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f6b2",
+  "n": 3,
+  "title": "Let's Count Bikes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 bikes!",
+  "yt": {
+   "title": "Count to 3 with Bikes! 🚲 Counting for Kids",
+   "description": "Let's count bikes from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "bike"
+   ]
+  }
+ },
+ {
+  "id": "e098",
+  "type": "cards",
+  "theme": "night",
+  "title": "Animal Ears!",
+  "items": [
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "A bunny has<br>long ears"
+   },
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "sub": "A fox has<br>pointy ears"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "A mouse has<br>round ears"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animal ears!",
+  "yt": {
+   "title": "Bunny, Fox, Mouse! 🐰🦊🐭 Animal Ears for Kids",
+   "description": "Look at animal ears! A bunny has long ears, a fox has pointy ears, and a mouse has round ears.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "animal ears",
+    "bunny",
+    "fox",
+    "mouse",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e099",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f58d",
+  "n": 8,
+  "title": "Let's Count Crayons!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>8 crayons!",
+  "yt": {
+   "title": "Count to 8 with Crayons! 🖍️ Counting for Kids",
+   "description": "Let's count crayons from 1 to 8! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 8",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "crayon"
+   ]
+  }
+ },
+ {
+  "id": "e100",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Long Neck, Long Trunk!",
+  "items": [
+   {
+    "big": "Giraffe",
+    "icon": "1f992",
+    "sub": "A giraffe has<br>a long neck"
+   },
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "An elephant has<br>a long trunk"
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "sub": "A snake has<br>no legs"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animal bodies!",
+  "yt": {
+   "title": "Giraffe, Elephant, Snake! 🦒🐘🐍 Animal Bodies for Kids",
+   "description": "A giraffe has a long neck, an elephant has a long trunk, and a snake has no legs.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "giraffe",
+    "elephant",
+    "snake",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e101",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f414",
+  "n": 7,
+  "title": "Let's Count Chickens!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 chickens!",
+  "yt": {
+   "title": "Count to 7 with Chickens! 🐔 Counting for Kids",
+   "description": "Let's count chickens from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "chicken"
+   ]
+  }
+ },
+ {
+  "id": "e102",
+  "type": "cards",
+  "theme": "night",
+  "title": "Sun, Moon, Earth!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "The sun<br>is hot"
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "We see the moon<br>at night"
+   },
+   {
+    "big": "Earth",
+    "icon": "1f30d",
+    "sub": "We live<br>on Earth"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>sun, moon, Earth!",
+  "yt": {
+   "title": "Sun, Moon, Earth! ☀️🌙🌍 Space for Kids",
+   "description": "The sun is hot, we see the moon at night, and we live on Earth.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "space for kids",
+    "sun",
+    "moon",
+    "earth",
+    "preschool",
+    "kids learning"
+   ]
+  }
  }
 ]
