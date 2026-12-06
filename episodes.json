@@ -3406,5 +3406,305 @@
     "kids learning"
    ]
   }
+ },
+ {
+  "id": "e113",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f43b",
+  "n": 5,
+  "title": "Let's Count Bears!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 bears!",
+  "yt": {
+   "title": "Count to 5 with Bears! 🐻 Counting for Kids",
+   "description": "Let's count bears from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "bear"
+   ]
+  }
+ },
+ {
+  "id": "e114",
+  "type": "cards",
+  "theme": "candy",
+  "title": "What Do Animals Say?",
+  "items": [
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "sub": "The snake says<br>Hiss!"
+   },
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "The lion says<br>Roar!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "The mouse says<br>Squeak!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animal sounds!",
+  "yt": {
+   "title": "What Do Animals Say? Hiss! Roar! Squeak! 🐍🦁🐭 Animal Sounds for Kids",
+   "description": "Learn animal sounds: the snake says Hiss!, the lion says Roar!, and the mouse says Squeak!\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animal sounds",
+    "snake",
+    "lion",
+    "mouse",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e115",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f992",
+  "n": 3,
+  "title": "Let's Count Giraffes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 giraffes!",
+  "yt": {
+   "title": "Count to 3 with Giraffes! 🦒 Counting for Kids",
+   "description": "Let's count giraffes from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "giraffe"
+   ]
+  }
+ },
+ {
+  "id": "e116",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Fruits With Seeds!",
+  "items": [
+   {
+    "big": "Watermelon",
+    "icon": "1f349",
+    "sub": "A watermelon<br>has seeds"
+   },
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "sub": "An apple<br>has seeds"
+   },
+   {
+    "big": "Strawberry",
+    "icon": "1f353",
+    "sub": "A strawberry has<br>seeds outside"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>fruits with seeds!",
+  "yt": {
+   "title": "Watermelon, Apple, Strawberry! 🍉🍎🍓 Fruits With Seeds for Kids",
+   "description": "A watermelon has seeds, an apple has seeds, and a strawberry has its seeds on the outside.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "fruit for kids",
+    "watermelon",
+    "apple",
+    "strawberry",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e117",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f352",
+  "n": 6,
+  "title": "Let's Count Cherries!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 cherries!",
+  "yt": {
+   "title": "Count to 6 with Cherries! 🍒 Counting for Kids",
+   "description": "Let's count cherries from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "cherries"
+   ]
+  }
+ },
+ {
+  "id": "e118",
+  "type": "cards",
+  "theme": "night",
+  "title": "Animals With Fur!",
+  "items": [
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "A bear<br>has fur"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "sub": "A cat<br>has fur"
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "sub": "A rabbit<br>has fur"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animals with fur!",
+  "yt": {
+   "title": "Bear, Cat, Rabbit! 🐻🐱🐰 Animals With Fur for Kids",
+   "description": "A bear has fur, a cat has fur, and a rabbit has fur too.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "bear",
+    "cat",
+    "rabbit",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e119",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f99c",
+  "n": 5,
+  "title": "Let's Count Parrots!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 parrots!",
+  "yt": {
+   "title": "Count to 5 with Parrots! 🦜 Counting for Kids",
+   "description": "Let's count parrots from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "parrot"
+   ]
+  }
+ },
+ {
+  "id": "e120",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Where Do Animals Live?",
+  "items": [
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "A fish lives<br>in water"
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "An owl lives<br>in a tree"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "A bee lives<br>in a hive"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animal homes!",
+  "yt": {
+   "title": "Fish, Owl, Bee! 🐟🦉🐝 Where Do Animals Live for Kids",
+   "description": "A fish lives in water, an owl lives in a tree, and a bee lives in a hive.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animal homes",
+    "fish",
+    "owl",
+    "bee",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e121",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f682",
+  "n": 4,
+  "title": "Let's Count Trains!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 trains!",
+  "yt": {
+   "title": "Count to 4 with Trains! 🚂 Counting for Kids",
+   "description": "Let's count trains from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "train"
+   ]
+  }
+ },
+ {
+  "id": "e122",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Animals With Tails!",
+  "items": [
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "sub": "A dog<br>has a tail"
+   },
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "sub": "A fox has a<br>fluffy tail"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f434",
+    "sub": "A horse has<br>a long tail"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animals with tails!",
+  "yt": {
+   "title": "Dog, Fox, Horse! 🐶🦊🐴 Animals With Tails for Kids",
+   "description": "A dog has a tail, a fox has a fluffy tail, and a horse has a long tail.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "dog",
+    "fox",
+    "horse",
+    "preschool",
+    "kids learning"
+   ]
+  }
  }
 ]
