@@ -3706,5 +3706,305 @@
     "kids learning"
    ]
   }
+ },
+ {
+  "id": "e123",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f418",
+  "n": 5,
+  "title": "Let's Count Elephants!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 elephants!",
+  "yt": {
+   "title": "Count to 5 with Elephants! 🐘 Counting for Kids",
+   "description": "Let's count elephants from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "elephant"
+   ]
+  }
+ },
+ {
+  "id": "e124",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Animals That Lay Eggs!",
+  "items": [
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "sub": "A chicken<br>lays eggs"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "A duck<br>lays eggs"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "A turtle<br>lays eggs"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>who lays eggs!",
+  "yt": {
+   "title": "Chicken, Duck, Turtle! 🐔🦆🐢 Animals That Lay Eggs for Kids",
+   "description": "A chicken lays eggs, a duck lays eggs, and a turtle lays eggs too.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "chicken",
+    "duck",
+    "turtle",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e125",
+  "type": "count",
+  "theme": "night",
+  "icon": "1f98a",
+  "n": 6,
+  "title": "Let's Count Foxes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 foxes!",
+  "yt": {
+   "title": "Count to 6 with Foxes! 🦊 Counting for Kids",
+   "description": "Let's count foxes from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "fox"
+   ]
+  }
+ },
+ {
+  "id": "e126",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Baby Animals!",
+  "items": [
+   {
+    "big": "Puppy",
+    "icon": "1f436",
+    "sub": "A baby dog<br>is a puppy"
+   },
+   {
+    "big": "Kitten",
+    "icon": "1f431",
+    "sub": "A baby cat<br>is a kitten"
+   },
+   {
+    "big": "Calf",
+    "icon": "1f42e",
+    "sub": "A baby cow<br>is a calf"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>baby animals!",
+  "yt": {
+   "title": "Puppy, Kitten, Calf! 🐶🐱🐮 Baby Animals for Kids",
+   "description": "A baby dog is a puppy, a baby cat is a kitten, and a baby cow is a calf.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "baby animals",
+    "puppy",
+    "kitten",
+    "calf",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e127",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f681",
+  "n": 4,
+  "title": "Let's Count Helicopters!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 helicopters!",
+  "yt": {
+   "title": "Count to 4 with Helicopters! 🚁 Counting for Kids",
+   "description": "Let's count helicopters from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "helicopter"
+   ]
+  }
+ },
+ {
+  "id": "e128",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Round Things!",
+  "items": [
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "A ball<br>is round"
+   },
+   {
+    "big": "Orange",
+    "icon": "1f34a",
+    "sub": "An orange<br>is round"
+   },
+   {
+    "big": "Earth",
+    "icon": "1f30d",
+    "sub": "The Earth<br>is round"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>round things!",
+  "yt": {
+   "title": "Ball, Orange, Earth! ⚽🍊🌍 Round Things for Kids",
+   "description": "A ball is round, an orange is round, and the Earth is round too.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "shapes for kids",
+    "ball",
+    "orange",
+    "earth",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e129",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f345",
+  "n": 7,
+  "title": "Let's Count Tomatoes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>7 tomatoes!",
+  "yt": {
+   "title": "Count to 7 with Tomatoes! 🍅 Counting for Kids",
+   "description": "Let's count tomatoes from 1 to 7! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 7",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "tomato"
+   ]
+  }
+ },
+ {
+  "id": "e130",
+  "type": "cards",
+  "theme": "night",
+  "title": "How Many Legs?",
+  "items": [
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "A duck has<br>2 legs"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "sub": "A horse has<br>4 legs"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "A bee has<br>6 legs"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>animal legs!",
+  "yt": {
+   "title": "Duck, Horse, Bee! 🦆🐎🐝 How Many Legs for Kids",
+   "description": "A duck has 2 legs, a horse has 4 legs, and a bee has 6 legs.\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animals for kids",
+    "duck",
+    "horse",
+    "bee",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "e131",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f981",
+  "n": 3,
+  "title": "Let's Count Lions!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>3 lions!",
+  "yt": {
+   "title": "Count to 3 with Lions! 🦁 Counting for Kids",
+   "description": "Let's count lions from 1 to 3! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 3",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "lion"
+   ]
+  }
+ },
+ {
+  "id": "e132",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Vehicle Sounds!",
+  "items": [
+   {
+    "big": "Train",
+    "icon": "1f682",
+    "sub": "The train says<br>Choo choo!"
+   },
+   {
+    "big": "Car",
+    "icon": "1f697",
+    "sub": "The car says<br>Beep beep!"
+   },
+   {
+    "big": "Bike",
+    "icon": "1f6b2",
+    "sub": "The bike bell says<br>Ring ring!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>vehicle sounds!",
+  "yt": {
+   "title": "Choo Choo! Beep Beep! Ring Ring! 🚂🚗🚲 Vehicle Sounds for Kids",
+   "description": "The train says Choo choo!, the car says Beep beep!, and the bike bell says Ring ring!\n\n#kidslearning #preschool #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "vehicle sounds",
+    "train",
+    "car",
+    "bike",
+    "preschool",
+    "kids learning"
+   ]
+  }
  }
 ]
