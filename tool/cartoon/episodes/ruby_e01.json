@@ -1,0 +1,97 @@
+{
+ "id": "ruby_e01",
+ "series": "ruby",
+ "title": "Hello, Moon!",
+ "next": "Sunny Is So Hot",
+ "scenes": [
+  {
+   "bg": "space",
+   "cast": [
+    {"name": "Ruby", "x": 0.5, "enter": "pop"}
+   ],
+   "props": [
+    {"icon": "1f30d", "x": 0.14, "y": 0.22, "size": 0.26},
+    {"icon": "2b50", "x": 0.82, "y": 0.15, "size": 0.14}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Far, far up in the sky, a little rocket was getting ready to fly."},
+    {"who": "Ruby", "text": "Hello! I'm Ruby, and I love to explore!", "action": "hop"},
+    {"who": "Narrator", "text": "Ruby looked up at the dark night sky. Something round was glowing."},
+    {"who": "Ruby", "text": "What is that big, round light? I want to say hello!"},
+    {"who": "Narrator", "text": "Let's help Ruby blast off! Count down with me. Three... two... one..."},
+    {"who": "Ruby", "text": "Blast off! Whoooosh!", "action": "spin"}
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {"name": "Ruby", "x": 0.28, "enter": "none"},
+    {"name": "Zib", "x": 0.72, "enter": "right"}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.5, "y": 0.12, "size": 0.14}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Up, up, up flew Ruby. Then she saw a little purple friend."},
+    {"who": "Zib", "text": "Hee hee! Hello, Ruby! Where are you going?", "action": "wiggle"},
+    {"who": "Ruby", "text": "Hi, Zib! I'm flying to the big round light. Come with me!"},
+    {"who": "Zib", "text": "Yes, yes! I'm new up here. Everything is so exciting!", "action": "hop"},
+    {"who": "Ruby", "text": "Hold on tight. Off we go!", "action": "spin"}
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {"name": "Ruby", "x": 0.18, "enter": "none"},
+    {"name": "Zib", "x": 0.4, "enter": "none"},
+    {"name": "Mr Moon", "x": 0.75, "enter": "pop", "size": 1.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "The big round light got closer and closer. Then it opened its sleepy eyes."},
+    {"who": "Mr Moon", "text": "Mmm... hello, little ones. I am Mr Moon."},
+    {"who": "Ruby", "text": "Hello, Mr Moon! You are so big and bright!", "action": "hop"},
+    {"who": "Zib", "text": "Hee hee! You look like a giant glowing ball!", "action": "wiggle"},
+    {"who": "Mr Moon", "text": "I shine in the night sky, so children can see me."},
+    {"who": "Narrator", "text": "Can you wave hello to Mr Moon? Hello, Mr Moon!"}
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {"name": "Sunny", "x": 0.14, "enter": "left", "size": 0.9},
+    {"name": "Ruby", "x": 0.42, "enter": "none"},
+    {"name": "Mr Moon", "x": 0.75, "enter": "none", "size": 1.2}
+   ],
+   "lines": [
+    {"who": "Zib", "text": "Mr Moon, how do you glow so bright?"},
+    {"who": "Mr Moon", "text": "Here is a secret. My light comes from my friend, Sunny."},
+    {"who": "Sunny", "text": "Hello! I'm Sunny. I shine on Mr Moon, and he glows!", "action": "wiggle"},
+    {"who": "Narrator", "text": "That's true! The Moon has no light of its own."},
+    {"who": "Narrator", "text": "Sunlight bounces off the Moon, so it glows at night."},
+    {"who": "Ruby", "text": "Wow! Thank you for sharing your light, Sunny!", "action": "hop"},
+    {"who": "Sunny", "text": "That's what friends do!"}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Ruby", "x": 0.22, "enter": "none"},
+    {"name": "Zib", "x": 0.45, "enter": "none"},
+    {"name": "Mr Moon", "x": 0.76, "enter": "none", "size": 1.1}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.12, "size": 0.14},
+    {"icon": "2b50", "x": 0.55, "y": 0.08, "size": 0.12},
+    {"icon": "2b50", "x": 0.12, "y": 0.2, "size": 0.12}
+   ],
+   "lines": [
+    {"who": "Mr Moon", "text": "Yawn... It's getting late, little ones. Time to fly home."},
+    {"who": "Ruby", "text": "Goodbye, Mr Moon! We'll see you tonight from Earth!", "action": "hop"},
+    {"who": "Zib", "text": "Goodbye! Hee hee! I'll look up and wave!", "action": "wiggle"},
+    {"who": "Mr Moon", "text": "Goodnight, Ruby. Goodnight, Zib. I'll be shining for you."},
+    {"who": "Narrator", "text": "Tonight, look up at the sky. Can you find Mr Moon?"},
+    {"who": "Narrator", "text": "He glows with light from Sunny. Wave hello and say, hello, Moon!"}
+   ]
+  }
+ ]
+}
