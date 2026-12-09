@@ -1,0 +1,273 @@
+{
+ "id": "pebble_e01",
+ "series": "pebble",
+ "title": "Pebble Makes a Friend",
+ "next": "Sharing Is Fun",
+ "scenes": [
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.5,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Once upon a time, in a snowy, sunny land, there lived a little penguin called Pebble."
+    },
+    {
+     "who": "Pebble",
+     "text": "Hello! I'm Pebble!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Pebble loved sliding on the snow. Wheee!"
+    },
+    {
+     "who": "Pebble",
+     "text": "Sliding is fun... but sliding alone is a little bit lonely.",
+     "action": "none"
+    },
+    {
+     "who": "Narrator",
+     "text": "Pebble wished he had a friend to play with."
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.3,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.72,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Just then, somebody came hopping over the hill. Boing! Boing!"
+    },
+    {
+     "who": "Benny",
+     "text": "Boing, boing, boing! Oh! Hello there!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Pebble felt shy. What should he say?"
+    },
+    {
+     "who": "Pebble",
+     "text": "Um... hello! My name is Pebble. What's your name?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Benny",
+     "text": "I'm Benny! I love hopping. Do you like hopping?",
+     "action": "hop"
+    },
+    {
+     "who": "Pebble",
+     "text": "I can't hop very well. But I can slide! Watch!",
+     "action": "spin"
+    },
+    {
+     "who": "Benny",
+     "text": "Wow! That's amazing! Can you teach me?"
+    },
+    {
+     "who": "Pebble",
+     "text": "Yes! And can you teach me to hop?",
+     "action": "hop"
+    },
+    {
+     "who": "Benny",
+     "text": "Of course! Let's play together!",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.25,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.78,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Pebble and Benny slid and hopped and laughed. Then they heard a happy song."
+    },
+    {
+     "who": "Dot",
+     "text": "La la la! Quack quack! La la la!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Pebble",
+     "text": "Hello! I'm Pebble, and this is Benny. What's your name?",
+     "action": "hop"
+    },
+    {
+     "who": "Dot",
+     "text": "I'm Dot! Can I play too?"
+    },
+    {
+     "who": "Benny",
+     "text": "Yes! The more friends, the more fun!",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Tuck",
+     "x": 0.12,
+     "enter": "left",
+     "size": 0.85
+    },
+    {
+     "name": "Pebble",
+     "x": 0.38,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.6,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.82,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Slowly, slowly, someone else came along. It was a turtle."
+    },
+    {
+     "who": "Tuck",
+     "text": "Hello... everyone... I'm Tuck. I'm a little slow... but I'd love to be your friend."
+    },
+    {
+     "who": "Pebble",
+     "text": "Hello, Tuck! You can be our friend. We will wait for you!",
+     "action": "hop"
+    },
+    {
+     "who": "Tuck",
+     "text": "Thank you, Pebble. That's very kind."
+    },
+    {
+     "who": "Narrator",
+     "text": "Now Pebble had not one, not two, but three new friends!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you count them with me? Benny... one. Dot... two. Tuck... three!"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.42,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.62,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.82,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.22
+    },
+    {
+     "icon": "2b50",
+     "x": 0.55,
+     "y": 0.1,
+     "size": 0.18
+    },
+    {
+     "icon": "2b50",
+     "x": 0.75,
+     "y": 0.2,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "When the stars came out, the four friends sat together in the snow."
+    },
+    {
+     "who": "Pebble",
+     "text": "Today I learned something. When you feel lonely, just say hello!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Benny",
+     "text": "Hello, friends!",
+     "action": "hop"
+    },
+    {
+     "who": "Dot",
+     "text": "Hello, friends!"
+    },
+    {
+     "who": "Tuck",
+     "text": "Hello... friends."
+    },
+    {
+     "who": "Narrator",
+     "text": "And Pebble wasn't lonely anymore. Can you say hello to a friend today?"
+    }
+   ]
+  }
+ ]
+}

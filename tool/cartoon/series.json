@@ -1,0 +1,392 @@
+[
+ {
+  "id": "pebble",
+  "name": "Pebble & Friends",
+  "logo_icon": "1f427",
+  "default_bg": "snow",
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.9
+  },
+  "characters": [
+   {
+    "name": "Pebble",
+    "icon": "1f427",
+    "voice": "af_sky",
+    "color": "#3a86ff",
+    "about": "a cheerful, curious little penguin who loves making friends",
+    "speed": 0.92
+   },
+   {
+    "name": "Benny",
+    "icon": "1f430",
+    "voice": "am_puck",
+    "color": "#ff4d6d",
+    "about": "a bouncy bunny who is always in a hurry",
+    "speed": 0.98
+   },
+   {
+    "name": "Dot",
+    "icon": "1f986",
+    "voice": "af_nicole",
+    "color": "#f4a100",
+    "about": "a kind little duck who loves to sing",
+    "speed": 0.92
+   },
+   {
+    "name": "Tuck",
+    "icon": "1f422",
+    "voice": "am_echo",
+    "color": "#2b9348",
+    "about": "a slow, wise turtle who never gives up",
+    "speed": 0.85
+   }
+  ],
+  "premise": "Four friends in a snowy, sunny land learn small big lessons about friendship and feelings.",
+  "episodes": [
+   {
+    "n": 1,
+    "title": "Pebble Makes a Friend",
+    "idea": "Pebble feels lonely, says hello to Benny, and they become friends. Lesson: saying hello."
+   },
+   {
+    "n": 2,
+    "title": "Sharing Is Fun",
+    "idea": "Benny finds strawberries and learns that sharing with Dot makes everyone happy. Lesson: sharing."
+   },
+   {
+    "n": 3,
+    "title": "Tuck Takes His Time",
+    "idea": "Benny wants to race; slow Tuck shows that taking your time is okay. Lesson: patience."
+   },
+   {
+    "n": 4,
+    "title": "The Lost Ball",
+    "idea": "Dot loses her ball; the friends look high and low and find it together. Lesson: helping."
+   },
+   {
+    "n": 5,
+    "title": "Pebble Says Sorry",
+    "idea": "Pebble bumps Dot's tower of snow; he says sorry and they build it again. Lesson: saying sorry."
+   },
+   {
+    "n": 6,
+    "title": "Dot's Birthday Party",
+    "idea": "Cake, balloons and presents for Dot; everyone sings. Lesson: celebrating friends."
+   },
+   {
+    "n": 7,
+    "title": "Brave Little Pebble",
+    "idea": "Pebble is scared to swim in the sea; with friends cheering, he tries and meets a fish. Lesson: being brave."
+   },
+   {
+    "n": 8,
+    "title": "Counting Fish",
+    "idea": "The friends count fish swimming by, from one to five. Lesson: counting."
+   },
+   {
+    "n": 9,
+    "title": "Kind Words",
+    "idea": "Benny is grumpy; kind words from friends make him smile. Lesson: kindness."
+   },
+   {
+    "n": 10,
+    "title": "Bedtime Stars",
+    "idea": "The friends look at the stars, count them, and say goodnight. Lesson: calm bedtime."
+   },
+   {
+    "n": 11,
+    "title": "Tuck's Big Day",
+    "idea": "Everyone helps Tuck reach the top of the snowy hill. Lesson: teamwork."
+   },
+   {
+    "n": 12,
+    "title": "The Best Day Ever",
+    "idea": "The friends remember all their fun and say thank you. Lesson: gratitude."
+   }
+  ]
+ },
+ {
+  "id": "ruby",
+  "name": "Rocket Ruby",
+  "logo_icon": "1f680",
+  "default_bg": "space",
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.9
+  },
+  "characters": [
+   {
+    "name": "Ruby",
+    "icon": "1f680",
+    "voice": "af_bella",
+    "color": "#ff4d6d",
+    "about": "a brave, friendly little rocket who loves exploring space",
+    "speed": 0.92
+   },
+   {
+    "name": "Zib",
+    "icon": "1f47e",
+    "voice": "am_puck",
+    "color": "#8338ec",
+    "about": "a giggly friendly alien who is new to everything",
+    "speed": 1.0
+   },
+   {
+    "name": "Mr Moon",
+    "icon": "1f319",
+    "voice": "bm_george",
+    "color": "#c9a227",
+    "about": "the gentle, sleepy Moon",
+    "speed": 0.85
+   },
+   {
+    "name": "Sunny",
+    "icon": "2600",
+    "voice": "af_kore",
+    "color": "#f77f00",
+    "about": "the warm, cheerful Sun",
+    "speed": 0.92
+   }
+  ],
+  "premise": "Ruby the little rocket and her alien friend Zib explore space and learn simple, true space facts.",
+  "episodes": [
+   {
+    "n": 1,
+    "title": "Hello, Moon!",
+    "idea": "Ruby flies to the Moon and meets Mr Moon, who glows at night. Fact: the Moon shines at night."
+   },
+   {
+    "n": 2,
+    "title": "Sunny Is So Hot",
+    "idea": "Ruby visits Sunny, who is very hot and bright and keeps Earth warm. Fact: the Sun gives light and warmth."
+   },
+   {
+    "n": 3,
+    "title": "Counting Stars",
+    "idea": "Ruby and Zib count stars from one to ten. Lesson: counting."
+   },
+   {
+    "n": 4,
+    "title": "Home Sweet Earth",
+    "idea": "Ruby shows Zib planet Earth, blue with water and green with land. Fact: Earth is our home."
+   },
+   {
+    "n": 5,
+    "title": "Day and Night",
+    "idea": "Why is it day and why is it night? Earth turns; Sunny and Mr Moon take turns. Fact: day and night."
+   },
+   {
+    "n": 6,
+    "title": "Zib Gets Lost",
+    "idea": "Zib flies too far; Ruby follows the stars to find him. Lesson: staying close to friends."
+   },
+   {
+    "n": 7,
+    "title": "Shooting Star Wish",
+    "idea": "The friends see a shooting star and make kind wishes for each other. Lesson: kindness."
+   },
+   {
+    "n": 8,
+    "title": "Big and Small in Space",
+    "idea": "Sunny is very big, a star looks small because it is far away. Lesson: big and small, near and far."
+   },
+   {
+    "n": 9,
+    "title": "Zib's First Rainbow",
+    "idea": "Zib visits Earth and sees a rainbow; Ruby names the colours. Lesson: colours."
+   },
+   {
+    "n": 10,
+    "title": "Goodnight, Space",
+    "idea": "Ruby flies home, says goodnight to Mr Moon, the stars and Zib. Lesson: calm bedtime."
+   }
+  ]
+ },
+ {
+  "id": "rex",
+  "name": "Little Rex",
+  "logo_icon": "1f996",
+  "default_bg": "forest",
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.9
+  },
+  "characters": [
+   {
+    "name": "Rex",
+    "icon": "1f996",
+    "voice": "am_puck",
+    "color": "#2b9348",
+    "about": "a small, excitable young T. rex who is learning to be gentle",
+    "speed": 0.98
+   },
+   {
+    "name": "Nessa",
+    "icon": "1f995",
+    "voice": "af_bella",
+    "color": "#7b2cbf",
+    "about": "a tall, calm long-neck dinosaur who loves leaves",
+    "speed": 0.92
+   },
+   {
+    "name": "Crocky",
+    "icon": "1f40a",
+    "voice": "am_michael",
+    "color": "#06a77d",
+    "about": "a big-toothed crocodile who is friendly and funny",
+    "speed": 0.92
+   }
+  ],
+  "premise": "A gentle young T. rex and his friends learn about feelings, sizes and kindness in a sunny prehistoric forest.",
+  "episodes": [
+   {
+    "n": 1,
+    "title": "Rex Learns to Roar Softly",
+    "idea": "Rex's big roar scares friends; he learns an indoor roar. Lesson: being gentle."
+   },
+   {
+    "n": 2,
+    "title": "Nessa's Long Neck",
+    "idea": "Nessa reaches the high leaves and shares them with Rex. Lesson: sharing, tall and short."
+   },
+   {
+    "n": 3,
+    "title": "The Mystery Egg",
+    "idea": "The friends find an egg and keep it warm until a baby dinosaur hatches. Lesson: caring."
+   },
+   {
+    "n": 4,
+    "title": "Big Feet, Little Feet",
+    "idea": "Rex compares footprints: big, bigger, biggest. Lesson: size words."
+   },
+   {
+    "n": 5,
+    "title": "Rex Can't Reach",
+    "idea": "Rex's short arms can't reach; friends help. Lesson: asking for help."
+   },
+   {
+    "n": 6,
+    "title": "Dino Counting",
+    "idea": "Counting eggs, trees and friends from one to ten. Lesson: counting."
+   },
+   {
+    "n": 7,
+    "title": "Crocky's Swim",
+    "idea": "Crocky shows Rex how to splash safely in the river. Lesson: trying new things safely."
+   },
+   {
+    "n": 8,
+    "title": "Rex Is Grumpy",
+    "idea": "Rex is tired and grumpy; a nap makes everything better. Lesson: feelings and rest."
+   },
+   {
+    "n": 9,
+    "title": "Green, Green Leaves",
+    "idea": "Nessa eats green leaves, Rex finds red berries: naming colours. Lesson: colours."
+   },
+   {
+    "n": 10,
+    "title": "Dino Dance Party",
+    "idea": "Everyone stomps, spins and hops in a happy dino dance. Lesson: moving and fun."
+   }
+  ]
+ },
+ {
+  "id": "bibi",
+  "name": "Bibi the Bus",
+  "logo_icon": "1f68c",
+  "default_bg": "sky",
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.9
+  },
+  "characters": [
+   {
+    "name": "Bibi",
+    "icon": "1f68c",
+    "voice": "af_sky",
+    "color": "#f4a100",
+    "about": "a happy yellow bus who loves picking up friends",
+    "speed": 0.92
+   },
+   {
+    "name": "Carlo",
+    "icon": "1f697",
+    "voice": "am_eric",
+    "color": "#e63946",
+    "about": "a speedy red car who learns to slow down",
+    "speed": 1.0
+   },
+   {
+    "name": "Tilly",
+    "icon": "1f682",
+    "voice": "af_nicole",
+    "color": "#3a86ff",
+    "about": "a puffy little train who knows every stop",
+    "speed": 0.92
+   },
+   {
+    "name": "Hop",
+    "icon": "1f681",
+    "voice": "am_puck",
+    "color": "#8338ec",
+    "about": "a helicopter who sees everything from up high",
+    "speed": 1.0
+   }
+  ],
+  "premise": "Bibi the happy bus and her vehicle friends drive around town learning colours, counting, safety and teamwork.",
+  "episodes": [
+   {
+    "n": 1,
+    "title": "All Aboard, Bibi!",
+    "idea": "Bibi picks up friends at each stop and counts them. Lesson: counting."
+   },
+   {
+    "n": 2,
+    "title": "Carlo Slows Down",
+    "idea": "Carlo zooms too fast; he learns red means stop, green means go. Lesson: traffic lights."
+   },
+   {
+    "n": 3,
+    "title": "Tilly's Tunnel",
+    "idea": "Tilly is scared of the dark tunnel; friends help her be brave. Lesson: bravery."
+   },
+   {
+    "n": 4,
+    "title": "Hop Sees Everything",
+    "idea": "From up high, Hop helps find a lost balloon. Lesson: helping."
+   },
+   {
+    "n": 5,
+    "title": "Colours on the Road",
+    "idea": "Red car, yellow bus, blue train: naming colours. Lesson: colours."
+   },
+   {
+    "n": 6,
+    "title": "Bibi Gets a Flat Tyre",
+    "idea": "Bibi has a flat tyre; friends wait patiently and help. Lesson: patience."
+   },
+   {
+    "n": 7,
+    "title": "Beep Beep Sounds",
+    "idea": "What sound does each vehicle make? Beep, choo choo, whirr. Lesson: sounds."
+   },
+   {
+    "n": 8,
+    "title": "The Big Race",
+    "idea": "Carlo wants to win, but friends finish together. Lesson: teamwork over winning."
+   },
+   {
+    "n": 9,
+    "title": "Rainbow Road",
+    "idea": "The friends drive under a rainbow and name its colours. Lesson: colours."
+   },
+   {
+    "n": 10,
+    "title": "Goodnight, Garage",
+    "idea": "The vehicles park, say goodnight, and rest for tomorrow. Lesson: calm bedtime."
+   }
+  ]
+ }
+]

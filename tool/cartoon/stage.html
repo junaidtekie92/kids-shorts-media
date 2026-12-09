@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(../fonts/baloo-2-latin-800-normal.woff2);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden;font-family:B,sans-serif;background:#000}
+#bg,#world,#title,#end{position:absolute;inset:0}
+.layer{position:absolute}
+.ch{position:absolute;transform-origin:50% 100%}
+.ch img,.prop img{width:100%;height:100%;filter:drop-shadow(0 10px 0 rgba(0,0,0,.18))}
+.shadow{position:absolute;bottom:-14px;left:15%;width:70%;height:22px;border-radius:50%;background:rgba(0,0,0,.18)}
+.prop{position:absolute;transform-origin:50% 50%}
+#cap{position:absolute;left:140px;right:140px;bottom:16px;min-height:84px;background:rgba(255,255,255,.93);border-radius:28px;
+  padding:14px 30px;box-shadow:0 8px 0 rgba(0,0,0,.12);display:flex;flex-direction:column;justify-content:center;text-align:center}
+#who{font-size:26px;line-height:1}
+#txt{font-size:34px;line-height:1.15;color:#333}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.card .ic{width:230px;height:230px}
+.card .s{font-size:44px;color:#fff;-webkit-text-stroke:6px #3a86ff;paint-order:stroke fill}
+.card .t{font-size:84px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:9px #ff4d6d;paint-order:stroke fill;margin-top:10px;padding:0 60px}
+.card .n{font-size:40px;color:#fff;-webkit-text-stroke:6px #8338ec;paint-order:stroke fill;margin-top:18px;padding:0 80px}
+</style></head><body>
+<div id="bg"></div><div id="world"></div>
+<div id="cap" style="display:none"><div id="who"></div><div id="txt"></div></div>
+<div id="title" class="card"></div><div id="end" class="card"></div>
+<script>
+let TL=null, curScene=-1, stars='';
+const ICON=c=>`../icons/${c}.svg`;
+const BG={
+ sky:`<div class="layer" style="inset:0;background:linear-gradient(#7fd3ff,#d4f3ff 75%)"></div>
+  <div class="layer" style="right:60px;top:40px;width:130px;height:130px;border-radius:50%;background:#ffd23f;box-shadow:0 0 0 22px rgba(255,210,63,.3)"></div>
+  <div class="layer cl" style="left:120px;top:90px"></div><div class="layer cl" style="left:620px;top:150px"></div>
+  <div class="layer" style="left:-200px;right:-200px;top:470px;height:500px;border-radius:50% 50% 0 0;background:#7bd389"></div>
+  <div class="layer" style="left:-400px;right:200px;top:540px;height:500px;border-radius:50% 50% 0 0;background:#5cb85c"></div>`,
+ snow:`<div class="layer" style="inset:0;background:linear-gradient(#a9dcff,#eef9ff 75%)"></div>
+  <div class="layer" style="left:-200px;right:-200px;top:460px;height:500px;border-radius:50% 50% 0 0;background:#ffffff"></div>
+  <div class="layer" style="left:600px;right:-300px;top:520px;height:500px;border-radius:50% 50% 0 0;background:#e3f2fd"></div>
+  <div class="layer" style="left:0;right:0;top:410px;height:60px;background:#5fb4e8;opacity:.0"></div><div id="flakes"></div>`,
+ beach:`<div class="layer" style="inset:0;background:linear-gradient(#5ec8f2,#c4f0ff 60%)"></div>
+  <div class="layer" style="right:60px;top:40px;width:130px;height:130px;border-radius:50%;background:#ffd23f"></div>
+  <div class="layer cl" style="left:200px;top:80px"></div>
+  <div class="layer" style="left:0;right:0;top:420px;height:120px;background:#2a9df4"></div>
+  <div class="layer" style="left:-100px;right:-100px;top:500px;height:400px;border-radius:50% 50% 0 0;background:#f6d79a"></div>`,
+ night:`<div class="layer" style="inset:0;background:linear-gradient(#141e4a,#3b2f7a 75%,#5b3f8f)"></div>STARS
+  <div class="layer" style="right:110px;top:60px;width:110px;height:110px;border-radius:50%;box-shadow:-30px 8px 0 0 #fff4c2"></div>
+  <div class="layer" style="left:-200px;right:-200px;top:480px;height:500px;border-radius:50% 50% 0 0;background:#2b4f6e"></div>`,
+ space:`<div class="layer" style="inset:0;background:radial-gradient(circle at 30% 20%,#2b2f77,#0b0d2b 70%)"></div>STARS
+  <div class="layer" style="left:-150px;top:470px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#c9c9d9,#8d8da6)"></div>
+  <div class="layer" style="right:80px;top:70px;width:90px;height:90px;border-radius:50%;background:#ff9f1c;box-shadow:0 0 0 12px rgba(255,159,28,.25)"></div>`,
+ candy:`<div class="layer" style="inset:0;background:linear-gradient(160deg,#ffd6e8,#e2c6ff 60%,#c6e6ff)"></div>
+  <div class="layer" style="left:-200px;right:-200px;top:500px;height:500px;border-radius:50% 50% 0 0;background:#ffb3d1"></div>`,
+ forest:`<div class="layer" style="inset:0;background:linear-gradient(#9fe3c4,#e6fff1 75%)"></div>
+  <img class="layer" src="../icons/1f333.svg" style="left:20px;top:250px;width:260px;opacity:.9">
+  <img class="layer" src="../icons/1f333.svg" style="right:30px;top:230px;width:290px;opacity:.9">
+  <img class="layer" src="../icons/1f333.svg" style="left:430px;top:300px;width:170px;opacity:.6">
+  <div class="layer" style="left:-200px;right:-200px;top:490px;height:500px;border-radius:50% 50% 0 0;background:#4caf50"></div>`
+};
+const CLOUD='background:#fff;border-radius:60px;width:200px;height:64px;box-shadow:60px -28px 0 6px #fff, 120px 0 0 0 #fff';
+function setup(tl){
+  TL=tl; let r=7; const rnd=()=>{r=(r*16807)%2147483647;return r/2147483647};
+  for(let i=0;i<60;i++) stars+=`<div class="layer" style="left:${rnd()*1280}px;top:${rnd()*460}px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:${.4+rnd()*.6}"></div>`;
+  const logo=tl.logo?`<img class="ic" src="${ICON(tl.logo)}">`:'';
+  document.getElementById('title').innerHTML=`<div style="position:absolute;inset:0;background:linear-gradient(135deg,#7fd3ff,#c9a7ff 55%,#ffc6de)"></div>
+    <div style="position:relative;display:flex;flex-direction:column;align-items:center">${logo}<div class="s">${tl.series}</div><div class="t">${tl.title}</div></div>`;
+  document.getElementById('end').innerHTML=`<div style="position:absolute;inset:0;background:linear-gradient(135deg,#ffc6de,#c9a7ff 45%,#7fd3ff)"></div>
+    <div style="position:relative;display:flex;flex-direction:column;align-items:center"><img class="ic" src="../../tool/compilation/hey_kido_logo.png" style="border-radius:50%;width:170px;height:170px;border:7px solid #fff">
+    <div class="t">The End!</div><div class="n">${tl.next?('Next time: '+tl.next):'See you next time on Hey Kido!'}</div></div>`;
+}
+function ease(x){x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)}
+function draw(t){
+  const tl=TL;
+  const title=document.getElementById('title'), end=document.getElementById('end');
+  title.style.opacity = t<tl.titleDur-0.5?1:Math.max(0,(tl.titleDur-t)/0.5);
+  title.style.display = t<tl.titleDur?'flex':'none';
+  end.style.display = t>=tl.endStart?'flex':'none';
+  end.style.opacity = Math.min(1,(t-tl.endStart)/0.5);
+  if(t>=tl.titleDur-0.6) title.querySelector('.t').style.transform='';
+  const si=tl.scenes.findIndex(s=>t>=s.start&&t<s.end);
+  const sc= si>=0?tl.scenes[si]:tl.scenes[t<tl.titleDur?0:tl.scenes.length-1];
+  const idx= si>=0?si:(t<tl.titleDur?0:tl.scenes.length-1);
+  if(idx!==curScene){curScene=idx;
+    document.getElementById('bg').innerHTML=(BG[sc.bg]||BG.sky).replace('STARS',stars);
+    document.querySelectorAll('.cl').forEach(e=>e.style.cssText+=';'+CLOUD);
+  }
+  // falling snow
+  const fl=document.getElementById('flakes');
+  if(fl){let h='';for(let i=0;i<40;i++){const x=((i*7919)%1280)+Math.sin(t+i)*15, y=(((i*4513)%720)+t*(40+i%5*8))%720;h+=`<div class="layer" style="left:${x}px;top:${y}px;width:8px;height:8px;border-radius:50%;background:#fff"></div>`}fl.innerHTML=h}
+  const seg = tl.segs.find(s=>t>=s.start&&t<s.end);
+  const lt = t-sc.start;
+  let html='';
+  // props
+  const props=[...(sc.props||[])];
+  tl.segs.filter(s=>s.scene===idx&&t>=s.start).forEach(s=>s.show.forEach(p=>props.push({...p,_t:s.start})));
+  props.forEach(p=>{const sz=(p.size||0.4)*300, k=p._t?ease((t-p._t)/0.4):1;
+    html+=`<div class="prop" style="left:${p.x*1280-sz/2}px;top:${(p.y||0.6)*720-sz/2}px;width:${sz}px;height:${sz}px;transform:scale(${k}) translateY(${Math.sin(t*2+p.x*9)*6}px)"><img src="${ICON(p.icon)}"></div>`});
+  // characters
+  (sc.cast||[]).forEach((c,ci)=>{const info=tl.cast[c.name]; if(!info) return;
+    const sz=(c.size||1)*250; let x=c.x*1280-sz/2, y=548-sz, rot=0, sc2=1;
+    const e=ease((lt-ci*0.15)/0.8);
+    if(c.enter==='left') x=-sz+(x+sz)*e; else if(c.enter==='right') x=1280+(x-1280)*e; else if(c.enter==='pop') sc2=e;
+    y+=Math.sin(t*2.2+ci)*4;
+    if(seg&&seg.who===c.name){const st=t-seg.start;
+      y-=Math.abs(Math.sin(st*7))*14; sc2*=1.04;
+      if(seg.action==='hop'&&st<0.9) y-=Math.sin(st/0.9*Math.PI)*120;
+      if(seg.action==='wiggle') rot=Math.sin(st*12)*8;
+      if(seg.action==='spin'&&st<0.9) rot=st/0.9*360;}
+    html+=`<div class="ch" style="left:${x}px;top:${y}px;width:${sz}px;height:${sz}px;transform:rotate(${rot}deg) scale(${sc2})"><div class="shadow"></div><img src="${ICON(info.icon)}"></div>`});
+  document.getElementById('world').innerHTML=html;
+  const cap=document.getElementById('cap');
+  if(seg&&t<tl.endStart){cap.style.display='flex';
+    const info=tl.cast[seg.who];
+    document.getElementById('who').innerHTML= seg.who==='Narrator'?'':`<span style="color:${info?info.color:'#3a86ff'}">${seg.who}</span>`;
+    document.getElementById('txt').innerHTML=seg.text;}
+  else cap.style.display='none';
+}
+</script></body></html>
