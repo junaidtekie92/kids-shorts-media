@@ -30,7 +30,15 @@ through **Buffer** for the next evening. Shorts keep going through Metricool (se
    `dueAt` = the next day 19:30 Asia/Taipei (`+08:00`) that has no other long video, `assets: [{video:{id}}]`,
    `text` = full description (below), `metadata.youtube = {type: "regularVideo", title, categoryId: "27",
    madeForKids: true, privacy: "public"}`. Buffer's free plan holds max 10 scheduled posts: if full, stop and say so.
-7. **Record** in `ledger.json → long_videos`: `{id, title, publish_at, buffer_post_id, playlist, playlist_added: false}`; commit, push.
+7. **Share for parents (free promotion).** If Buffer has a Pinterest and/or Facebook channel for Hey Kido, also queue one post
+   on each (`addToQueue`) using the same video asset, written for PARENTS, e.g.
+   "A calm 6-minute counting video for toddlers: count moons, ducks and balloons from 3 to 10 🧸 Watch the full video on YouTube: Hey Kido."
+   Pinterest: use the board for that topic (`get_channel` → boards) and set `metadata.pinterest.url` to the YouTube channel
+   https://www.youtube.com/@HeyKidoLearning. Never aim posts at children, never post in groups you don't own.
+   Buffer free plan: 10 queued posts per channel — skip a channel if its queue is full.
+8. **Keyword check (if the vidIQ tools are connected).** Before writing the title, look up 2–3 candidate phrases with vidIQ
+   keyword research and start the title with the one parents search most that truly matches the video.
+9. **Record** in `ledger.json → long_videos`: `{id, title, publish_at, buffer_post_id, playlist, playlist_added: false}`; commit, push.
 
 ## SEO / free promotion rules
 
@@ -48,6 +56,17 @@ through **Buffer** for the next evening. Shorts keep going through Metricool (se
 
 Buffer cannot add videos to playlists. Leave `playlist_added: false`; they are added in YouTube Studio
 (browser) when Junaid is in a chat in the evening.
+
+## Growth levers (legitimate only)
+
+- **Long evergreen videos**: once the channel is phone-verified, every 4th compilation should be a 30–60 minute
+  "Toddler Learning Mix" (counting + animals + colours + stories) — kids watch these on TVs and each one adds many watch hours.
+- **Series & playlists**: name videos as series ("Guess the Animal #2", "Counting Fun #3") and add each to its playlist,
+  so YouTube plays the next one automatically.
+- **Translated titles/descriptions** (Spanish, Hindi, Arabic, Portuguese, Indonesian) on every long video.
+- **Same release time every day.**
+- **Never**: bought views/subscribers, sub-for-sub, misleading titles or tags, re-uploads of other people's videos,
+  keyword stuffing, spam in groups or comments. These get channels demonetized or removed.
 
 ## Free promotion checklist (things done in YouTube Studio when Junaid is in an evening chat)
 
