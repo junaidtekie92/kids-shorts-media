@@ -31,7 +31,7 @@ not yet in `ledger.json → cartoons`). When a series has finished its list, wri
    Title: `<Episode title> | <Series name> Episode N | Cartoon for Kids` (≤ 90 chars).
    Description: 2 sentences about the story and its lesson; `Watch all episodes in the <Series name> playlist.`;
    `#cartoonforkids #kidsstories #toddlers`; `Voices: Kokoro TTS. Illustrations: Twemoji (CC-BY 4.0).`
-   If the Zapier YouTube tools are connected, upload with Zapier instead and add the video to the series playlist
-   (create it if missing: "<Series name> | Hey Kido Cartoons").
+   Uploads go through **Buffer only** (Junaid's choice). Playlists ("<Series name> | Hey Kido Cartoons") are added later
+   in YouTube Studio during an evening chat; record `playlist_added: false`.
 6. Record in `ledger.json → cartoons`: `{id, series, episode, title, publish_at, how, playlist_added}`; commit, push.
 7. If anything fails, stop and say what failed; never post the same episode twice.
