@@ -903,8 +903,12 @@
    "series": "pebble",
    "episode": 1,
    "title": "Pebble Makes a Friend",
-   "status": "rendered_not_scheduled",
-   "seconds": 119
+   "status": "scheduled",
+   "seconds": 119,
+   "publish_at": "2026-12-09T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b190d5e15c75033616e061e",
+   "playlist_added": false
   }
  ]
 }
