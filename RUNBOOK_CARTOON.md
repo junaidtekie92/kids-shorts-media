@@ -9,6 +9,9 @@ not yet in `ledger.json → cartoons`). When a series has finished its list, wri
 `pip install --break-system-packages kokoro-onnx soundfile` (the script downloads the free Kokoro voice model itself).
 
 ## Steps
+0. **First**, if `ledger.json → cartoons` has an entry with `status: "rendered_not_scheduled"` (its mp4 is already in
+   `videos/cartoons/`), schedule that one (step 5) instead of making a new episode, then set its status to `scheduled`.
+   The next new episode in the rotation then follows the last series in the ledger.
 1. Clone `junaidtekie92/kids-shorts-media` (push access) to `/home/claude/kids-shorts-media`.
 2. **Write the script** `tool/cartoon/episodes/<series>_eNN.json` (format: see the top of `tool/cartoon/make_episode.py`
    and `episodes/pebble_e01.json` as the model). Rules:
