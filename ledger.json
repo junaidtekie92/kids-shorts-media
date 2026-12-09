@@ -878,5 +878,13 @@
   }
  ],
  "monthly_limit": 20,
- "publish_time_taipei": "19:00"
+ "publish_time_taipei": "19:00",
+ "direct_uploads": [
+  {
+   "id": "comp01_counting_3_to_10",
+   "published": "2026-12-09",
+   "url": "https://youtu.be/ynTwEHQyFSc",
+   "how": "YouTube Studio in browser"
+  }
+ ]
 }
