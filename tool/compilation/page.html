@@ -7,10 +7,10 @@
 .l{left:0}.r{right:0}
 img{width:230px;height:230px;border-radius:50%;border:8px solid #fff;box-shadow:0 10px 0 rgba(0,0,0,.12)}
 .n{font-size:66px;color:#fff;-webkit-text-stroke:6px #3a86ff;paint-order:stroke fill;margin-top:18px;line-height:1}
-.t{font-size:72px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:7px #ff4d6d;paint-order:stroke fill}
+.t{white-space:pre-line;font-size:72px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:7px #ff4d6d;paint-order:stroke fill}
 .s{font-size:44px;color:#fff;-webkit-text-stroke:5px #8338ec;paint-order:stroke fill;margin-top:16px}
 .full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.big{font-size:110px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:9px #ff4d6d;paint-order:stroke fill}
+.big{font-size:96px;line-height:1.05;color:#ffd23f;-webkit-text-stroke:9px #ff4d6d;paint-order:stroke fill}
 .mid{font-size:60px;color:#fff;-webkit-text-stroke:6px #3a86ff;paint-order:stroke fill;margin-top:20px}
 </style></head><body><div class="bg"></div>
 <div class="dot" style="width:120px;height:120px;left:40px;top:40px;background:#ffd23f"></div>
@@ -19,9 +19,9 @@ img{width:230px;height:230px;border-radius:50%;border:8px solid #fff;box-shadow:
 <div class="dot" style="width:80px;height:80px;right:320px;top:30px;background:#8338ec"></div>
 <div id="c"></div>
 <script>
-const m=new URLSearchParams(location.search).get("m");
+const q=new URLSearchParams(location.search);const m=q.get("m");const g=k=>(q.get(k)||"").replace(/</g,"&lt;");
 const c=document.getElementById('c');
-if(m==='frame') c.innerHTML='<div class="side l"><img src="hey_kido_logo.png"><div class="n">Hey Kido</div></div><div class="side r"><div class="t">Let\'s<br>Count!</div><div class="s">3 to 10</div></div>';
-if(m==='intro') c.innerHTML='<div class="full"><img src="hey_kido_logo.png" style="width:200px;height:200px"><div class="big" style="margin-top:20px">Counting 3 to 10</div><div class="mid">Count along with Hey Kido!</div></div>';
-if(m==='outro') c.innerHTML='<div class="full"><div class="big">Great Job!</div><div class="mid">You counted all the way to 10!</div><img src="hey_kido_logo.png" style="width:170px;height:170px;margin-top:26px"></div>';
+if(m==='frame') c.innerHTML='<div class="side l"><img src="hey_kido_logo.png"><div class="n">Hey Kido</div></div><div class="side r"><div class="t">'+g("rt")+'</div><div class="s">'+g("rs")+'</div></div>';
+if(m==='intro') c.innerHTML='<div class="full"><img src="hey_kido_logo.png" style="width:200px;height:200px"><div class="big" style="margin-top:20px">'+g("t")+'</div><div class="mid">'+g("s")+'</div></div>';
+if(m==='outro') c.innerHTML='<div class="full"><div class="big">'+g("ot")+'</div><div class="mid">'+g("os")+'</div><img src="hey_kido_logo.png" style="width:170px;height:170px;margin-top:26px"></div>';
 </script></body></html>

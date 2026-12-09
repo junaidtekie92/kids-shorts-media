@@ -886,5 +886,15 @@
    "url": "https://youtu.be/ynTwEHQyFSc",
    "how": "YouTube Studio in browser"
   }
+ ],
+ "long_videos": [
+  {
+   "id": "comp01_counting_3_to_10",
+   "title": "Counting 3 to 10 for Kids | Learn Numbers with Moons, Ducks, Fish & More",
+   "publish_at": "2026-12-09T15:2x",
+   "url": "https://youtu.be/ynTwEHQyFSc",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": true
+  }
  ]
 }
