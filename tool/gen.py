@@ -13,6 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOL = os.path.join(ROOT, "tool")
 FPS, W, H = 30, 1080, 1920
 CARD = 3.0          # seconds per card
+GUESS_CARD = 5.0    # guess cards: 2.5 s silhouette, then the reveal
 START = 2.0         # first card starts here
 OUTRO = 3.5         # outro length
 WORDS = "ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE".split()
@@ -106,7 +107,8 @@ def grid(n, top=1080, bottom=1780):
 def build(ep):
     theme = ep.get("theme", "sky")
     k = ep["n"] if ep["type"] == "count" else len(ep["items"])
-    out_t = START + CARD * k + 0.3
+    card = GUESS_CARD if ep["type"] == "guess" else CARD
+    out_t = START + card * k + 0.3
     dur = out_t + OUTRO
     body = [THEMES[theme].format(stars=stars(), dots=dots())]
     body.append(f'<div class="title">{ep["title"]}</div>')
@@ -120,6 +122,20 @@ def build(ep):
             body.append(f'<div class="ic" style="left:{x:.0f}px;top:{y:.0f}px;width:{s:.0f}px;height:{s:.0f}px;'
                         f'animation-delay:{t}s,{out_t}s">{icon(ep["icon"])}</div>')
             cue.append(t)
+    elif ep["type"] == "guess":
+        for i, it in enumerate(ep["items"]):
+            t = START + GUESS_CARD * i
+            r = t + 2.5
+            c = it.get("color") or PALETTE[i % len(PALETTE)]
+            body.append(f'<div class="blk" style="top:470px;animation-delay:{t}s,{r-0.2}s">'
+                        f'<div class="mid" style="color:#333">Who am I?</div>'
+                        f'<div class="cardic" style="filter:brightness(0) drop-shadow(0 0 0 #000)">{icon(it["icon"])}</div>'
+                        f'<div class="sub">{it.get("hint","Can you guess?")}</div></div>')
+            body.append(f'<div class="blk" style="top:470px;animation-delay:{r}s,{t+GUESS_CARD-0.3}s">'
+                        f'<div class="mid" style="color:{c}">{it["big"]}</div>'
+                        f'<div class="cardic">{icon(it["icon"])}</div>'
+                        f'<div class="sub">{it["sub"]}</div></div>')
+            cue += [t, r]
     else:
         for i, it in enumerate(ep["items"]):
             t = START + CARD * i
@@ -191,8 +207,7 @@ def main():
     ep = eps[eid]
     html, dur, cue, out_t = build(ep)
     if "--stills" in sys.argv:
-        k = len(cue)
-        render(html, dur, f"/tmp/{eid}", [START + CARD * (k - 1) + 1.2, out_t + 1.5])
+        render(html, dur, f"/tmp/{eid}", [cue[-1] - 1.3, cue[-1] + 1.2, out_t + 1.5])
         print(f"/tmp/{eid}_*.png")
         return
     os.makedirs(os.path.join(ROOT, "videos"), exist_ok=True)

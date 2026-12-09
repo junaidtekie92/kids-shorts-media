@@ -4606,5 +4606,541 @@
     "kids learning"
    ]
   }
+ },
+ {
+  "id": "g001",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Farm Animal!",
+  "items": [
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "hint": "I give milk.",
+    "sub": "Moo! I am a cow."
+   },
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "hint": "I love mud.",
+    "sub": "Oink! I am a pig."
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "hint": "I have woolly fur.",
+    "sub": "Baa! I am a sheep."
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "hint": "I lay eggs.",
+    "sub": "Cluck! I am a chicken."
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "hint": "I can gallop fast.",
+    "sub": "Neigh! I am a horse."
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Farm Animal! 🐮 Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the farm animal: cow, pig, sheep, chicken and horse.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g002",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess the Wild Animal!",
+  "items": [
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "hint": "I have a long trunk.",
+    "sub": "I am an elephant!"
+   },
+   {
+    "big": "Giraffe",
+    "icon": "1f992",
+    "hint": "I have a very long neck.",
+    "sub": "I am a giraffe!"
+   },
+   {
+    "big": "Zebra",
+    "icon": "1f993",
+    "hint": "I have black and white stripes.",
+    "sub": "I am a zebra!"
+   },
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "hint": "I have a big mane.",
+    "sub": "Roar! I am a lion."
+   },
+   {
+    "big": "Tiger",
+    "icon": "1f42f",
+    "hint": "I have orange stripes.",
+    "sub": "I am a tiger!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Wild Animal! 🦁 Animal Quiz for Kids",
+   "description": "Who am I? Guess the wild animal from its shadow and a clue: elephant, giraffe, zebra, lion and tiger.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g003",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess the Sea Animal!",
+  "items": [
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "hint": "I swim with my fins.",
+    "sub": "I am a fish!"
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "hint": "I am very, very big.",
+    "sub": "I am a whale!"
+   },
+   {
+    "big": "Shark",
+    "icon": "1f988",
+    "hint": "I have sharp teeth.",
+    "sub": "I am a shark!"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "hint": "I carry my shell.",
+    "sub": "I am a turtle!"
+   },
+   {
+    "big": "Penguin",
+    "icon": "1f427",
+    "hint": "I swim, but I cannot fly.",
+    "sub": "I am a penguin!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Sea Animal! 🐳 Ocean Animal Quiz for Kids",
+   "description": "Who am I? Guess the sea animal from its shadow: fish, whale, shark, turtle and penguin.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g004",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess the Pet!",
+  "items": [
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "hint": "I say meow.",
+    "sub": "I am a cat!"
+   },
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "hint": "I wag my tail.",
+    "sub": "Woof! I am a dog."
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "hint": "I have long ears.",
+    "sub": "I am a rabbit!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "hint": "I am small and I squeak.",
+    "sub": "I am a mouse!"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "hint": "I say quack.",
+    "sub": "I am a duck!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Pet! 🐶 Animal Quiz for Toddlers",
+   "description": "Who am I? Guess the animal from its shadow and a clue: cat, dog, rabbit, mouse and duck.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g005",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess Who Can Fly!",
+  "items": [
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "hint": "I hoot at night.",
+    "sub": "Hoo hoo! I am an owl."
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "hint": "I am colourful and copy words.",
+    "sub": "I am a parrot!"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "hint": "I have pretty wings.",
+    "sub": "I am a butterfly!"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "hint": "I make honey.",
+    "sub": "Buzz! I am a bee."
+   },
+   {
+    "big": "Caterpillar",
+    "icon": "1f41b",
+    "hint": "One day I become a butterfly.",
+    "sub": "I am a caterpillar!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Animal! 🦉 Birds and Bugs Quiz for Kids",
+   "description": "Who am I? Guess the animal from its shadow: owl, parrot, butterfly, bee and caterpillar.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g006",
+  "type": "guess",
+  "theme": "night",
+  "title": "Guess the Animal!",
+  "items": [
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "hint": "I hop and say ribbit.",
+    "sub": "I am a frog!"
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "hint": "I have no legs.",
+    "sub": "I am a snake!"
+   },
+   {
+    "big": "Crocodile",
+    "icon": "1f40a",
+    "hint": "I have lots of teeth.",
+    "sub": "I am a crocodile!"
+   },
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "hint": "I have a bushy tail.",
+    "sub": "I am a fox!"
+   },
+   {
+    "big": "Hippo",
+    "icon": "1f99b",
+    "hint": "I love the water.",
+    "sub": "I am a hippo!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Animal! 🐸 Animal Quiz for Kids",
+   "description": "Who am I? Guess the animal from its shadow: frog, snake, crocodile, fox and hippo.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "learn animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s001",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Little Duck Finds a Friend",
+  "items": [
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "Little Duck<br>was lonely."
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "Hello! said<br>Frog."
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Fish said<br>hello too!"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "Turtle came<br>to play."
+   },
+   {
+    "big": "Friends!",
+    "icon": "2764",
+    "sub": "Now Duck has<br>many friends!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Be a good<br>friend!",
+  "yt": {
+   "title": "Little Duck Finds a Friend 🦆 Short Story for Kids",
+   "description": "A gentle short story for toddlers: Little Duck is lonely, until Frog, Fish and Turtle come to say hello and play.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s002",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Bunny Shares",
+  "items": [
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "Bunny was<br>hungry."
+   },
+   {
+    "big": "Carrot",
+    "icon": "1f955",
+    "sub": "Bunny found<br>a carrot!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Mouse was<br>hungry too."
+   },
+   {
+    "big": "Share",
+    "icon": "2764",
+    "sub": "Bunny shared<br>the carrot."
+   },
+   {
+    "big": "Kind!",
+    "icon": "2b50",
+    "sub": "Sharing is<br>kind!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sharing is<br>caring!",
+  "yt": {
+   "title": "Bunny Shares 🐰 Short Story About Sharing for Kids",
+   "description": "A short story about sharing: Bunny finds a carrot and shares it with hungry Mouse.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s003",
+  "type": "cards",
+  "theme": "night",
+  "title": "Time for Bed",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "The sun<br>goes down."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "The moon<br>comes up."
+   },
+   {
+    "big": "Stars",
+    "icon": "2b50",
+    "sub": "The stars<br>twinkle."
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Owl says<br>hoo hoo."
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Teddy says<br>goodnight!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sleep tight!",
+  "yt": {
+   "title": "Time for Bed 🌙 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: the sun goes down, the moon comes up, the stars twinkle and Teddy says goodnight.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s004",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Busy Bee",
+  "items": [
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "Bee flies<br>to a flower."
+   },
+   {
+    "big": "Flower",
+    "icon": "1f33c",
+    "sub": "The flower<br>is yellow."
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "Butterfly<br>says hi!"
+   },
+   {
+    "big": "Tree",
+    "icon": "1f333",
+    "sub": "Bee flies home<br>to rest."
+   },
+   {
+    "big": "Yay!",
+    "icon": "2b50",
+    "sub": "Busy day,<br>Bee!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Good job,<br>Bee!",
+  "yt": {
+   "title": "Busy Bee 🐝 Short Story for Kids",
+   "description": "A short story for toddlers: Busy Bee visits a yellow flower, says hi to Butterfly and flies home to rest.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s005",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Puppy Helps",
+  "items": [
+   {
+    "big": "Kitten",
+    "icon": "1f431",
+    "sub": "Kitten had<br>a ball."
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "The ball<br>rolled away!"
+   },
+   {
+    "big": "Puppy",
+    "icon": "1f436",
+    "sub": "Puppy found<br>the ball."
+   },
+   {
+    "big": "Help",
+    "icon": "2764",
+    "sub": "Puppy gave<br>it back."
+   },
+   {
+    "big": "Thanks!",
+    "icon": "2b50",
+    "sub": "Thank you,<br>Puppy!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Helping<br>is kind!",
+  "yt": {
+   "title": "Puppy Helps 🐶 Short Story About Helping for Kids",
+   "description": "A short story about helping: Kitten's ball rolls away and Puppy brings it back. Thank you, Puppy!\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
  }
 ]

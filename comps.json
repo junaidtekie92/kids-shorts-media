@@ -51,6 +51,43 @@
   "playlist": "Counting for Kids | Learn Numbers with Hey Kido"
  },
  {
+  "id": "comp09_guess_the_animal",
+  "clips": [
+   "g001",
+   "g002",
+   "e003",
+   "g003",
+   "g004",
+   "e009",
+   "g005",
+   "g006",
+   "e017",
+   "e114"
+  ],
+  "intro_title": "Guess the Animal!",
+  "intro_sub": "Look at the shadow. Who is it?",
+  "side_title": "Who\nam I?",
+  "side_sub": "Guess the animal!",
+  "outro_sub": "You are a super guesser!",
+  "yt": {
+   "title": "Guess the Animal for Kids | Animal Quiz Game for Toddlers | Animal Sounds",
+   "description": "Who am I? Play a fun guessing game with Hey Kido! Look at the animal's shadow, listen to the clue, shout your answer, then see if you were right. Farm animals, wild animals, sea animals, pets, birds and bugs, plus animal sounds.",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "animals for toddlers",
+    "animal sounds for kids",
+    "learn animals",
+    "toddler learning videos",
+    "preschool learning",
+    "kids education",
+    "guessing game for kids",
+    "farm animals"
+   ]
+  },
+  "playlist": "Animals for Kids | Hey Kido"
+ },
+ {
   "id": "comp03_animal_sounds_and_animals",
   "clips": [
    "e003",
@@ -94,6 +131,42 @@
    ]
   },
   "playlist": "Animals for Kids | Hey Kido"
+ },
+ {
+  "id": "comp10_short_stories_and_bedtime",
+  "clips": [
+   "s001",
+   "s002",
+   "s005",
+   "s004",
+   "e067",
+   "s003",
+   "e062",
+   "e106",
+   "e102"
+  ],
+  "intro_title": "Story Time!",
+  "intro_sub": "Short stories about friends, sharing and bedtime",
+  "side_title": "Story\nTime!",
+  "side_sub": "Friends  Sharing  Bedtime",
+  "outro_sub": "Sweet dreams, little one!",
+  "yt": {
+   "title": "Short Stories for Toddlers | Friendship, Sharing & Bedtime Stories for Kids",
+   "description": "Story time with Hey Kido! Gentle short stories for toddlers and preschoolers about making friends, sharing and helping, followed by a calm bedtime story with the moon and stars.",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories for kids",
+    "stories about sharing",
+    "kindness for kids",
+    "toddler learning videos",
+    "preschool learning",
+    "kids education",
+    "calm videos for toddlers",
+    "story time"
+   ]
+  },
+  "playlist": "Stories & Bedtime | Hey Kido"
  },
  {
   "id": "comp04_abc_colours_fruits",
