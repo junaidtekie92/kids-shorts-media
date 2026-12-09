@@ -1,35 +1,54 @@
-# Kids Shorts – overnight run
+# Hey Kido – monthly publishing run
 
-Each run makes **one** new kids Short and schedules it on Junaid's YouTube kids channel through Metricool.
-Videos are released at 3 fixed times a day; making them is faster than releasing them, so a queue builds up.
+Metricool's free plan publishes at most **20 posts per calendar month**. Posts over the limit fail with
+"You have reached your Metricool account limit". So once a month we schedule exactly the posts the
+next month can take, spread out, and we only make new videos when the stock of unpublished ones runs low.
 
-## Steps for one run
+## ledger.json
 
-1. **Get the repo.** Attach `junaidtekie92/kids-shorts-media` with push access, then
-   `git clone --depth 1 https://github.com/junaidtekie92/kids-shorts-media /home/claude/kids-shorts-media`.
-2. **Pick the episode.** The first entry of `episodes.json` whose `id` is not in `ledger.json → done`.
-   - If every episode is done, add 10 new ones to `episodes.json` in the same format first.
-     Use only icons that exist in `tool/icons/` (Twemoji codes), keep every fact simple and true
-     (a banana is yellow, a cow says "Moo"), vary the theme (`sky`, `night`, `beach`, `candy`),
-     the type (`count` or `cards`) and the subject, and never repeat an existing title.
-3. **Check the look.** `python3 tool/gen.py ID --stills`, open the two PNGs in `/tmp` and look at them.
-   Text must not overlap or run off the screen. Fix the spec if it does.
-4. **Render.** `python3 tool/gen.py ID` writes `videos/ID.mp4`.
-5. **Push the video.** Commit `videos/ID.mp4` and push to `main`
-   (`git -c push.negotiate=true push origin main`).
-   Its public link is `https://raw.githubusercontent.com/junaidtekie92/kids-shorts-media/main/videos/ID.mp4`.
-6. **Pick the release time.** Slots are `ledger.json → slots_taipei` (Asia/Taipei).
-   Use the earliest slot that is later than both (a) the latest `publish_at` in `ledger.json → done`
-   and (b) now + 30 minutes.
-7. **Schedule it.** First call Metricool `getScheduledPosts` and make sure this video is not already
-   scheduled (no duplicates). Then `createScheduledPost` with `blogId` `8397036`, the raw link as `media`,
-   provider `youtube`, `text` = `yt.description`, and
-   `youtubeData = {title: yt.title, type: "short", privacy: "public", tags: yt.tags, category: "EDUCATION",
-   madeForKids: true, isAiGeneratedContent: false}`.
-8. **Record it.** Append `{"id", "publish_at", "metricool_id"}` to `ledger.json → done`, commit, push.
+`done` lists every video that was ever scheduled, with `status`:
+- `published` – went live on YouTube
+- `expected` – scheduled inside the monthly limit, not yet live
+- `failed_limit` – its Metricool post failed (over the limit), so the video is still unpublished and can be scheduled again
+- `queued` – scheduled again by a monthly run (it has a new `publish_at` and `metricool_id`)
+
+## Steps for one monthly run (runs around the 26th, plans the NEXT calendar month)
+
+1. **Get the repo.** Attach `junaidtekie92/kids-shorts-media` with push access and clone it to
+   `/home/claude/kids-shorts-media`.
+2. **Update statuses.** For every `expected` or `queued` entry whose `publish_at` is in the past, look it up
+   with Metricool `getScheduledPosts` (brand `8397036`, Asia/Taipei; ask for 2 days at a time, longer ranges are too big)
+   and set `status` to `published` or `failed_limit` from the YouTube provider status.
+3. **Count the next month.** Fetch Metricool posts for the next calendar month (in chunks) and count YouTube posts
+   that are not drafts. Free slots = `monthly_limit` (20) minus that count. If 0, stop.
+4. **Choose release days.** Spread the free slots evenly over the month (about one every 1–2 days), at
+   `publish_time_taipei` (19:00 Asia/Taipei). Never two on the same day.
+5. **Pick videos.** Take `failed_limit` entries first (oldest first; their video is already at
+   `videos/ID.mp4`), then episodes from `episodes.json` that are not in the ledger at all
+   (render them with `python3 tool/gen.py ID` after checking `--stills`, and push the mp4).
+   Only if fewer than 20 unpublished videos would be left afterwards, add 10 new episodes to `episodes.json`
+   (only icons in `tool/icons/`, simple true facts, varied themes and subjects, no repeated titles).
+6. **Write search-friendly text (SEO)** for each one, from what the video really shows:
+   - **Title** (under 70 characters): the phrase a parent would type goes first, then the detail, then one emoji.
+     Examples: `Counting 1 to 8 for Kids | Learn Numbers with Cookies 🍪`,
+     `ABC Phonics A to E for Toddlers | A is for Apple 🍎`, `Animal Sounds for Kids | Cow, Dog, Cat, Duck 🐮`,
+     `Learn Colours for Toddlers | Red, Yellow, Green 🌈`.
+   - **Description**: 2–3 plain sentences saying what the child learns, using the same key phrases naturally
+     (e.g. "learn numbers", "counting for toddlers", "preschool learning"); then
+     `New learning Shorts from Hey Kido every few days.`; then 3 relevant hashtags, e.g. `#shorts #learnnumbers #toddlerlearning`;
+     then `Illustrations: Twemoji (CC-BY 4.0).`
+   - **Tags**: 8–12, broad and specific (e.g. "counting for kids", "learn numbers", "numbers 1 to 10",
+     "toddler learning videos", "preschool learning", "kids education", "cookies").
+   - Never misleading or stuffed: every word must match the video (YouTube removes misleading metadata).
+7. **Schedule each** with Metricool `createScheduledPost`: `blogId` `8397036`, media
+   `https://raw.githubusercontent.com/junaidtekie92/kids-shorts-media/main/videos/ID.mp4`, provider `youtube`,
+   `text` = description, `youtubeData = {title, type: "short", privacy: "public", tags, category: "EDUCATION",
+   madeForKids: true, isAiGeneratedContent: false}`. Check first that the same video is not already scheduled that month.
+8. **Record** each as `status: "queued"` with the new `publish_at` and `metricool_id`, commit and push.
 
 ## Rules
 
-- Only our own original animations. Never download or re-use anyone else's video, music or characters.
+- Never schedule more than 20 YouTube posts in one calendar month.
+- Only our own original animations. Never re-use anyone else's video, music or characters.
 - Always `madeForKids: true`.
-- One video per run. If any step fails, stop and say what failed; do not post twice.
+- If any step fails, stop and say what failed; do not post twice.
