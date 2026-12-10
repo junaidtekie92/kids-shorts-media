@@ -1,0 +1,102 @@
+{
+ "id": "rex_e01",
+ "series": "rex",
+ "title": "Rex Learns to Roar Softly",
+ "next": "Nessa's Long Neck",
+ "scenes": [
+  {
+   "bg": "forest",
+   "cast": [
+    {"name": "Rex", "x": 0.5, "enter": "pop"}
+   ],
+   "props": [
+    {"icon": "2600", "x": 0.8, "y": 0.12, "size": 0.16}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "In a sunny green forest, long, long ago, lived a little dinosaur."},
+    {"who": "Rex", "text": "Hi! I'm Rex! I'm a little T. rex!", "action": "hop"},
+    {"who": "Rex", "text": "And I have the biggest roar in the whole forest!"},
+    {"who": "Narrator", "text": "Rex took a big, deep breath. He opened his mouth wide..."},
+    {"who": "Rex", "text": "ROOOAAAR!", "action": "spin"}
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {"name": "Rex", "x": 0.25, "enter": "none"},
+    {"name": "Nessa", "x": 0.7, "enter": "right", "size": 1.2}
+   ],
+   "props": [
+    {"icon": "1f98b", "x": 0.5, "y": 0.2, "size": 0.12},
+    {"icon": "1f99c", "x": 0.88, "y": 0.18, "size": 0.14}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "The butterfly flew away. The parrot flapped up high. And Nessa jumped!"},
+    {"who": "Nessa", "text": "Oh my! Rex, that roar was so loud! It made me jump.", "action": "wiggle"},
+    {"who": "Rex", "text": "Oh no. I didn't want to scare you, Nessa."},
+    {"who": "Narrator", "text": "Rex looked down at his feet. He felt a little sad."},
+    {"who": "Nessa", "text": "I know, Rex. You are a kind little dinosaur."},
+    {"who": "Nessa", "text": "But the baby birds are sleeping in the trees right now."},
+    {"who": "Rex", "text": "But roaring is fun! What can I do?"}
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {"name": "Rex", "x": 0.2, "enter": "none"},
+    {"name": "Nessa", "x": 0.5, "enter": "none", "size": 1.2},
+    {"name": "Crocky", "x": 0.8, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Crocky", "text": "Ha ha! Hello, friends! Who made that giant noise?", "action": "hop"},
+    {"who": "Rex", "text": "It was me, Crocky. My roar is too big."},
+    {"who": "Crocky", "text": "I have big teeth, but I give soft, gentle smiles. Look!", "action": "wiggle"},
+    {"who": "Nessa", "text": "Rex, you can have a big roar and a soft roar."},
+    {"who": "Nessa", "text": "A big roar for outside games. A soft roar for quiet times."},
+    {"who": "Rex", "text": "A soft roar? I never tried a soft roar!"}
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {"name": "Rex", "x": 0.2, "enter": "none"},
+    {"name": "Nessa", "x": 0.5, "enter": "none", "size": 1.2},
+    {"name": "Crocky", "x": 0.8, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f989", "x": 0.35, "y": 0.18, "size": 0.12}
+   ],
+   "lines": [
+    {"who": "Crocky", "text": "Let's practise! First, take a slow breath in."},
+    {"who": "Narrator", "text": "Can you breathe in slowly with Rex? In... and out."},
+    {"who": "Rex", "text": "Rawr.", "action": "wiggle"},
+    {"who": "Crocky", "text": "Ha ha! Did you hear that? So soft, like a little whisper!"},
+    {"who": "Nessa", "text": "Oh, Rex! That was a lovely soft roar!", "action": "hop"},
+    {"who": "Narrator", "text": "Now it's your turn. Can you do a soft little roar? Rawr."},
+    {"who": "Rex", "text": "The baby birds are still sleeping. My soft roar worked!", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Rex", "x": 0.2, "enter": "none"},
+    {"name": "Nessa", "x": 0.5, "enter": "none", "size": 1.2},
+    {"name": "Crocky", "x": 0.8, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f98b", "x": 0.35, "y": 0.2, "size": 0.12},
+    {"icon": "2764", "x": 0.65, "y": 0.16, "size": 0.12}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Later, the friends went out to the big open field to play."},
+    {"who": "Crocky", "text": "Out here, it's time for a big outside roar!"},
+    {"who": "Narrator", "text": "Let's count with Rex. One... two... three!"},
+    {"who": "Rex", "text": "ROOOAAAR!", "action": "spin"},
+    {"who": "Nessa", "text": "Hooray! That is the perfect place for a big roar!", "action": "wiggle"},
+    {"who": "Rex", "text": "Big roars outside. Soft roars for quiet times. I can do both!"},
+    {"who": "Narrator", "text": "Being gentle means thinking about our friends. Well done, Rex!"},
+    {"who": "Narrator", "text": "Can you do one more soft roar to say goodbye? Rawr! Bye-bye!"}
+   ]
+  }
+ ]
+}
