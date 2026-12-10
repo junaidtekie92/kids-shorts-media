@@ -937,6 +937,18 @@
       "how": "buffer",
       "buffer_post_id": "6b1956ffdbd5153a0d93e02b",
       "playlist_added": false
+    },
+    {
+      "id": "rex_e01",
+      "series": "rex",
+      "episode": 1,
+      "title": "Rex Learns to Roar Softly",
+      "status": "scheduled",
+      "seconds": 126,
+      "publish_at": "2026-12-11T17:30",
+      "how": "buffer",
+      "buffer_post_id": "6b1aaad6619aa8b764fd5d4a",
+      "playlist_added": false
     }
   ]
 }
