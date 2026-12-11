@@ -1,0 +1,313 @@
+{
+ "id": "bibi_e01",
+ "series": "bibi",
+ "title": "All Aboard, Bibi!",
+ "next": "Carlo Slows Down",
+ "scenes": [
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Bibi",
+     "x": 0.5,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Once upon a time, in a busy little town, there lived a happy bus called Bibi."
+    },
+    {
+     "who": "Bibi",
+     "text": "Beep beep! Good morning! I'm Bibi the bus!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Every morning, Bibi drives around town and picks up friends."
+    },
+    {
+     "who": "Bibi",
+     "text": "My seats are empty. Let's go and fill them up!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you count the friends with Bibi? Let's go!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Bibi",
+     "x": 0.35,
+     "enter": "none"
+    },
+    {
+     "name": "Carlo",
+     "x": 0.75,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f436",
+     "x": 0.55,
+     "y": 0.6,
+     "size": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "Carlo",
+     "text": "Vroom, vroom! Hi, Bibi! Where are you going?",
+     "action": "spin"
+    },
+    {
+     "who": "Bibi",
+     "text": "Hi, Carlo! I'm picking up friends. Look, here is my first stop!"
+    },
+    {
+     "who": "Narrator",
+     "text": "A little puppy was waiting at the bus stop. Woof woof!"
+    },
+    {
+     "who": "Bibi",
+     "text": "All aboard, Puppy! Hop on!",
+     "action": "hop"
+    },
+    {
+     "who": "Carlo",
+     "text": "How many friends are on the bus now?"
+    },
+    {
+     "who": "Narrator",
+     "text": "Let's count! One puppy. One!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Bibi",
+     "x": 0.3,
+     "enter": "none"
+    },
+    {
+     "name": "Tilly",
+     "x": 0.75,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f431",
+     "x": 0.55,
+     "y": 0.6,
+     "size": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tilly",
+     "text": "Toot toot! Hello, Bibi! I know every stop in town.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Tilly",
+     "text": "The next stop is Flower Street!"
+    },
+    {
+     "who": "Narrator",
+     "text": "At Flower Street, a little kitten was waiting. Meow!"
+    },
+    {
+     "who": "Bibi",
+     "text": "All aboard, Kitten! There's room for you!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Now let's count. Puppy, one. Kitten, two. Two friends!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Bibi",
+     "x": 0.25,
+     "enter": "none"
+    },
+    {
+     "name": "Hop",
+     "x": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f437",
+     "x": 0.48,
+     "y": 0.62,
+     "size": 0.26
+    },
+    {
+     "icon": "1f43b",
+     "x": 0.62,
+     "y": 0.62,
+     "size": 0.26
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Whirr, whirr! Up in the sky came Hop the helicopter."
+    },
+    {
+     "who": "Hop",
+     "text": "Hello, Bibi! From up here, I can see everything!",
+     "action": "spin"
+    },
+    {
+     "who": "Hop",
+     "text": "Two more friends are waiting by the big tree!"
+    },
+    {
+     "who": "Bibi",
+     "text": "Thank you, Hop! All aboard, Piggy! All aboard, Bear!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Let's count again. One, two, three, four. Four friends!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Bibi",
+     "x": 0.3,
+     "enter": "none"
+    },
+    {
+     "name": "Carlo",
+     "x": 0.72,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f986",
+     "x": 0.52,
+     "y": 0.62,
+     "size": 0.26
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "At the last stop, a little duck flapped her wings. Quack quack!"
+    },
+    {
+     "who": "Bibi",
+     "text": "Oh no! Is there room for one more?"
+    },
+    {
+     "who": "Carlo",
+     "text": "Look, Bibi! There is one empty seat!",
+     "action": "hop"
+    },
+    {
+     "who": "Bibi",
+     "text": "Hooray! All aboard, Duck!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you count with me? One, two, three, four, five! Five friends!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Carlo",
+     "x": 0.14,
+     "enter": "none"
+    },
+    {
+     "name": "Bibi",
+     "x": 0.4,
+     "enter": "none"
+    },
+    {
+     "name": "Tilly",
+     "x": 0.64,
+     "enter": "left"
+    },
+    {
+     "name": "Hop",
+     "x": 0.86,
+     "enter": "pop",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f388",
+     "x": 0.28,
+     "y": 0.18,
+     "size": 0.2
+    },
+    {
+     "icon": "1f388",
+     "x": 0.72,
+     "y": 0.15,
+     "size": 0.18
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Bibi drove all her friends to the sunny park."
+    },
+    {
+     "who": "Bibi",
+     "text": "Here we are! Everybody off. Have fun!",
+     "action": "hop"
+    },
+    {
+     "who": "Tilly",
+     "text": "Five happy friends at the park!"
+    },
+    {
+     "who": "Hop",
+     "text": "Whirr! I can see them playing!",
+     "action": "spin"
+    },
+    {
+     "who": "Carlo",
+     "text": "Bibi, you are the best bus in town!"
+    },
+    {
+     "who": "Bibi",
+     "text": "Thank you, friends! Beep beep!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you count to five today? One, two, three, four, five! Goodbye, friends!"
+    }
+   ]
+  }
+ ]
+}
