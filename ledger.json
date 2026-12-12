@@ -977,6 +977,18 @@
    "how": "buffer",
    "buffer_post_id": "6b1bfb07c493c6a0e725b5e3",
    "playlist_added": false
+  },
+  {
+   "id": "pebble_e02",
+   "series": "pebble",
+   "episode": 2,
+   "title": "Sharing Is Fun",
+   "status": "scheduled",
+   "seconds": 121,
+   "publish_at": "2026-12-13T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1d4a9deb81417f370ec4e0",
+   "playlist_added": false
   }
  ]
 }
