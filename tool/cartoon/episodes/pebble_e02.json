@@ -1,0 +1,115 @@
+{
+ "id": "pebble_e02",
+ "series": "pebble",
+ "title": "Sharing Is Fun",
+ "next": "Tuck Takes His Time",
+ "scenes": [
+  {
+   "bg": "snow",
+   "cast": [
+    {"name": "Benny", "x": 0.5, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "One sunny morning in the snowy land, Benny was hopping, hop, hop, hop!"},
+    {"who": "Benny", "text": "Hop, hop, hop! I'm hungry! What can I find to eat?", "action": "hop"},
+    {"who": "Narrator", "text": "Benny looked behind a big snowy rock. And what did he see?"}
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {"name": "Benny", "x": 0.3, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f353", "x": 0.58, "y": 0.66, "size": 0.16},
+    {"icon": "1f353", "x": 0.7, "y": 0.66, "size": 0.16},
+    {"icon": "1f353", "x": 0.82, "y": 0.66, "size": 0.16}
+   ],
+   "lines": [
+    {"who": "Benny", "text": "Strawberries! Red, juicy strawberries!", "action": "spin"},
+    {"who": "Narrator", "text": "Let's count the strawberries together. One... two... three!"},
+    {"who": "Benny", "text": "Three strawberries, all for me! Yum, yum!", "action": "wiggle"}
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {"name": "Benny", "x": 0.25, "enter": "none"},
+    {"name": "Dot", "x": 0.75, "enter": "right"}
+   ],
+   "props": [
+    {"icon": "1f353", "x": 0.42, "y": 0.7, "size": 0.13},
+    {"icon": "1f353", "x": 0.5, "y": 0.7, "size": 0.13},
+    {"icon": "1f353", "x": 0.58, "y": 0.7, "size": 0.13}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Just then, Dot came waddling by. She was singing a little song."},
+    {"who": "Dot", "text": "La la la! Quack! Oh, hello, Benny!", "action": "wiggle"},
+    {"who": "Dot", "text": "Wow, strawberries! They look so yummy."},
+    {"who": "Narrator", "text": "Dot looked a little hungry too. Benny looked at his strawberries."},
+    {"who": "Benny", "text": "Hmm. They are all mine... but Dot looks sad."},
+    {"who": "Narrator", "text": "How do you think Dot feels? Benny had an idea."}
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {"name": "Benny", "x": 0.25, "enter": "none"},
+    {"name": "Dot", "x": 0.75, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f353", "x": 0.42, "y": 0.7, "size": 0.13},
+    {"icon": "1f353", "x": 0.58, "y": 0.7, "size": 0.13}
+   ],
+   "lines": [
+    {"who": "Benny", "text": "Dot, would you like a strawberry? Here, this one is for you!", "action": "hop"},
+    {"who": "Dot", "text": "For me? Oh, thank you, Benny! You are so kind!", "action": "spin"},
+    {"who": "Narrator", "text": "Dot smiled a big smile. And Benny felt warm and happy inside."},
+    {"who": "Benny", "text": "Sharing made me happy too! That's funny!", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {"name": "Pebble", "x": 0.14, "enter": "left"},
+    {"name": "Benny", "x": 0.38, "enter": "none"},
+    {"name": "Dot", "x": 0.62, "enter": "none"},
+    {"name": "Tuck", "x": 0.86, "enter": "right", "size": 0.85}
+   ],
+   "props": [
+    {"icon": "1f353", "x": 0.5, "y": 0.78, "size": 0.12}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Then Pebble came sliding in, and slow Tuck came too."},
+    {"who": "Pebble", "text": "Wheee! Hello, friends! What are you doing?", "action": "spin"},
+    {"who": "Tuck", "text": "Hello... everyone. Are those... strawberries?"},
+    {"who": "Benny", "text": "Yes! There is one more. Let's share it with everyone!"},
+    {"who": "Dot", "text": "We can cut it into little pieces. One for each friend!", "action": "wiggle"},
+    {"who": "Narrator", "text": "One piece for Pebble, one for Benny, one for Dot, and one for Tuck."},
+    {"who": "Pebble", "text": "Yummy! Thank you, Benny!", "action": "hop"},
+    {"who": "Tuck", "text": "Thank you... Benny. Sharing is... delicious."}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Pebble", "x": 0.2, "enter": "none"},
+    {"name": "Benny", "x": 0.42, "enter": "none"},
+    {"name": "Dot", "x": 0.62, "enter": "none"},
+    {"name": "Tuck", "x": 0.82, "enter": "none", "size": 0.85}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.15, "size": 0.2},
+    {"icon": "2764", "x": 0.52, "y": 0.12, "size": 0.18},
+    {"icon": "2b50", "x": 0.75, "y": 0.18, "size": 0.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "That night, the four friends sat together under the stars."},
+    {"who": "Benny", "text": "Today I learned something. When we share, everyone is happy!", "action": "wiggle"},
+    {"who": "Dot", "text": "Sharing is caring!"},
+    {"who": "Narrator", "text": "What can you share with a friend today? A toy? A snack? A hug?"},
+    {"who": "Narrator", "text": "Sharing is fun! Goodnight, friends."}
+   ]
+  }
+ ]
+}
