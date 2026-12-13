@@ -1,0 +1,306 @@
+{
+ "id": "ruby_e02",
+ "series": "ruby",
+ "title": "Sunny Is So Hot",
+ "next": "Counting Stars",
+ "scenes": [
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.3,
+     "enter": "pop"
+    },
+    {
+     "name": "Zib",
+     "x": 0.7,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f30d",
+     "x": 0.14,
+     "y": 0.22,
+     "size": 0.24
+    },
+    {
+     "icon": "2b50",
+     "x": 0.6,
+     "y": 0.12,
+     "size": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Good morning, space! Ruby the little rocket woke up with a big smile."
+    },
+    {
+     "who": "Ruby",
+     "text": "Good morning, Zib! Look how bright it is today!",
+     "action": "hop"
+    },
+    {
+     "who": "Zib",
+     "text": "Hee hee! So bright! Where does all this light come from?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Ruby",
+     "text": "It comes from our friend Sunny. Let's go and visit her!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Ready to fly? Count with me. Three... two... one..."
+    },
+    {
+     "who": "Ruby",
+     "text": "Blast off! Whoooosh!",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.42,
+     "enter": "none"
+    },
+    {
+     "name": "Sunny",
+     "x": 0.76,
+     "enter": "pop",
+     "size": 1.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Ruby and Zib flew toward a big, golden, glowing ball."
+    },
+    {
+     "who": "Sunny",
+     "text": "Hello, Ruby! Hello, Zib! Welcome to my sunny home!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Zib",
+     "text": "Wow, Sunny! You are so big and so bright!",
+     "action": "hop"
+    },
+    {
+     "who": "Sunny",
+     "text": "I am a star! A big, hot, shining star."
+    },
+    {
+     "who": "Zib",
+     "text": "A star? But stars look so tiny, hee hee!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Sunny",
+     "text": "Other stars look tiny because they are far, far away."
+    },
+    {
+     "who": "Narrator",
+     "text": "That's true! The Sun is a star. It is the closest star to us."
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.44,
+     "enter": "none"
+    },
+    {
+     "name": "Sunny",
+     "x": 0.78,
+     "enter": "none",
+     "size": 1.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "Zib",
+     "text": "Can I give you a big hug, Sunny?"
+    },
+    {
+     "who": "Sunny",
+     "text": "Oh no, little Zib. Please stay back. I am very, very hot!"
+    },
+    {
+     "who": "Ruby",
+     "text": "Phew! I can feel it from here. It's so warm!"
+    },
+    {
+     "who": "Sunny",
+     "text": "We can still be friends from far away. Let's wave instead!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you wave to Sunny? Wave, wave, wave!"
+    },
+    {
+     "who": "Zib",
+     "text": "Hee hee! A wave is a hug from far away!",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Sunny",
+     "x": 0.16,
+     "enter": "none",
+     "size": 0.9
+    },
+    {
+     "name": "Ruby",
+     "x": 0.5,
+     "enter": "left"
+    },
+    {
+     "name": "Zib",
+     "x": 0.8,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f333",
+     "x": 0.36,
+     "y": 0.66,
+     "size": 0.32
+    },
+    {
+     "icon": "1f33c",
+     "x": 0.66,
+     "y": 0.78,
+     "size": 0.16
+    },
+    {
+     "icon": "1f3e0",
+     "x": 0.92,
+     "y": 0.68,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruby",
+     "text": "Sunny, what do you do all day?"
+    },
+    {
+     "who": "Sunny",
+     "text": "I send my light and warmth all the way to Earth!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Sunlight helps us see. It makes the daytime bright."
+    },
+    {
+     "who": "Narrator",
+     "text": "Sunlight keeps us warm, and it helps flowers and trees grow."
+    },
+    {
+     "who": "Ruby",
+     "text": "Can you make your arms grow tall, like a flower in the sun?",
+     "action": "hop"
+    },
+    {
+     "who": "Zib",
+     "text": "The flowers are growing! Hee hee! Thank you, Sunny!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Sunny",
+     "text": "You're welcome! I love helping my friends on Earth."
+    },
+    {
+     "who": "Narrator",
+     "text": "Remember, never look right at the Sun. It is too bright for our eyes."
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.22,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.46,
+     "enter": "none"
+    },
+    {
+     "name": "Sunny",
+     "x": 0.78,
+     "enter": "none",
+     "size": 1.1
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f30d",
+     "x": 0.12,
+     "y": 0.2,
+     "size": 0.2
+    },
+    {
+     "icon": "2b50",
+     "x": 0.6,
+     "y": 0.1,
+     "size": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruby",
+     "text": "Thank you, Sunny! Now we know you are a star.",
+     "action": "hop"
+    },
+    {
+     "who": "Zib",
+     "text": "And you keep everybody warm and bright!"
+    },
+    {
+     "who": "Sunny",
+     "text": "Goodbye, friends! I'll shine on you every morning.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Tomorrow morning, feel the warm sunshine and say, thank you, Sunny!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Next time, Ruby and Zib will count the stars. See you soon!"
+    }
+   ]
+  }
+ ]
+}
