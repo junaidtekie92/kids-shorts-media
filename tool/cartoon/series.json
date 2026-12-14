@@ -388,5 +388,104 @@
     "idea": "The vehicles park, say goodnight, and rest for tomorrow. Lesson: calm bedtime."
    }
   ]
+ },
+ {
+  "id": "nova",
+  "name": "AI for Kids with Nova",
+  "logo_icon": "1f916",
+  "default_bg": "candy",
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.9
+  },
+  "characters": [
+   {
+    "name": "Nova",
+    "icon": "1f916",
+    "voice": "bf_lily",
+    "color": "#3a86ff",
+    "about": "a friendly, curious robot who explains AI simply and honestly",
+    "speed": 0.95
+   },
+   {
+    "name": "Mia",
+    "icon": "1f467",
+    "voice": "af_aoede",
+    "color": "#ff4d6d",
+    "about": "a curious girl who asks lots of questions",
+    "speed": 0.92
+   },
+   {
+    "name": "Leo",
+    "icon": "1f466",
+    "voice": "am_liam",
+    "color": "#2b9348",
+    "about": "a playful boy who loves games and puzzles",
+    "speed": 0.97
+   }
+  ],
+  "premise": "Nova the robot helps Mia and Leo discover what AI is, how it learns, and how to use it safely — simple, true and fun, for ages 4–8.",
+  "episodes": [
+   {
+    "n": 1,
+    "title": "Meet Nova the Robot",
+    "idea": "Mia and Leo meet Nova, a friendly robot. A robot is a machine that follows instructions; some robots use AI. Fact: what a robot is."
+   },
+   {
+    "n": 2,
+    "title": "What Is AI?",
+    "idea": "Nova explains that AI is a computer program that learns from lots of examples, so it can help people. Fact: what AI is."
+   },
+   {
+    "n": 3,
+    "title": "Learning From Examples",
+    "idea": "Mia shows Nova many cat and dog pictures; after lots of examples Nova can tell them apart. Fact: AI learns from examples."
+   },
+   {
+    "n": 4,
+    "title": "Nova Sorts the Fruit",
+    "idea": "Nova sorts fruit into groups by colour: red, yellow, green. Fact: AI is good at sorting things into groups."
+   },
+   {
+    "n": 5,
+    "title": "What Comes Next?",
+    "idea": "Pattern games: red, blue, red, blue... AI is very good at finding patterns. Lesson: patterns."
+   },
+   {
+    "n": 6,
+    "title": "How Nova Sees",
+    "idea": "Nova's camera is like eyes; to a computer a picture is lots of tiny coloured dots called pixels. Fact: computer vision."
+   },
+   {
+    "n": 7,
+    "title": "How Nova Listens",
+    "idea": "Nova's microphone is like ears; voice helpers turn sounds into words. Fact: speech recognition."
+   },
+   {
+    "n": 8,
+    "title": "Oops! Nova Makes a Mistake",
+    "idea": "Nova calls a fox a dog. AI can make mistakes, so people check its answers. Lesson: always check with a grown-up."
+   },
+   {
+    "n": 9,
+    "title": "AI Helpers Everywhere",
+    "idea": "Maps that find the way, helpers that understand our voice, and AI that helps doctors look at pictures of our bodies. Fact: AI helps people."
+   },
+   {
+    "n": 10,
+    "title": "Staying Safe With AI",
+    "idea": "Never tell a computer or app your secrets, address or passwords; always ask a grown-up first. Lesson: online safety."
+   },
+   {
+    "n": 11,
+    "title": "Step by Step",
+    "idea": "Leo gives Nova instructions to make a sandwich; computers need clear, step-by-step instructions. Fact: what a program is."
+   },
+   {
+    "n": 12,
+    "title": "People Make AI",
+    "idea": "Mia and Leo learn that people build and teach AI, and that they can learn to build it too one day. Lesson: you can be a creator."
+   }
+  ]
  }
 ]

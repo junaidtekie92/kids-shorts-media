@@ -1,8 +1,8 @@
 # Hey Kido Cartoons – one new voiced episode per night (work only 5 pm – 5 am Taipei)
 
 Four original series live in `tool/cartoon/series.json` (characters, voices, colours, premise, episode list):
-**Pebble & Friends** (feelings & friendship), **Rocket Ruby** (space), **Little Rex** (dinosaurs), **Bibi the Bus** (vehicles).
-Each run makes ONE episode, rotating series: Pebble → Ruby → Rex → Bibi → Pebble … (next episode number of that series
+**Pebble & Friends** (feelings & friendship), **Rocket Ruby** (space), **Little Rex** (dinosaurs), **Bibi the Bus** (vehicles), **AI for Kids with Nova** (what AI is, how it learns, staying safe — ages 4–8).
+Each run makes ONE episode, rotating series: Pebble → Ruby → Rex → Bibi → Nova → Pebble … (next episode number of that series
 not yet in `ledger.json → cartoons`). When a series has finished its list, write 5 more episode ideas for it in `series.json`.
 
 ## Setup (each run)
@@ -22,6 +22,8 @@ not yet in `ledger.json → cartoons`). When a series has finished its list, wri
      things appear as props using icons that exist in `tool/icons/`.
    - Use `action` (hop / wiggle / spin) on about a third of character lines; `x` positions 0.12–0.88, never overlapping.
    - Set `next` to the next episode's title.
+   - Nova (AI) episodes: every fact must be true and simple; never claim AI is alive, has feelings like people, or is always right;
+     always include a short safety/grown-up reminder where it fits. Title format: `<title> | AI for Kids Episode N | Learn AI with Nova`.
    - 100% original: no existing TV characters, names, songs, catchphrases or plots.
 3. `python3 tool/cartoon/make_episode.py ID --stills` → look at the PNGs in /tmp (no text cut off, characters not overlapping).
 4. `python3 tool/cartoon/make_episode.py ID` → `videos/cartoons/ID.mp4`. Push it.
