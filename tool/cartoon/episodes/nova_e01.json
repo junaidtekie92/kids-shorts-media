@@ -1,0 +1,92 @@
+{
+ "id": "nova_e01",
+ "series": "nova",
+ "title": "Meet Nova the Robot",
+ "next": "What Is AI?",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.3, "enter": "left"},
+    {"name": "Leo", "x": 0.7, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "One bright morning, Mia and Leo found a big box in the playroom."},
+    {"who": "Mia", "text": "Leo, look! What is inside this box?", "action": "hop"},
+    {"who": "Leo", "text": "Maybe a toy! Or a puzzle! Let's open it!", "action": "wiggle"},
+    {"who": "Narrator", "text": "They opened the box very carefully. Beep... boop... beep!"}
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "pop"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Nova", "text": "Hello! My name is Nova. I am a robot.", "action": "spin"},
+    {"who": "Leo", "text": "A robot! What is a robot?"},
+    {"who": "Nova", "text": "A robot is a machine. It follows instructions to do jobs."},
+    {"who": "Mia", "text": "Instructions? What are those?", "action": "hop"},
+    {"who": "Nova", "text": "Instructions tell you what to do, one step at a time."},
+    {"who": "Nova", "text": "Like this. Step one, wave. Step two, spin!", "action": "spin"},
+    {"who": "Leo", "text": "Ha ha! Can you do it with us? Wave... and spin!", "action": "spin"}
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Mia", "text": "Nova, how do you see us?"},
+    {"who": "Nova", "text": "I have a camera. It works a bit like eyes.", "show": [{"icon": "1f4f7", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Leo", "text": "And how do you hear us?", "action": "wiggle"},
+    {"who": "Nova", "text": "I have a microphone. It works a bit like ears.", "show": [{"icon": "1f3a4", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Narrator", "text": "Some robots are very simple. They do the same job again and again."},
+    {"who": "Narrator", "text": "Other robots, like Nova, also use AI. AI helps a computer learn from examples."},
+    {"who": "Nova", "text": "That is why I can learn new things!", "action": "hop", "show": [{"icon": "1f4a1", "x": 0.5, "y": 0.2, "size": 0.2}]}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Leo", "text": "Nova, are you alive, like us?"},
+    {"who": "Nova", "text": "No, Leo. I am a machine. I am not alive."},
+    {"who": "Nova", "text": "I don't eat, or sleep, or grow like you do."},
+    {"who": "Mia", "text": "Do you know everything?", "action": "hop"},
+    {"who": "Nova", "text": "No! Robots and AI can make mistakes. So people check our answers."},
+    {"who": "Nova", "text": "Here is a safety rule. Always ask a grown-up before you use a robot or an app.", "show": [{"icon": "1f511", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Leo", "text": "Ask a grown-up first. Got it!", "action": "wiggle"},
+    {"who": "Narrator", "text": "Can you say it too? Ask a grown-up first!"}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.15, "size": 0.2},
+    {"icon": "2b50", "x": 0.7, "y": 0.12, "size": 0.18}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "When the stars came out, the three new friends sat together."},
+    {"who": "Mia", "text": "Today we learned that a robot is a machine.", "action": "hop"},
+    {"who": "Leo", "text": "And it follows instructions, one step at a time!"},
+    {"who": "Nova", "text": "And some robots use AI to learn. I can't wait to learn with you!", "action": "spin"},
+    {"who": "Narrator", "text": "Can you find a machine in your home today? Bye bye for now!"}
+   ]
+  }
+ ]
+}
