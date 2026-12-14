@@ -1017,7 +1017,18 @@
       "how": "buffer",
       "buffer_post_id": "6b1e9df02efac0defc1cc4cc",
       "playlist_added": false
+    },
+    {
+      "id": "nova_e01",
+      "series": "nova",
+      "episode": 1,
+      "title": "Meet Nova the Robot",
+      "status": "scheduled",
+      "seconds": 120,
+      "publish_at": "2026-12-15T17:30",
+      "how": "buffer",
+      "buffer_post_id": "6b1fee4a42a6f4d895568e33",
+      "playlist_added": false
     }
-  ],
-  "next_cartoon_series": "nova"
+  ]
 }
