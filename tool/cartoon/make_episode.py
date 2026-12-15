@@ -100,7 +100,8 @@ def mix(timeline, clips, total, path):
         ch = sum(np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3) for f in (523.25, 659.25, 783.99)) * 0.08
         i = int(at * SR)
         out[i:i + len(ch)] += ch.astype(np.float32)
-    out += music(len(out) / SR)[: len(out)]
+    m = music(len(out) / SR + 1.0)[: len(out)]
+    out[: len(m)] += m
     out = out / max(1.0, np.abs(out).max() / 0.89)
     sf.write(path, out, SR)
 

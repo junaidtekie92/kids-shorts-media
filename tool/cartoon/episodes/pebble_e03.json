@@ -1,0 +1,328 @@
+{
+ "id": "pebble_e03",
+ "series": "pebble",
+ "title": "Tuck Takes His Time",
+ "next": "The Lost Ball",
+ "scenes": [
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.3,
+     "enter": "right"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.7,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "2600",
+     "x": 0.88,
+     "y": 0.14,
+     "size": 0.16
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "It was a bright, sunny day in the snowy land."
+    },
+    {
+     "who": "Benny",
+     "text": "Good morning, Tuck! Let's go to the big tree!",
+     "action": "hop"
+    },
+    {
+     "who": "Tuck",
+     "text": "Good morning... Benny. Yes... let's go together."
+    },
+    {
+     "who": "Benny",
+     "text": "Let's race! Ready, steady, GO! Zoom, zoom!",
+     "action": "spin"
+    },
+    {
+     "who": "Tuck",
+     "text": "Oh my. I like to go... slow and steady."
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.75,
+     "enter": "left"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f333",
+     "x": 0.3,
+     "y": 0.55,
+     "size": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Benny hopped very, very fast. Hop, hop, hop, hop!"
+    },
+    {
+     "who": "Benny",
+     "text": "Faster, faster! I am the fastest bunny!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Benny got to the big tree first. But he was all alone."
+    },
+    {
+     "who": "Benny",
+     "text": "Hmm. I'm first... but there is nobody here to play with."
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you wait with Benny? Let's count. One, two, three..."
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Tuck",
+     "x": 0.25,
+     "enter": "left",
+     "size": 0.85
+    },
+    {
+     "name": "Dot",
+     "x": 0.75,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f33c",
+     "x": 0.42,
+     "y": 0.74,
+     "size": 0.14
+    },
+    {
+     "icon": "1f33c",
+     "x": 0.5,
+     "y": 0.76,
+     "size": 0.14
+    },
+    {
+     "icon": "1f33c",
+     "x": 0.58,
+     "y": 0.74,
+     "size": 0.14
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Back on the path, Tuck walked slowly. Step... step... step."
+    },
+    {
+     "who": "Tuck",
+     "text": "Look! Little white flowers... peeking out of the snow."
+    },
+    {
+     "who": "Dot",
+     "text": "Quack! Hello, Tuck! Oh, what pretty flowers!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Let's count the flowers with Tuck. One... two... three!"
+    },
+    {
+     "who": "Tuck",
+     "text": "Three flowers. One for each friend... at the big tree."
+    },
+    {
+     "who": "Dot",
+     "text": "I will walk with you, Tuck. La la la!",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Tuck",
+     "x": 0.3,
+     "enter": "none",
+     "size": 0.85
+    },
+    {
+     "name": "Dot",
+     "x": 0.7,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f98b",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 0.14
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Then something fluttered by, very softly. What could it be?"
+    },
+    {
+     "who": "Dot",
+     "text": "A butterfly! Look at its wings!",
+     "action": "hop"
+    },
+    {
+     "who": "Tuck",
+     "text": "When you go slowly... you see so many things."
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you flap your arms like a butterfly? Flap, flap, flap!"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Pebble",
+     "x": 0.38,
+     "enter": "pop"
+    },
+    {
+     "name": "Dot",
+     "x": 0.62,
+     "enter": "right"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.86,
+     "enter": "right",
+     "size": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "At last, Tuck and Dot came to the big tree. Pebble came too."
+    },
+    {
+     "who": "Pebble",
+     "text": "Wheee! Hello, everyone! What did you see today?",
+     "action": "spin"
+    },
+    {
+     "who": "Benny",
+     "text": "I went so fast... I didn't see anything at all."
+    },
+    {
+     "who": "Dot",
+     "text": "We saw white flowers and a pretty butterfly!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Tuck",
+     "text": "And I brought... a flower for you, Benny."
+    },
+    {
+     "who": "Benny",
+     "text": "For me? Thank you, Tuck! Going slow is special too.",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.42,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.62,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.82,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.18
+    },
+    {
+     "icon": "1f319",
+     "x": 0.52,
+     "y": 0.12,
+     "size": 0.18
+    },
+    {
+     "icon": "2b50",
+     "x": 0.75,
+     "y": 0.18,
+     "size": 0.18
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "That evening, the friends walked home slowly, all together."
+    },
+    {
+     "who": "Benny",
+     "text": "Tomorrow I'll walk with Tuck. Slow and steady!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Tuck",
+     "text": "Fast is fun... and slow is fun. Taking your time is okay."
+    },
+    {
+     "who": "Narrator",
+     "text": "What will you look at slowly today? A flower? A bug? The sky?"
+    },
+    {
+     "who": "Narrator",
+     "text": "Take your time, little one. Goodnight, friends!"
+    }
+   ]
+  }
+ ]
+}
