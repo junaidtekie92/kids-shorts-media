@@ -1049,6 +1049,18 @@
    "how": "buffer",
    "buffer_post_id": "6b2145de18da75b414da36fc",
    "playlist_added": false
+  },
+  {
+   "id": "ruby_e03",
+   "series": "ruby",
+   "episode": 3,
+   "title": "Counting Stars",
+   "status": "scheduled",
+   "seconds": 120,
+   "publish_at": "2026-12-18T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2293004ddd7dad6789d31f",
+   "playlist_added": false
   }
  ]
 }
