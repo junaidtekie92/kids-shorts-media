@@ -1,0 +1,484 @@
+{
+ "id": "ruby_e03",
+ "series": "ruby",
+ "title": "Counting Stars",
+ "next": "Home Sweet Earth",
+ "scenes": [
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.3,
+     "enter": "pop"
+    },
+    {
+     "name": "Zib",
+     "x": 0.7,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f30d",
+     "x": 0.12,
+     "y": 0.2,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "It was a quiet night in space. Ruby the little rocket was getting sleepy."
+    },
+    {
+     "who": "Zib",
+     "text": "Ruby! Ruby! Wake up! I see tiny lights everywhere!",
+     "action": "hop"
+    },
+    {
+     "who": "Ruby",
+     "text": "Hello, Zib! Those tiny lights are stars.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Zib",
+     "text": "Stars? Hee hee! How many stars are there?"
+    },
+    {
+     "who": "Ruby",
+     "text": "Hmm. Let's count them together! Will you count with us too?",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Get your fingers ready. Here we go!"
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.25,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.72,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Look! A star is twinkling. Count with Zib!"
+    },
+    {
+     "who": "Zib",
+     "text": "One!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.1,
+       "y": 0.12,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Ruby",
+     "text": "Two! Two stars, side by side.",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.2,
+       "y": 0.28,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Zib",
+     "text": "Three! Hee hee! Three little stars!",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.3,
+       "y": 0.1,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Ruby",
+     "text": "Four! Can you hold up four fingers?",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.4,
+       "y": 0.27,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Zib",
+     "text": "Five! One whole hand of stars!",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.5,
+       "y": 0.11,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Well done! One, two, three, four, five. That's five stars!"
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.45,
+     "enter": "none"
+    },
+    {
+     "name": "Mr Moon",
+     "x": 0.78,
+     "enter": "right",
+     "size": 1.15
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.1,
+     "y": 0.12,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.2,
+     "y": 0.28,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.1,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.4,
+     "y": 0.27,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.5,
+     "y": 0.11,
+     "size": 0.11
+    }
+   ],
+   "lines": [
+    {
+     "who": "Mr Moon",
+     "text": "Yawn... Who is counting so happily tonight?"
+    },
+    {
+     "who": "Zib",
+     "text": "It's us, Mr Moon! We are counting stars!",
+     "action": "hop"
+    },
+    {
+     "who": "Mr Moon",
+     "text": "How lovely. May I help? Let's count some more."
+    },
+    {
+     "who": "Ruby",
+     "text": "Six!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.6,
+       "y": 0.29,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Zib",
+     "text": "Seven! Hee hee!",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.7,
+       "y": 0.1,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Mr Moon",
+     "text": "Eight... a sparkly one.",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.78,
+       "y": 0.3,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Ruby",
+     "text": "Nine! We are nearly there!",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.15,
+       "y": 0.4,
+       "size": 0.09
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "One more. Say it with them, nice and loud!"
+    },
+    {
+     "who": "Zib",
+     "text": "Ten! Ten twinkly stars!",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.58,
+       "y": 0.42,
+       "size": 0.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.45,
+     "enter": "none"
+    },
+    {
+     "name": "Mr Moon",
+     "x": 0.78,
+     "enter": "none",
+     "size": 1.15
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.1,
+     "y": 0.12,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.2,
+     "y": 0.28,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.1,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.4,
+     "y": 0.27,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.5,
+     "y": 0.11,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.6,
+     "y": 0.29,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.7,
+     "y": 0.1,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.78,
+     "y": 0.3,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.15,
+     "y": 0.4,
+     "size": 0.09
+    },
+    {
+     "icon": "2b50",
+     "x": 0.58,
+     "y": 0.42,
+     "size": 0.09
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Let's count them all again, slowly. One, two, three, four, five."
+    },
+    {
+     "who": "Narrator",
+     "text": "Six, seven, eight, nine, ten!"
+    },
+    {
+     "who": "Zib",
+     "text": "Can you hold up ten fingers? Two whole hands!",
+     "action": "hop"
+    },
+    {
+     "who": "Zib",
+     "text": "But look, Ruby. There are even more stars out there!"
+    },
+    {
+     "who": "Mr Moon",
+     "text": "Yes, little Zib. There are more stars than anyone can count."
+    },
+    {
+     "who": "Ruby",
+     "text": "Some look tiny because they are very, very far away."
+    },
+    {
+     "who": "Zib",
+     "text": "Wow! Then we can count stars every night!",
+     "action": "wiggle"
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.25,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Mr Moon",
+     "x": 0.78,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.1,
+     "y": 0.12,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.2,
+     "y": 0.28,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.1,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.4,
+     "y": 0.27,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.5,
+     "y": 0.11,
+     "size": 0.11
+    },
+    {
+     "icon": "2b50",
+     "x": 0.6,
+     "y": 0.29,
+     "size": 0.11
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Soon it was time to rest. The stars twinkled softly."
+    },
+    {
+     "who": "Ruby",
+     "text": "Thank you for counting with us, friends!",
+     "action": "hop"
+    },
+    {
+     "who": "Mr Moon",
+     "text": "Goodnight, Ruby. Goodnight, Zib."
+    },
+    {
+     "who": "Zib",
+     "text": "Goodnight, stars! One, two, three... yawn.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Tonight, look out of your window. How many stars can you count?"
+    },
+    {
+     "who": "Narrator",
+     "text": "Next time, Ruby will show Zib our home, planet Earth. See you soon!"
+    }
+   ]
+  }
+ ]
+}
