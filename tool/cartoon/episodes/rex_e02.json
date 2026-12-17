@@ -1,0 +1,311 @@
+{
+ "id": "rex_e02",
+ "series": "rex",
+ "title": "Nessa's Long Neck",
+ "next": "The Mystery Egg",
+ "scenes": [
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Rex",
+     "x": 0.3,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2600",
+     "x": 0.85,
+     "y": 0.12,
+     "size": 0.16
+    },
+    {
+     "icon": "1f34e",
+     "x": 0.82,
+     "y": 0.4,
+     "size": 0.08
+    },
+    {
+     "icon": "1f34e",
+     "x": 0.9,
+     "y": 0.47,
+     "size": 0.08
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "One sunny morning, little Rex was very, very hungry."
+    },
+    {
+     "who": "Rex",
+     "text": "My tummy is rumbling! Grumble, grumble!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Rex",
+     "text": "Look! Shiny red apples, way up at the top of that tree!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Rex stretched up on his tippy toes. Stretch, stretch!"
+    },
+    {
+     "who": "Rex",
+     "text": "Hmm. My arms are too short. I can't reach!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you stretch up high, like Rex? Reach for the sky!"
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Rex",
+     "x": 0.22,
+     "enter": "none"
+    },
+    {
+     "name": "Nessa",
+     "x": 0.68,
+     "enter": "right",
+     "size": 1.2
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f98b",
+     "x": 0.45,
+     "y": 0.2,
+     "size": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nessa",
+     "text": "Good morning, Rex. Why are you jumping up and down?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Rex",
+     "text": "Hi, Nessa! I want the apples, but they are too high."
+    },
+    {
+     "who": "Rex",
+     "text": "I'm too short. I wish I was tall like you."
+    },
+    {
+     "who": "Nessa",
+     "text": "I am tall because I have a long, long neck."
+    },
+    {
+     "who": "Nessa",
+     "text": "Let me try. I can reach the very top!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Nessa stretched her long neck up, up, up..."
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Rex",
+     "x": 0.22,
+     "enter": "none"
+    },
+    {
+     "name": "Nessa",
+     "x": 0.68,
+     "enter": "none",
+     "size": 1.2
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f34e",
+     "x": 0.38,
+     "y": 0.78,
+     "size": 0.09
+    },
+    {
+     "icon": "1f34e",
+     "x": 0.45,
+     "y": 0.78,
+     "size": 0.09
+    },
+    {
+     "icon": "1f34e",
+     "x": 0.52,
+     "y": 0.78,
+     "size": 0.09
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Pop! Pop! Pop! Down came three red apples."
+    },
+    {
+     "who": "Narrator",
+     "text": "Let's count them together. One... two... three!"
+    },
+    {
+     "who": "Rex",
+     "text": "Wow! Thank you, Nessa! You are so tall!",
+     "action": "spin"
+    },
+    {
+     "who": "Nessa",
+     "text": "Let's share them. One for you, one for me."
+    },
+    {
+     "who": "Rex",
+     "text": "And one more for... who? Who can it be for?"
+    },
+    {
+     "who": "Nessa",
+     "text": "Let's save it for a friend who might be hungry too."
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Rex",
+     "x": 0.18,
+     "enter": "none"
+    },
+    {
+     "name": "Nessa",
+     "x": 0.5,
+     "enter": "none",
+     "size": 1.2
+    },
+    {
+     "name": "Crocky",
+     "x": 0.82,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f353",
+     "x": 0.3,
+     "y": 0.76,
+     "size": 0.08
+    },
+    {
+     "icon": "1f353",
+     "x": 0.36,
+     "y": 0.78,
+     "size": 0.08
+    }
+   ],
+   "lines": [
+    {
+     "who": "Crocky",
+     "text": "Ha ha! Hello, friends! Is that an apple I see?",
+     "action": "hop"
+    },
+    {
+     "who": "Nessa",
+     "text": "Yes, Crocky! We saved this one just for you."
+    },
+    {
+     "who": "Crocky",
+     "text": "Thank you! Sharing makes my big smile even bigger!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Rex",
+     "text": "Wait! I see something way down low, by my feet!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Under a little bush, Rex found sweet red strawberries."
+    },
+    {
+     "who": "Nessa",
+     "text": "Oh! I never saw those. My head is so high up!"
+    },
+    {
+     "who": "Rex",
+     "text": "I'm short, so I can see things down low. Here, Nessa!",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Rex",
+     "x": 0.18,
+     "enter": "none"
+    },
+    {
+     "name": "Nessa",
+     "x": 0.5,
+     "enter": "none",
+     "size": 1.2
+    },
+    {
+     "name": "Crocky",
+     "x": 0.82,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2764",
+     "x": 0.34,
+     "y": 0.18,
+     "size": 0.12
+    },
+    {
+     "icon": "1f308",
+     "x": 0.66,
+     "y": 0.16,
+     "size": 0.18
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nessa",
+     "text": "Tall friends can reach up high."
+    },
+    {
+     "who": "Rex",
+     "text": "And short friends can find things down low!",
+     "action": "spin"
+    },
+    {
+     "who": "Crocky",
+     "text": "And when we share, everybody gets a yummy snack!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you show me tall? Stretch up high! Now show me short. Crouch down low!"
+    },
+    {
+     "who": "Rex",
+     "text": "Being short is okay. Being tall is okay. Sharing is the best!"
+    },
+    {
+     "who": "Narrator",
+     "text": "Tall or short, friends help each other and share. See you next time!"
+    }
+   ]
+  }
+ ]
+}
