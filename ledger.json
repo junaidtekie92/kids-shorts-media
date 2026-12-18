@@ -1073,6 +1073,18 @@
    "how": "buffer",
    "buffer_post_id": "6b23e6599589d1069e60a2fc",
    "playlist_added": false
+  },
+  {
+   "id": "bibi_e02",
+   "series": "bibi",
+   "episode": 2,
+   "title": "Carlo Slows Down",
+   "status": "scheduled",
+   "seconds": 122,
+   "publish_at": "2026-12-20T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2534463eb12fc3b6f54e2b",
+   "playlist_added": false
   }
  ]
 }
