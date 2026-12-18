@@ -1,0 +1,95 @@
+{
+ "id": "bibi_e02",
+ "series": "bibi",
+ "title": "Carlo Slows Down",
+ "next": "Tilly's Tunnel",
+ "scenes": [
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Carlo", "x": 0.5, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "In a busy little town, there lived a speedy red car called Carlo."},
+    {"who": "Carlo", "text": "Vroom, vroom! I'm Carlo, and I love to go fast!", "action": "spin"},
+    {"who": "Narrator", "text": "Carlo zoomed down the road. Zoom, zoom, zoom!"},
+    {"who": "Carlo", "text": "Faster, faster! Nobody is faster than me!", "action": "wiggle"},
+    {"who": "Narrator", "text": "But up ahead, there was a traffic light. Do you know what it says?"}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Carlo", "x": 0.25, "enter": "none"},
+    {"name": "Bibi", "x": 0.78, "enter": "right"}
+   ],
+   "props": [
+    {"icon": "1f986", "x": 0.5, "y": 0.66, "size": 0.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "The traffic light turned red. And a little duck stepped onto the road."},
+    {"who": "Bibi", "text": "Beep beep! Carlo, stop! The light is red!", "action": "hop"},
+    {"who": "Narrator", "text": "Screech! Carlo stopped just in time."},
+    {"who": "Carlo", "text": "Oh my! I didn't see the little duck."},
+    {"who": "Bibi", "text": "Red means stop, Carlo. Then everyone can cross safely."},
+    {"who": "Narrator", "text": "The little duck waddled across. Quack, quack! Thank you!"}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Carlo", "x": 0.25, "enter": "none"},
+    {"name": "Tilly", "x": 0.75, "enter": "left"}
+   ],
+   "lines": [
+    {"who": "Tilly", "text": "Toot toot! Hello, Carlo! Shall I tell you about the lights?", "action": "wiggle"},
+    {"who": "Carlo", "text": "Yes, please, Tilly! I want to learn."},
+    {"who": "Tilly", "text": "Red means stop. Yellow means slow down. Green means go!"},
+    {"who": "Narrator", "text": "Can you say it with Tilly? Red, stop! Yellow, slow! Green, go!"},
+    {"who": "Carlo", "text": "Red, stop! Yellow, slow! Green, go! I can do it!", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Carlo", "x": 0.2, "enter": "none"},
+    {"name": "Hop", "x": 0.8, "enter": "pop"}
+   ],
+   "props": [
+    {"icon": "1f466", "x": 0.42, "y": 0.64, "size": 0.18},
+    {"icon": "1f467", "x": 0.56, "y": 0.64, "size": 0.18}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Whirr, whirr! Hop the helicopter flew down from the sky."},
+    {"who": "Hop", "text": "Hello, Carlo! From up here, I can see the next light.", "action": "spin"},
+    {"who": "Hop", "text": "It's turning red. Two children are holding hands with a grown-up."},
+    {"who": "Carlo", "text": "Red means stop! I will wait right here."},
+    {"who": "Narrator", "text": "When we cross the road, we hold a grown-up's hand. Always!"},
+    {"who": "Narrator", "text": "Now the light turned green. What does green mean?"},
+    {"who": "Carlo", "text": "Green means go! Vroom, vroom!", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Carlo", "x": 0.14, "enter": "none"},
+    {"name": "Bibi", "x": 0.4, "enter": "right"},
+    {"name": "Tilly", "x": 0.64, "enter": "left"},
+    {"name": "Hop", "x": 0.86, "enter": "pop", "size": 0.85}
+   ],
+   "props": [
+    {"icon": "1f388", "x": 0.28, "y": 0.18, "size": 0.2},
+    {"icon": "2b50", "x": 0.72, "y": 0.15, "size": 0.16}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "That evening, all the friends met at the park."},
+    {"who": "Bibi", "text": "Carlo, you watched the lights all day. Well done!", "action": "wiggle"},
+    {"who": "Carlo", "text": "Going fast is fun. But being safe is even better!"},
+    {"who": "Tilly", "text": "You're a super careful car now!"},
+    {"who": "Hop", "text": "Whirr! The safest car in town!", "action": "spin"},
+    {"who": "Carlo", "text": "Thank you, friends! Red, stop! Green, go!", "action": "hop"},
+    {"who": "Narrator", "text": "Remember: red means stop, and green means go. Goodbye, friends!"}
+   ]
+  }
+ ]
+}
