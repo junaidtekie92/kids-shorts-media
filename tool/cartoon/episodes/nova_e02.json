@@ -1,0 +1,96 @@
+{
+ "id": "nova_e02",
+ "series": "nova",
+ "title": "What Is AI?",
+ "next": "Learning From Examples",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "left"},
+    {"name": "Nova", "x": 0.5, "enter": "pop"},
+    {"name": "Leo", "x": 0.82, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Mia and Leo raced into the playroom. Nova was waiting for them."},
+    {"who": "Nova", "text": "Good morning, friends! Beep boop!", "action": "spin"},
+    {"who": "Mia", "text": "Nova, you said you use AI. What is AI?", "action": "hop"},
+    {"who": "Leo", "text": "Is it magic? Is it a tiny person inside you?", "action": "wiggle"},
+    {"who": "Nova", "text": "Ha! No magic, and no tiny person. Let me show you."}
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Nova", "text": "AI is a computer program. A program is a list of instructions.", "show": [{"icon": "1f4bb", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Nova", "text": "AI is a special kind of program. It learns from lots of examples.", "action": "hop"},
+    {"who": "Mia", "text": "Examples? Like when I learned what an apple is?"},
+    {"who": "Nova", "text": "Yes! You saw many apples. Red ones, green ones, big and small.", "show": [{"icon": "1f34e", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Leo", "text": "Now Mia knows an apple when she sees one!", "action": "wiggle"},
+    {"who": "Nova", "text": "AI learns a bit like that. It looks at many, many examples.", "show": [{"icon": "1f4da", "x": 0.5, "y": 0.22, "size": 0.2}]}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f431", "x": 0.34, "y": 0.2, "size": 0.16},
+    {"icon": "1f431", "x": 0.5, "y": 0.16, "size": 0.16},
+    {"icon": "1f431", "x": 0.66, "y": 0.2, "size": 0.16}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Nova showed the children lots of cat pictures."},
+    {"who": "Nova", "text": "After many cat pictures, AI starts to notice what cats look like."},
+    {"who": "Leo", "text": "Pointy ears! Whiskers! A long tail!", "action": "hop"},
+    {"who": "Nova", "text": "That's it! Those clues are called patterns.", "show": [{"icon": "1f50d", "x": 0.5, "y": 0.42, "size": 0.16}]},
+    {"who": "Mia", "text": "Can you find the pointy ears too? Point to your ears!", "action": "wiggle"},
+    {"who": "Narrator", "text": "Learning from examples and finding patterns. That is what AI does."}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Leo", "text": "Nova, what can AI help with?"},
+    {"who": "Nova", "text": "A map app can use AI to help find the best way to go.", "show": [{"icon": "1f5fa", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Nova", "text": "Some AI can turn your spoken words into writing.", "show": [{"icon": "1f3a4", "x": 0.5, "y": 0.22, "size": 0.2}]},
+    {"who": "Mia", "text": "Wow! So AI is very clever. Is it always right?", "action": "hop"},
+    {"who": "Nova", "text": "No. AI can make mistakes. And it is not alive. It has no feelings like you."},
+    {"who": "Nova", "text": "So here is our rule. Always use AI with a grown-up.", "action": "spin", "show": [{"icon": "1f511", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Leo", "text": "Use AI with a grown-up. Can you say it with me?", "action": "wiggle"}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.15, "size": 0.2},
+    {"icon": "1f319", "x": 0.72, "y": 0.13, "size": 0.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "At bedtime, the three friends remembered what they learned."},
+    {"who": "Mia", "text": "AI is a computer program that learns from examples.", "action": "hop"},
+    {"who": "Leo", "text": "It finds patterns, like pointy cat ears!"},
+    {"who": "Nova", "text": "And it can make mistakes, so we use it with a grown-up.", "action": "spin"},
+    {"who": "Narrator", "text": "What would you like AI to help with? Tell a grown-up! Bye bye for now!"}
+   ]
+  }
+ ]
+}
