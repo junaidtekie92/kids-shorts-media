@@ -1085,6 +1085,18 @@
    "how": "buffer",
    "buffer_post_id": "6b2534463eb12fc3b6f54e2b",
    "playlist_added": false
+  },
+  {
+   "id": "nova_e02",
+   "series": "nova",
+   "episode": 2,
+   "title": "What Is AI?",
+   "status": "scheduled",
+   "seconds": 122,
+   "publish_at": "2026-12-21T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2685fabd21f8f7dd1da5eb",
+   "playlist_added": false
   }
  ]
 }
