@@ -1,0 +1,366 @@
+{
+ "id": "pebble_e04",
+ "series": "pebble",
+ "title": "The Lost Ball",
+ "next": "Pebble Says Sorry",
+ "scenes": [
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Dot",
+     "x": 0.3,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "One bright morning in the snowy, sunny land, Dot was playing with her ball.",
+     "show": [
+      {
+       "icon": "26bd",
+       "x": 0.62,
+       "y": 0.72,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Dot",
+     "text": "Bounce, bounce, bounce! I love my ball!",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "26bd",
+       "x": 0.62,
+       "y": 0.72,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Dot gave the ball a big, big kick. Up it went... and away it rolled!",
+     "show": [
+      {
+       "icon": "26bd",
+       "x": 0.62,
+       "y": 0.72,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Dot",
+     "text": "Oh no! Come back, little ball!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "The ball rolled down the hill and out of sight."
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Dot",
+     "x": 0.25,
+     "enter": "none"
+    },
+    {
+     "name": "Pebble",
+     "x": 0.72,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Dot looked and looked, but she could not find it. She felt very sad."
+    },
+    {
+     "who": "Dot",
+     "text": "My ball is lost. I can't find it anywhere."
+    },
+    {
+     "who": "Pebble",
+     "text": "Dot, you look sad. What's wrong?",
+     "action": "hop"
+    },
+    {
+     "who": "Dot",
+     "text": "I lost my ball, Pebble. It rolled far away."
+    },
+    {
+     "who": "Pebble",
+     "text": "Don't worry, Dot. I will help you look!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Pebble",
+     "text": "And I know who else can help. Let's call our friends!"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.15,
+     "enter": "left"
+    },
+    {
+     "name": "Dot",
+     "x": 0.42,
+     "enter": "none"
+    },
+    {
+     "name": "Pebble",
+     "x": 0.65,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.87,
+     "enter": "right",
+     "size": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Benny came hopping, and Tuck came slowly, slowly."
+    },
+    {
+     "who": "Benny",
+     "text": "We're here! How can we help?",
+     "action": "hop"
+    },
+    {
+     "who": "Tuck",
+     "text": "Let's each look in a different place. Look high and look low."
+    },
+    {
+     "who": "Benny",
+     "text": "I can hop up high. I will look from the top!",
+     "action": "hop"
+    },
+    {
+     "who": "Pebble",
+     "text": "I can slide down low. I will look at the bottom!",
+     "action": "spin"
+    },
+    {
+     "who": "Tuck",
+     "text": "And I will look carefully, very carefully."
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.18,
+     "enter": "none"
+    },
+    {
+     "name": "Pebble",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.82,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f333",
+     "x": 0.66,
+     "y": 0.5,
+     "size": 0.38
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Benny hopped up high. Boing! What did he see?"
+    },
+    {
+     "who": "Benny",
+     "text": "I see a flower! But no ball.",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f33c",
+       "x": 0.34,
+       "y": 0.72,
+       "size": 0.12
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Pebble slid down low. Wheee! What did he find?"
+    },
+    {
+     "who": "Pebble",
+     "text": "I found a little red mushroom! But no ball.",
+     "show": [
+      {
+       "icon": "1f344",
+       "x": 0.4,
+       "y": 0.74,
+       "size": 0.12
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you help them look? Where could the ball be?"
+    },
+    {
+     "who": "Tuck",
+     "text": "Look! Something is hiding behind that tree!",
+     "action": "wiggle"
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": [
+    {
+     "name": "Benny",
+     "x": 0.14,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.36,
+     "enter": "left"
+    },
+    {
+     "name": "Pebble",
+     "x": 0.62,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.86,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "26bd",
+     "x": 0.5,
+     "y": 0.76,
+     "size": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "There it was, behind the tree. Dot's ball!"
+    },
+    {
+     "who": "Dot",
+     "text": "My ball! You found my ball! Hooray!",
+     "action": "spin"
+    },
+    {
+     "who": "Tuck",
+     "text": "We found it together."
+    },
+    {
+     "who": "Dot",
+     "text": "Thank you, Benny. Thank you, Pebble. Thank you, Tuck!",
+     "action": "hop"
+    },
+    {
+     "who": "Benny",
+     "text": "Now let's all play ball together!",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Pebble",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Benny",
+     "x": 0.42,
+     "enter": "none"
+    },
+    {
+     "name": "Dot",
+     "x": 0.62,
+     "enter": "none"
+    },
+    {
+     "name": "Tuck",
+     "x": 0.82,
+     "enter": "none",
+     "size": 0.85
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.2
+    },
+    {
+     "icon": "2764",
+     "x": 0.52,
+     "y": 0.12,
+     "size": 0.18
+    },
+    {
+     "icon": "2b50",
+     "x": 0.75,
+     "y": 0.18,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "That night, the four friends sat together under the stars."
+    },
+    {
+     "who": "Dot",
+     "text": "When I was sad, my friends helped me. That made me so happy!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Pebble",
+     "text": "Helping is what friends do!",
+     "action": "hop"
+    },
+    {
+     "who": "Tuck",
+     "text": "When we all help, big problems feel small."
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you help someone today? Maybe a friend, or someone at home."
+    }
+   ]
+  }
+ ]
+}
