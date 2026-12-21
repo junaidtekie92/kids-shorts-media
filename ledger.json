@@ -1123,6 +1123,18 @@
    "buffer_post_id": "6b27daa8cdca2b4c2a89c3ff",
    "playlist_added": false,
    "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
+  },
+  {
+   "id": "nova_e03",
+   "series": "nova",
+   "episode": 3,
+   "title": "Learning From Examples",
+   "status": "scheduled",
+   "seconds": 129,
+   "publish_at": "2026-12-24T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b292900a4e740bf158c1537",
+   "playlist_added": false
   }
  ],
  "upload_rules": {
