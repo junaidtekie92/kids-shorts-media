@@ -1,0 +1,98 @@
+{
+ "id": "nova_e03",
+ "series": "nova",
+ "title": "Learning From Examples",
+ "next": "Nova Sorts the Fruit",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "left"},
+    {"name": "Nova", "x": 0.5, "enter": "pop"},
+    {"name": "Leo", "x": 0.82, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Mia came into the playroom with a big book of animal pictures."},
+    {"who": "Mia", "text": "Nova, you said AI learns from examples. Can we try it?", "action": "hop"},
+    {"who": "Nova", "text": "Yes, let's try! Beep boop! I am ready to learn.", "action": "spin"},
+    {"who": "Leo", "text": "Let's teach Nova to tell cats and dogs apart!", "action": "wiggle"},
+    {"who": "Nova", "text": "Good idea. Right now, I do not know which is which."}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "1f4da", "x": 0.5, "y": 0.2, "size": 0.16}
+   ],
+   "lines": [
+    {"who": "Mia", "text": "This is a cat. It has pointy ears and whiskers.", "show": [{"icon": "1f431", "x": 0.34, "y": 0.2, "size": 0.18}]},
+    {"who": "Leo", "text": "And this is a dog. Woof woof!", "action": "hop", "show": [{"icon": "1f436", "x": 0.66, "y": 0.2, "size": 0.18}]},
+    {"who": "Nova", "text": "Thank you! Each picture with its name is called an example."},
+    {"who": "Mia", "text": "Here is another cat. And another cat!", "show": [{"icon": "1f431", "x": 0.34, "y": 0.2, "size": 0.18}]},
+    {"who": "Leo", "text": "Another dog! A big dog, a small dog, a fluffy dog!", "action": "wiggle", "show": [{"icon": "1f436", "x": 0.66, "y": 0.2, "size": 0.18}]},
+    {"who": "Nova", "text": "The more examples I see, the more I can learn."}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Nova looked at picture after picture, looking for clues."},
+    {"who": "Nova", "text": "I notice cats often have pointy ears and long whiskers.", "show": [{"icon": "1f50d", "x": 0.5, "y": 0.2, "size": 0.16}]},
+    {"who": "Nova", "text": "Many dogs have floppy ears and a bigger nose."},
+    {"who": "Leo", "text": "Clues that come back again and again are called patterns!", "action": "hop"},
+    {"who": "Nova", "text": "Yes! Finding patterns is how I learn from examples.", "action": "spin", "show": [{"icon": "1f4a1", "x": 0.5, "y": 0.2, "size": 0.16}]},
+    {"who": "Mia", "text": "Now it's quiz time! Is this a cat or a dog?", "show": [{"icon": "1f431", "x": 0.5, "y": 0.2, "size": 0.2}]},
+    {"who": "Narrator", "text": "What do you think? Say it out loud!"},
+    {"who": "Nova", "text": "Pointy ears, long whiskers. I think it is a cat!"},
+    {"who": "Mia", "text": "Yes! Well done, Nova!", "action": "wiggle"}
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Leo", "text": "Here's a tricky one. This dog has pointy ears!", "action": "hop", "show": [{"icon": "1f436", "x": 0.5, "y": 0.2, "size": 0.2}]},
+    {"who": "Nova", "text": "Hmm. Pointy ears. Is it a cat? I am not sure."},
+    {"who": "Mia", "text": "No, Nova. It's a dog. Some dogs have pointy ears too."},
+    {"who": "Nova", "text": "Thank you. I made a mistake. AI can make mistakes."},
+    {"who": "Nova", "text": "More examples, of all kinds of dogs, can help me learn better.", "action": "spin"},
+    {"who": "Leo", "text": "That's why people check what AI says.", "action": "wiggle"},
+    {"who": "Nova", "text": "And here is our rule. Always use AI with a grown-up.", "show": [{"icon": "1f511", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Mia", "text": "Use AI with a grown-up. Can you say it with me?", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.82, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.15, "size": 0.2},
+    {"icon": "1f319", "x": 0.72, "y": 0.13, "size": 0.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "At bedtime, the three friends remembered what they learned."},
+    {"who": "Mia", "text": "AI learns from lots and lots of examples.", "action": "hop"},
+    {"who": "Leo", "text": "It looks for patterns, like pointy ears and floppy ears."},
+    {"who": "Nova", "text": "And it can still make mistakes, so a grown-up helps check.", "action": "spin"},
+    {"who": "Narrator", "text": "You learn from examples too! What did you learn today? Bye bye for now!"}
+   ]
+  }
+ ]
+}
