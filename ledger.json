@@ -947,10 +947,11 @@
   {
    "id": "comp06_counting_mix_2",
    "title": "Counting for Kids | Count Animals & Fruits from 1 to 8 | Learn to Count for Toddlers",
-   "publish_at": "2026-12-16T19:30",
+   "publish_at": "2026-12-27T17:30",
    "buffer_post_id": "6b210c748c694ca812736ead",
    "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled after Buffer daily-limit error"
   }
  ],
  "cartoons": [
@@ -997,10 +998,11 @@
    "title": "All Aboard, Bibi!",
    "status": "scheduled",
    "seconds": 127,
-   "publish_at": "2026-12-12T17:30",
+   "publish_at": "2026-12-23T17:30",
    "how": "buffer",
    "buffer_post_id": "6b1bfb07c493c6a0e725b5e3",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
   },
   {
    "id": "pebble_e02",
@@ -1033,10 +1035,11 @@
    "title": "Meet Nova the Robot",
    "status": "scheduled",
    "seconds": 120,
-   "publish_at": "2026-12-15T17:30",
+   "publish_at": "2026-12-21T17:30",
    "how": "buffer",
    "buffer_post_id": "6b1fee4a42a6f4d895568e33",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
   },
   {
    "id": "pebble_e03",
@@ -1057,10 +1060,11 @@
    "title": "Counting Stars",
    "status": "scheduled",
    "seconds": 120,
-   "publish_at": "2026-12-18T17:30",
+   "publish_at": "2026-12-28T17:30",
    "how": "buffer",
    "buffer_post_id": "6b2293004ddd7dad6789d31f",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
   },
   {
    "id": "rex_e02",
@@ -1093,10 +1097,11 @@
    "title": "What Is AI?",
    "status": "scheduled",
    "seconds": 122,
-   "publish_at": "2026-12-21T17:30",
+   "publish_at": "2026-12-22T17:30",
    "how": "buffer",
    "buffer_post_id": "6b2685fabd21f8f7dd1da5eb",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
   },
   {
    "id": "pebble_e04",
@@ -1105,10 +1110,17 @@
    "title": "The Lost Ball",
    "status": "scheduled",
    "seconds": 132,
-   "publish_at": "2026-12-22T17:30",
+   "publish_at": "2026-12-25T17:30",
    "how": "buffer",
    "buffer_post_id": "6b27daa8cdca2b4c2a89c3ff",
-   "playlist_added": false
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
   }
- ]
+ ],
+ "upload_rules": {
+  "max_youtube_posts_per_day": 1,
+  "time": "17:30 Asia/Taipei",
+  "sundays": "long compilation (weekly)",
+  "other_days": "cartoon: Nova (AI for Kids) every other day, the other four series take turns on the days between"
+ }
 }

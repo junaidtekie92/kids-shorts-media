@@ -2,11 +2,20 @@
 
 Four original series live in `tool/cartoon/series.json` (characters, voices, colours, premise, episode list):
 **Pebble & Friends** (feelings & friendship), **Rocket Ruby** (space), **Little Rex** (dinosaurs), **Bibi the Bus** (vehicles), **AI for Kids with Nova** (what AI is, how it learns, staying safe — ages 4–8).
-Each run makes ONE episode, rotating series: Pebble → Ruby → Rex → Bibi → Nova → Pebble … (next episode number of that series
+Each run makes ONE episode, Nova every other day, the other four series in turn on the days between (see the daily-limit rule) (next episode number of that series
 not yet in `ledger.json → cartoons`). When a series has finished its list, write 5 more episode ideas for it in `series.json`.
 
 ## Setup (each run)
 `pip install --break-system-packages kokoro-onnx soundfile` (the script downloads the free Kokoro voice model itself).
+
+## Daily-limit rule (IMPORTANT)
+Buffer's free plan allows ONLY ONE YouTube post per day. Before scheduling, list the Buffer posts for the coming weeks and
+pick the first day from tomorrow that has NO YouTube post and is NOT a Sunday (Sundays are kept for the weekly long video).
+Every video goes out at 17:30 Asia/Taipei.
+**Series choice:** AI for Kids with Nova comes first. If the video on the day before the chosen day is NOT a Nova episode,
+make the next Nova episode; otherwise make the next episode of the other series in turn (Pebble → Ruby → Rex → Bibi).
+**Failed posts:** first look for Buffer posts with status `error`; move each one (edit_post, customScheduled) to the next
+free day instead of making a new episode that night.
 
 ## Steps
 0. **First**, if `ledger.json → cartoons` has an entry with `status: "rendered_not_scheduled"` (its mp4 is already in
@@ -28,7 +37,7 @@ not yet in `ledger.json → cartoons`). When a series has finished its list, wri
 3. `python3 tool/cartoon/make_episode.py ID --stills` → look at the PNGs in /tmp (no text cut off, characters not overlapping).
 4. `python3 tool/cartoon/make_episode.py ID` → `videos/cartoons/ID.mp4`. Push it.
    Raw link: `https://raw.githubusercontent.com/junaidtekie92/kids-shorts-media/main/videos/cartoons/ID.mp4`
-5. **Schedule** (Buffer, same as RUNBOOK_LONG step 6) at **17:30 Asia/Taipei** on the next day with no cartoon:
+5. **Schedule** (Buffer, same as RUNBOOK_LONG step 6) at **17:30 Asia/Taipei** on the next free day (daily-limit rule above):
    regularVideo, madeForKids true, public, categoryId "1" (Film & Animation).
    Title: `<Episode title> | <Series name> Episode N | Cartoon for Kids` (≤ 90 chars).
    Description: 2 sentences about the story and its lesson; `Watch all episodes in the <Series name> playlist.`;

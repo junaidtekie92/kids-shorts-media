@@ -1,4 +1,4 @@
-# Hey Kido – nightly full-length video (runs between 5 pm and 5 am Taipei only)
+# Hey Kido – weekly full-length video (one per week, released on Sunday) (runs between 5 pm and 5 am Taipei only)
 
 One run = one new full-length landscape compilation (about 5–10 minutes), scheduled on YouTube
 through **Buffer** for the next evening. Shorts keep going through Metricool (see RUNBOOK.md); do not touch them here.
@@ -27,7 +27,7 @@ through **Buffer** for the next evening. Shorts keep going through Metricool (se
    (Hey Kido). If there is no YouTube channel in Buffer, stop after step 4 and say so.
    `upload_asset` with the raw link (name `ID.mp4`); poll `list_assets` until `ready`.
    `create_post`: channelId = the YouTube channel, `schedulingType: "automatic"`, `mode: "customScheduled"`,
-   `dueAt` = the next day 19:30 Asia/Taipei (`+08:00`) that has no other long video, `assets: [{video:{id}}]`,
+   `dueAt` = the next SUNDAY at 17:30 Asia/Taipei (`+08:00`) that has no YouTube post yet (Buffer free plan: only ONE YouTube post per day; weekdays are for cartoons), `assets: [{video:{id}}]`,
    `text` = full description (below), `metadata.youtube = {type: "regularVideo", title, categoryId: "27",
    madeForKids: true, privacy: "public"}`. Buffer's free plan holds max 10 scheduled posts: if full, stop and say so.
 7. **Share for parents (free promotion).** If Buffer has a Pinterest and/or Facebook channel for Hey Kido, also queue one post
