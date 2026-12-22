@@ -1,0 +1,96 @@
+{
+ "id": "nova_e04",
+ "series": "nova",
+ "title": "Nova Sorts the Fruit",
+ "next": "What Comes Next?",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.18, "enter": "left"},
+    {"name": "Nova", "x": 0.5, "enter": "pop"},
+    {"name": "Leo", "x": 0.82, "enter": "right"}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "Mia and Leo came home with a big pile of fruit."},
+    {"who": "Leo", "text": "Look, Nova! Apples, bananas, cherries and more!", "action": "hop"},
+    {"who": "Mia", "text": "It's all mixed up. Can you help us tidy it?"},
+    {"who": "Nova", "text": "Yes! I can sort the fruit into groups.", "action": "spin"},
+    {"who": "Nova", "text": "Sorting means putting things that are alike together."}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.15, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.85, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Mia", "text": "Let's sort by colour. What colour is this apple?", "show": [{"icon": "1f34e", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Nova", "text": "Red! The apple goes in the red group."},
+    {"who": "Leo", "text": "Strawberries and cherries are red too!", "action": "wiggle", "show": [{"icon": "1f34e", "x": 0.34, "y": 0.2, "size": 0.15}, {"icon": "1f353", "x": 0.5, "y": 0.2, "size": 0.15}, {"icon": "1f352", "x": 0.66, "y": 0.2, "size": 0.15}]},
+    {"who": "Nova", "text": "Here is the red group. Can you count them with me?", "show": [{"icon": "1f34e", "x": 0.34, "y": 0.2, "size": 0.15}, {"icon": "1f353", "x": 0.5, "y": 0.2, "size": 0.15}, {"icon": "1f352", "x": 0.66, "y": 0.2, "size": 0.15}]},
+    {"who": "Narrator", "text": "One, two, three red fruits!"},
+    {"who": "Mia", "text": "Now the yellow ones. A banana and a pineapple!", "action": "hop", "show": [{"icon": "1f34c", "x": 0.4, "y": 0.2, "size": 0.16}, {"icon": "1f34d", "x": 0.6, "y": 0.2, "size": 0.16}]},
+    {"who": "Leo", "text": "And purple grapes, and a round orange orange!", "show": [{"icon": "1f347", "x": 0.4, "y": 0.2, "size": 0.16}, {"icon": "1f34a", "x": 0.6, "y": 0.2, "size": 0.16}]}
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {"name": "Mia", "x": 0.15, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.85, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Nova", "text": "AI is very good at sorting things into groups.", "action": "spin", "show": [{"icon": "1f4a1", "x": 0.5, "y": 0.2, "size": 0.16}]},
+    {"who": "Nova", "text": "Some photo apps use AI to sort pictures, like pets or trees.", "show": [{"icon": "1f4f7", "x": 0.5, "y": 0.2, "size": 0.16}]},
+    {"who": "Mia", "text": "So you look for clues, like colour?"},
+    {"who": "Nova", "text": "Yes. Colour is one clue. Shape and size are clues too."},
+    {"who": "Leo", "text": "Let's try shape! The banana is long.", "action": "hop", "show": [{"icon": "1f34c", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Mia", "text": "And the orange, the apple and the cherries are round!", "show": [{"icon": "1f34a", "x": 0.34, "y": 0.2, "size": 0.15}, {"icon": "1f34e", "x": 0.5, "y": 0.2, "size": 0.15}, {"icon": "1f352", "x": 0.66, "y": 0.2, "size": 0.15}]},
+    {"who": "Nova", "text": "Long and round. Two groups! There is more than one way to sort."},
+    {"who": "Leo", "text": "Hee hee. Nova, here is one more red thing!", "action": "wiggle", "show": [{"icon": "1f388", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Nova", "text": "It is red. So it goes in the red group!"},
+    {"who": "Narrator", "text": "Wait a minute. Is a balloon a fruit? What do you think?"}
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {"name": "Mia", "x": 0.15, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.85, "enter": "none"}
+   ],
+   "lines": [
+    {"who": "Mia", "text": "Nova, that's a balloon! You can't eat a balloon!", "action": "hop", "show": [{"icon": "1f388", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Nova", "text": "Oops! I only looked at the colour. I made a mistake."},
+    {"who": "Nova", "text": "AI sorts using the clues it learned. It is not always right."},
+    {"who": "Leo", "text": "That's why people check what AI does.", "action": "wiggle"},
+    {"who": "Nova", "text": "Thank you for checking. The balloon goes back in the toy box.", "action": "spin"},
+    {"who": "Mia", "text": "And here is our rule. Always use AI with a grown-up.", "show": [{"icon": "1f511", "x": 0.5, "y": 0.2, "size": 0.18}]},
+    {"who": "Leo", "text": "And ask a grown-up to wash fruit before we eat it!", "action": "hop"}
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {"name": "Mia", "x": 0.15, "enter": "none"},
+    {"name": "Nova", "x": 0.5, "enter": "none"},
+    {"name": "Leo", "x": 0.85, "enter": "none"}
+   ],
+   "props": [
+    {"icon": "2b50", "x": 0.3, "y": 0.15, "size": 0.2},
+    {"icon": "1f319", "x": 0.72, "y": 0.13, "size": 0.2}
+   ],
+   "lines": [
+    {"who": "Narrator", "text": "At bedtime, the three friends remembered what they learned."},
+    {"who": "Mia", "text": "Sorting means putting things that are alike together.", "action": "hop"},
+    {"who": "Leo", "text": "AI is good at sorting, using clues like colour and shape."},
+    {"who": "Nova", "text": "And AI can make mistakes, so people help check.", "action": "spin"},
+    {"who": "Narrator", "text": "You can sort too! Try sorting your toys by colour. Bye bye for now!"}
+   ]
+  }
+ ]
+}
