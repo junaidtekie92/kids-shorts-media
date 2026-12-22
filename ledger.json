@@ -1143,6 +1143,18 @@
    "how": "buffer",
    "buffer_post_id": "6b292900a4e740bf158c1537",
    "playlist_added": false
+  },
+  {
+   "id": "nova_e04",
+   "series": "nova",
+   "episode": 4,
+   "title": "Nova Sorts the Fruit",
+   "status": "scheduled",
+   "seconds": 127,
+   "publish_at": "2026-12-26T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2a7ac9bd52f7526cbfddad",
+   "playlist_added": false
   }
  ],
  "upload_rules": {
