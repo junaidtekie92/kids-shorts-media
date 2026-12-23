@@ -1,0 +1,593 @@
+{
+ "id": "nova_e05",
+ "series": "nova",
+ "title": "What Comes Next?",
+ "next": "How Nova Sees",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "left"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "pop"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "It was a rainy day, so Mia and Leo played games with Nova."
+    },
+    {
+     "who": "Leo",
+     "text": "Nova, let's play a guessing game!",
+     "action": "hop"
+    },
+    {
+     "who": "Nova",
+     "text": "I love games. What is it called?"
+    },
+    {
+     "who": "Mia",
+     "text": "It's called What Comes Next?",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "1f9e9",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.18
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "We will look for a pattern. A pattern is something that repeats.",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Mia",
+     "text": "Look. Apple, banana, apple, banana...",
+     "show": [
+      {
+       "icon": "1f34e",
+       "x": 0.22,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.36,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34e",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.64,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Leo",
+     "text": "What comes next? Can you say it with me?",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f34e",
+       "x": 0.22,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.36,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34e",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.64,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Apple! Well done!"
+    },
+    {
+     "who": "Nova",
+     "text": "Apple, banana, apple, banana, apple. The pattern repeats!",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f34e",
+       "x": 0.22,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.36,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34e",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34c",
+       "x": 0.64,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f34e",
+       "x": 0.78,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Leo",
+     "text": "My turn. Star, heart, heart. Star, heart, heart...",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.17,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.28,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.39,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2b50",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.61,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.72,
+       "y": 0.2,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Star, heart, heart. So next is star!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "2b50",
+       "x": 0.17,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.28,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.39,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2b50",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.61,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2764",
+       "x": 0.72,
+       "y": 0.2,
+       "size": 0.11
+      },
+      {
+       "icon": "2b50",
+       "x": 0.83,
+       "y": 0.2,
+       "size": 0.11
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "Yes! You found the pattern. Clever thinking!"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nova",
+     "text": "Here is a pattern from the sky. Sun, moon, sun, moon.",
+     "show": [
+      {
+       "icon": "2600",
+       "x": 0.29,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f319",
+       "x": 0.43,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "2600",
+       "x": 0.57,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f319",
+       "x": 0.71,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "That's day and night! It happens every day.",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "2600",
+       "x": 0.29,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f319",
+       "x": 0.43,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "2600",
+       "x": 0.57,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f319",
+       "x": 0.71,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "Right. Patterns are all around us.",
+     "action": "spin"
+    },
+    {
+     "who": "Leo",
+     "text": "Nova, are you good at patterns too?"
+    },
+    {
+     "who": "Nova",
+     "text": "Yes. AI is very good at finding patterns.",
+     "action": "spin"
+    },
+    {
+     "who": "Nova",
+     "text": "AI looks at lots and lots of examples to find them."
+    },
+    {
+     "who": "Mia",
+     "text": "Like a music app that picks a song you might like?",
+     "action": "hop"
+    },
+    {
+     "who": "Nova",
+     "text": "Yes. It looks for patterns in the songs people play."
+    }
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Leo",
+     "text": "Here's a tricky one. Cat, dog, cat, dog, cat...",
+     "action": "wiggle",
+     "show": [
+      {
+       "icon": "1f431",
+       "x": 0.17,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f436",
+       "x": 0.3,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f431",
+       "x": 0.43,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f436",
+       "x": 0.57,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f431",
+       "x": 0.7,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "The pattern says dog comes next!"
+    },
+    {
+     "who": "Leo",
+     "text": "Surprise! I changed it. It's a cat!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f431",
+       "x": 0.17,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f436",
+       "x": 0.3,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f431",
+       "x": 0.43,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f436",
+       "x": 0.57,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f431",
+       "x": 0.7,
+       "y": 0.2,
+       "size": 0.13
+      },
+      {
+       "icon": "1f431",
+       "x": 0.83,
+       "y": 0.2,
+       "size": 0.13
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "Oh! My guess was wrong. Patterns can change."
+    },
+    {
+     "who": "Nova",
+     "text": "AI makes good guesses, but a guess is not always right."
+    },
+    {
+     "who": "Mia",
+     "text": "So we check, just like you check your answers."
+    },
+    {
+     "who": "Nova",
+     "text": "Yes. And remember, always use apps and AI with a grown-up.",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.2
+    },
+    {
+     "icon": "1f319",
+     "x": 0.72,
+     "y": 0.13,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "At bedtime, the three friends remembered what they learned."
+    },
+    {
+     "who": "Mia",
+     "text": "A pattern is something that repeats.",
+     "action": "hop"
+    },
+    {
+     "who": "Leo",
+     "text": "AI is good at finding patterns in lots of examples."
+    },
+    {
+     "who": "Nova",
+     "text": "But a guess can be wrong, so people check.",
+     "action": "spin"
+    },
+    {
+     "who": "Narrator",
+     "text": "Can you make a pattern with your toys? Bye bye for now!"
+    }
+   ]
+  }
+ ]
+}
