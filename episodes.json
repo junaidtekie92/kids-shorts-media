@@ -5142,5 +5142,413 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "g007",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess the Fruit!",
+  "items": [
+   {
+    "big": "Banana",
+    "icon": "1f34c",
+    "hint": "I am long and yellow.",
+    "sub": "I am a banana!"
+   },
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "hint": "I am red and crunchy.",
+    "sub": "I am an apple!"
+   },
+   {
+    "big": "Grapes",
+    "icon": "1f347",
+    "hint": "We grow in bunches.",
+    "sub": "We are grapes!"
+   },
+   {
+    "big": "Strawberry",
+    "icon": "1f353",
+    "hint": "I am red with seeds outside.",
+    "sub": "I am a strawberry!"
+   },
+   {
+    "big": "Orange",
+    "icon": "1f34a",
+    "hint": "My name is a colour too!",
+    "sub": "I am an orange!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Fruit! 🍌 Guessing Game for Kids",
+   "description": "Who am I? Look at the shadow, hear the clue and guess the fruit: banana, apple, grapes, strawberry and orange.\n\n#guessthefruit #fruitsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the fruit",
+    "fruits for kids",
+    "learn fruits",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g008",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess the Juicy Fruit!",
+  "items": [
+   {
+    "big": "Watermelon",
+    "icon": "1f349",
+    "hint": "I am green outside and red inside.",
+    "sub": "I am a watermelon!"
+   },
+   {
+    "big": "Pineapple",
+    "icon": "1f34d",
+    "hint": "I have spiky leaves on top.",
+    "sub": "I am a pineapple!"
+   },
+   {
+    "big": "Cherries",
+    "icon": "1f352",
+    "hint": "We are small, red and round.",
+    "sub": "We are cherries!"
+   },
+   {
+    "big": "Peach",
+    "icon": "1f351",
+    "hint": "I am soft and fuzzy.",
+    "sub": "I am a peach!"
+   },
+   {
+    "big": "Coconut",
+    "icon": "1f965",
+    "hint": "I grow on palm trees.",
+    "sub": "I am a coconut!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Juicy Fruit! 🍉 Guessing Game for Kids",
+   "description": "Who am I? Guess the fruit from its shadow: watermelon, pineapple, cherries, peach and coconut.\n\n#guessthefruit #fruitsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the fruit",
+    "fruits for kids",
+    "learn fruits",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g009",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Food!",
+  "items": [
+   {
+    "big": "Carrot",
+    "icon": "1f955",
+    "hint": "I am orange. Bunnies love me.",
+    "sub": "I am a carrot!"
+   },
+   {
+    "big": "Broccoli",
+    "icon": "1f966",
+    "hint": "I look like a little green tree.",
+    "sub": "I am broccoli!"
+   },
+   {
+    "big": "Egg",
+    "icon": "1f95a",
+    "hint": "A hen lays me.",
+    "sub": "I am an egg!"
+   },
+   {
+    "big": "Tomato",
+    "icon": "1f345",
+    "hint": "I am red, round and juicy.",
+    "sub": "I am a tomato!"
+   },
+   {
+    "big": "Cake",
+    "icon": "1f382",
+    "hint": "I have candles on your birthday.",
+    "sub": "I am a birthday cake!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Food! 🥕 Guessing Game for Kids",
+   "description": "Who am I? Guess the food from its shadow: carrot, broccoli, egg, tomato and birthday cake.\n\n#guessinggame #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the food",
+    "food words for kids",
+    "vegetables for kids",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g010",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Vehicle!",
+  "items": [
+   {
+    "big": "Car",
+    "icon": "1f697",
+    "hint": "I have four wheels. Beep beep!",
+    "sub": "I am a car!"
+   },
+   {
+    "big": "Bus",
+    "icon": "1f68c",
+    "hint": "I carry lots of people.",
+    "sub": "I am a bus!"
+   },
+   {
+    "big": "Train",
+    "icon": "1f682",
+    "hint": "I run on tracks. Choo choo!",
+    "sub": "I am a train!"
+   },
+   {
+    "big": "Bike",
+    "icon": "1f6b2",
+    "hint": "I have two wheels and pedals.",
+    "sub": "I am a bike!"
+   },
+   {
+    "big": "Sailboat",
+    "icon": "26f5",
+    "hint": "I sail on the water.",
+    "sub": "I am a sailboat!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Vehicle! 🚗 Guessing Game for Kids",
+   "description": "Who am I? Guess the vehicle from its shadow: car, bus, train, bike and sailboat.\n\n#guessthevehicle #vehiclesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the vehicle",
+    "vehicles for kids",
+    "things that go",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g011",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess What Flies!",
+  "items": [
+   {
+    "big": "Helicopter",
+    "icon": "1f681",
+    "hint": "My blades spin round and round.",
+    "sub": "I am a helicopter!"
+   },
+   {
+    "big": "Rocket",
+    "icon": "1f680",
+    "hint": "I zoom up to space.",
+    "sub": "I am a rocket!"
+   },
+   {
+    "big": "Balloon",
+    "icon": "1f388",
+    "hint": "I float up high.",
+    "sub": "I am a balloon!"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "hint": "I buzz from flower to flower.",
+    "sub": "Buzz! I am a bee."
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "hint": "I quack, swim and fly.",
+    "sub": "Quack! I am a duck."
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess What Flies! 🚁 Guessing Game for Kids",
+   "description": "Who am I? Guess what flies from its shadow: helicopter, rocket, balloon, bee and duck.\n\n#guessinggame #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guessing game for kids",
+    "things that fly",
+    "vehicles for kids",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g012",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess the Toy!",
+  "items": [
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "hint": "Kick me and I roll.",
+    "sub": "I am a ball!"
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "hint": "I am soft. Hug me!",
+    "sub": "I am a teddy bear!"
+   },
+   {
+    "big": "Basketball",
+    "icon": "1f3c0",
+    "hint": "Bounce me up and down.",
+    "sub": "I am a basketball!"
+   },
+   {
+    "big": "Puzzle",
+    "icon": "1f9e9",
+    "hint": "Put my pieces together.",
+    "sub": "I am a puzzle!"
+   },
+   {
+    "big": "Crayon",
+    "icon": "1f58d",
+    "hint": "Draw a picture with me.",
+    "sub": "I am a crayon!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Toy! 🧸 Guessing Game for Kids",
+   "description": "Who am I? Guess the toy from its shadow: ball, teddy bear, basketball, puzzle and crayon.\n\n#guessinggame #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the toy",
+    "toys for kids",
+    "guessing game for kids",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g013",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess What's at Home!",
+  "items": [
+   {
+    "big": "Key",
+    "icon": "1f511",
+    "hint": "I open the door.",
+    "sub": "I am a key!"
+   },
+   {
+    "big": "Books",
+    "icon": "1f4da",
+    "hint": "We have pages and stories.",
+    "sub": "We are books!"
+   },
+   {
+    "big": "Camera",
+    "icon": "1f4f7",
+    "hint": "I take pictures. Click!",
+    "sub": "I am a camera!"
+   },
+   {
+    "big": "Light bulb",
+    "icon": "1f4a1",
+    "hint": "I light up the room.",
+    "sub": "I am a light bulb!"
+   },
+   {
+    "big": "Present",
+    "icon": "1f381",
+    "hint": "Open me! What is inside?",
+    "sub": "I am a present!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess What's at Home! 🔑 Guessing Game for Kids",
+   "description": "Who am I? Guess the thing from its shadow: key, books, camera, light bulb and present.\n\n#guessinggame #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guessing game for kids",
+    "things at home",
+    "first words",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g014",
+  "type": "guess",
+  "theme": "night",
+  "title": "Guess the Sky and Space!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "hint": "I am hot and bright in the day.",
+    "sub": "I am the sun!"
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "hint": "I shine at night.",
+    "sub": "I am the moon!"
+   },
+   {
+    "big": "Star",
+    "icon": "2b50",
+    "hint": "I twinkle at night.",
+    "sub": "I am a star!"
+   },
+   {
+    "big": "Rainbow",
+    "icon": "1f308",
+    "hint": "I have many colours after rain.",
+    "sub": "I am a rainbow!"
+   },
+   {
+    "big": "Earth",
+    "icon": "1f30d",
+    "hint": "We all live on me.",
+    "sub": "I am the Earth!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Sky and Space! 🌙 Guessing Game for Kids",
+   "description": "Who am I? Guess from the shadow: sun, moon, star, rainbow and Earth.\n\n#guessinggame #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guessing game for kids",
+    "space for kids",
+    "sun and moon",
+    "toddler learning",
+    "preschool"
+   ]
+  }
  }
 ]
