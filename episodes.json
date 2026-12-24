@@ -5550,5 +5550,420 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "o001",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Land or Water?",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "A lion lives<br>on land"
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "sub": "A whale lives<br>in water"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "sub": "A horse lives<br>on land"
+   },
+   {
+    "big": "Shark",
+    "icon": "1f988",
+    "sub": "A shark lives<br>in water"
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "A frog can live<br>on land and in water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>land and water!",
+  "yt": {
+   "title": "Land or Water 🔄 Opposites for Kids",
+   "description": "A lion lives on land and a whale lives in water. A horse lives on land and a shark lives in water. A frog can live on land and in water!\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "land and water animals",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o002",
+  "type": "cards",
+  "theme": "night",
+  "title": "One and Many!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "There is one sun<br>in our sky"
+   },
+   {
+    "big": "Star",
+    "icon": "2b50",
+    "sub": "There are many stars<br>in the sky"
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "Earth has<br>one moon"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Many fish swim<br>in the sea"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>one and many!",
+  "yt": {
+   "title": "One and Many 🔄 Opposites for Kids",
+   "description": "There is one sun in our sky and there are many stars. Earth has one moon, and many fish swim in the sea.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "one and many",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o003",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Tall and Short!",
+  "items": [
+   {
+    "big": "Giraffe",
+    "icon": "1f992",
+    "sub": "A giraffe<br>is tall"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "A turtle<br>is short"
+   },
+   {
+    "big": "Tree",
+    "icon": "1f333",
+    "sub": "A tree<br>is tall"
+   },
+   {
+    "big": "Flower",
+    "icon": "1f33c",
+    "sub": "A daisy<br>is short"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>tall and short!",
+  "yt": {
+   "title": "Tall and Short 🔄 Opposites for Kids",
+   "description": "A giraffe is tall and a turtle is short. A tree is tall and a daisy is short.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "tall and short",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o004",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Up and Down!",
+  "items": [
+   {
+    "big": "Rocket",
+    "icon": "1f680",
+    "sub": "A rocket<br>goes up"
+   },
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "sub": "An apple<br>falls down"
+   },
+   {
+    "big": "Balloon",
+    "icon": "1f388",
+    "sub": "A balloon<br>floats up"
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "A ball<br>comes down"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>up and down!",
+  "yt": {
+   "title": "Up and Down 🔄 Opposites for Kids",
+   "description": "A rocket goes up and an apple falls down. A balloon floats up and a ball comes down.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "up and down",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o005",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Hot and Cold!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "The sun<br>is hot"
+   },
+   {
+    "big": "Ice Cream",
+    "icon": "1f366",
+    "sub": "Ice cream<br>is cold"
+   },
+   {
+    "big": "Penguin",
+    "icon": "1f427",
+    "sub": "Penguins swim<br>in cold water"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>hot and cold!",
+  "yt": {
+   "title": "Hot and Cold 🔄 Opposites for Kids",
+   "description": "The sun is hot, ice cream is cold, and penguins swim in cold water.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "hot and cold",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o006",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Loud and Quiet!",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "A lion's roar<br>is loud"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "A mouse's squeak<br>is quiet"
+   },
+   {
+    "big": "Train",
+    "icon": "1f682",
+    "sub": "A train<br>is loud"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "A butterfly<br>is quiet"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>loud and quiet!",
+  "yt": {
+   "title": "Loud and Quiet 🔄 Opposites for Kids",
+   "description": "A lion's roar is loud and a mouse's squeak is quiet. A train is loud and a butterfly is quiet.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "loud and quiet",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o007",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Heavy and Light!",
+  "items": [
+   {
+    "big": "Hippo",
+    "icon": "1f99b",
+    "sub": "A hippo<br>is heavy"
+   },
+   {
+    "big": "Balloon",
+    "icon": "1f388",
+    "sub": "A balloon<br>is light"
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "A bear<br>is heavy"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "A butterfly<br>is light"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>heavy and light!",
+  "yt": {
+   "title": "Heavy and Light 🔄 Opposites for Kids",
+   "description": "A hippo is heavy and a balloon is light. A bear is heavy and a butterfly is light.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "heavy and light",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o008",
+  "type": "cards",
+  "theme": "night",
+  "title": "Hard and Soft!",
+  "items": [
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "A teddy bear<br>is soft"
+   },
+   {
+    "big": "Key",
+    "icon": "1f511",
+    "sub": "A key<br>is hard"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "A sheep has<br>soft wool"
+   },
+   {
+    "big": "Coconut",
+    "icon": "1f965",
+    "sub": "A coconut shell<br>is hard"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>hard and soft!",
+  "yt": {
+   "title": "Hard and Soft 🔄 Opposites for Kids",
+   "description": "A teddy bear is soft and a key is hard. A sheep has soft wool and a coconut shell is hard.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "hard and soft",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "o009",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Long and Short!",
+  "items": [
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "sub": "A snake<br>is long"
+   },
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "A bunny has<br>a short tail"
+   },
+   {
+    "big": "Train",
+    "icon": "1f682",
+    "sub": "A train<br>is long"
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "A bear has<br>a short tail"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>long and short!",
+  "yt": {
+   "title": "Long and Short 🔄 Opposites for Kids",
+   "description": "A snake is long and a bunny has a short tail. A train is long and a bear has a short tail.\n\n#opposites #toddlerlearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "opposites for kids",
+    "long and short",
+    "toddler learning",
+    "preschool",
+    "kids learning"
+   ]
+  }
+ },
+ {
+  "id": "s006",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Big Friend, Little Friend",
+  "items": [
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "Elephant was<br>very big."
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Mouse was<br>very small."
+   },
+   {
+    "big": "Apples",
+    "icon": "1f34e",
+    "sub": "Elephant got apples<br>from up high."
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "Mouse got the ball<br>from a tiny hole."
+   },
+   {
+    "big": "Friends",
+    "icon": "2764",
+    "sub": "Big or small,<br>friends help!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Friends come in<br>all sizes!",
+  "yt": {
+   "title": "Big Friend, Little Friend 🐘🐭 Short Story About Friendship for Kids",
+   "description": "A short story about friendship: big Elephant reaches the apples up high, little Mouse finds the ball in a tiny hole. Big or small, friends help each other!\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "friendship story",
+    "big and small",
+    "preschool"
+   ]
+  }
  }
 ]
