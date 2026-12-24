@@ -1183,6 +1183,18 @@
    "how": "buffer",
    "buffer_post_id": "6b2bce2a7817c3b69cbc55eb",
    "playlist_added": false
+  },
+  {
+   "id": "ruby_e04",
+   "series": "ruby",
+   "episode": 4,
+   "title": "Home Sweet Earth",
+   "status": "scheduled",
+   "seconds": 121,
+   "publish_at": "2026-12-30T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2d219f2880381f195d6307",
+   "playlist_added": false
   }
  ],
  "upload_rules": {
