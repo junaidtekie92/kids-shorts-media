@@ -1,0 +1,361 @@
+{
+ "id": "ruby_e04",
+ "series": "ruby",
+ "title": "Home Sweet Earth",
+ "next": "Day and Night",
+ "scenes": [
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.22,
+     "enter": "pop"
+    },
+    {
+     "name": "Zib",
+     "x": 0.48,
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f30d",
+     "x": 0.77,
+     "y": 0.47,
+     "size": 1.0
+    },
+    {
+     "icon": "2b50",
+     "x": 0.12,
+     "y": 0.12,
+     "size": 0.15
+    },
+    {
+     "icon": "2b50",
+     "x": 0.45,
+     "y": 0.1,
+     "size": 0.13
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Ruby the little rocket was zooming through space with her friend Zib."
+    },
+    {
+     "who": "Zib",
+     "text": "Ruby, look! What is that big round ball?",
+     "action": "hop"
+    },
+    {
+     "who": "Ruby",
+     "text": "That is planet Earth, Zib. It is my home!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Zib",
+     "text": "Hee hee! It is so pretty. Can we go and see?"
+    },
+    {
+     "who": "Ruby",
+     "text": "Yes! Let's fly closer. Will you come too?",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Ready? Three, two, one... zoom!"
+    }
+   ]
+  },
+  {
+   "bg": "space",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.13,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.37,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f30d",
+     "x": 0.72,
+     "y": 0.42,
+     "size": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "Zib",
+     "text": "Wow! Earth has lots of blue. What is all that blue?"
+    },
+    {
+     "who": "Ruby",
+     "text": "The blue is water. Big, big seas called oceans."
+    },
+    {
+     "who": "Narrator",
+     "text": "Most of planet Earth is covered with water."
+    },
+    {
+     "who": "Zib",
+     "text": "And the green and brown parts?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Ruby",
+     "text": "That is land. Hills, fields and forests!"
+    },
+    {
+     "who": "Zib",
+     "text": "And the fluffy white swirls?"
+    },
+    {
+     "who": "Ruby",
+     "text": "Those are clouds, Zib. Can you point to the blue water?",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.18,
+     "enter": "left"
+    },
+    {
+     "name": "Zib",
+     "x": 0.4,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "icon": "26f5",
+     "x": 0.8,
+     "y": 0.3,
+     "size": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Whoosh! Ruby and Zib landed by the sea."
+    },
+    {
+     "who": "Zib",
+     "text": "Splash, splash! So much water!",
+     "action": "spin"
+    },
+    {
+     "who": "Ruby",
+     "text": "Lots of animals live in the water. Look!",
+     "show": [
+      {
+       "icon": "1f41f",
+       "x": 0.62,
+       "y": 0.63,
+       "size": 0.4
+      }
+     ]
+    },
+    {
+     "who": "Zib",
+     "text": "A fish! Hee hee! Hello, fishy!",
+     "action": "hop"
+    },
+    {
+     "who": "Ruby",
+     "text": "And there is a big whale! Can you say whale?",
+     "show": [
+      {
+       "icon": "1f433",
+       "x": 0.84,
+       "y": 0.64,
+       "size": 0.55
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Whale! Great job!"
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.13,
+     "enter": "left"
+    },
+    {
+     "name": "Zib",
+     "x": 0.37,
+     "enter": "left"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "Next, Ruby and Zib flew over the land."
+    },
+    {
+     "who": "Zib",
+     "text": "Look at the tall green trees!",
+     "action": "wiggle"
+    },
+    {
+     "who": "Ruby",
+     "text": "Plants and trees grow on the land.",
+     "show": [
+      {
+       "icon": "1f33c",
+       "x": 0.7,
+       "y": 0.8,
+       "size": 0.3
+      }
+     ]
+    },
+    {
+     "who": "Zib",
+     "text": "Ooh, a butterfly! And a big elephant!",
+     "show": [
+      {
+       "icon": "1f98b",
+       "x": 0.6,
+       "y": 0.28,
+       "size": 0.35
+      },
+      {
+       "icon": "1f418",
+       "x": 0.84,
+       "y": 0.6,
+       "size": 0.65
+      }
+     ]
+    },
+    {
+     "who": "Ruby",
+     "text": "People live on Earth too. Look, a house!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f3e0",
+       "x": 0.58,
+       "y": 0.58,
+       "size": 0.5
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Plants, animals and people. We all share planet Earth."
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.2,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.45,
+     "enter": "none"
+    },
+    {
+     "name": "Sunny",
+     "x": 0.78,
+     "enter": "pop",
+     "size": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Sunny",
+     "text": "Hello, Ruby! Hello, Zib! Do you like Earth?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Zib",
+     "text": "Yes, Sunny! It has water, land and air!",
+     "action": "hop"
+    },
+    {
+     "who": "Sunny",
+     "text": "I shine on Earth and keep it warm and bright."
+    },
+    {
+     "who": "Ruby",
+     "text": "Earth is the only home we know with plants and animals."
+    },
+    {
+     "who": "Zib",
+     "text": "Then we must take good care of it!"
+    },
+    {
+     "who": "Ruby",
+     "text": "Yes! We can keep it clean and be kind to plants and animals.",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Ruby",
+     "x": 0.22,
+     "enter": "none"
+    },
+    {
+     "name": "Zib",
+     "x": 0.48,
+     "enter": "none"
+    },
+    {
+     "name": "Mr Moon",
+     "x": 0.78,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Mr Moon",
+     "text": "Yawn... What a busy day you had on Earth."
+    },
+    {
+     "who": "Zib",
+     "text": "Earth is the best, Mr Moon! Hee hee!",
+     "action": "spin"
+    },
+    {
+     "who": "Ruby",
+     "text": "Home sweet Earth. Thank you for visiting, Zib!"
+    },
+    {
+     "who": "Narrator",
+     "text": "How can you help take care of Earth today?"
+    },
+    {
+     "who": "Narrator",
+     "text": "Next time, Ruby and Zib find out why we have day and night. See you soon!"
+    }
+   ]
+  }
+ ]
+}
