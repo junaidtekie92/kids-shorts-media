@@ -502,5 +502,51 @@
    ]
   },
   "playlist": "Opposites | Hey Kido"
+ },
+ {
+  "id": "comp13_kindness_stories",
+  "clips": [
+   "s001",
+   "s007",
+   "s002",
+   "s008",
+   "s009",
+   "s005",
+   "s010",
+   "s011",
+   "s006",
+   "s012",
+   "s013",
+   "s017",
+   "s004",
+   "s014",
+   "s015",
+   "e067",
+   "s003",
+   "e106",
+   "s016"
+  ],
+  "intro_title": "Story Time!",
+  "intro_sub": "Kind little stories for little ones",
+  "side_title": "Kindness\nStories",
+  "side_sub": "Be kind!",
+  "outro_sub": "Be kind, little one!",
+  "yt": {
+   "title": "Stories for Kids | Moral Stories for Toddlers About Sharing, Saying Sorry & Kindness",
+   "description": "Story time with Hey Kido! Gentle short stories for toddlers and preschoolers, each with a kind little lesson: saying sorry, taking turns, saying please and thank you, sharing, helping a friend, being brave, being gentle with animals, cleaning up and waiting patiently. The video ends with calm bedtime stories to say goodnight.",
+   "tags": [
+    "stories for kids",
+    "moral stories for kids",
+    "short stories for kids",
+    "kids stories",
+    "stories for toddlers",
+    "kindness for kids",
+    "bedtime stories for kids",
+    "manners for kids",
+    "toddler learning videos",
+    "preschool learning"
+   ]
+  },
+  "playlist": "Stories & Bedtime | Hey Kido"
  }
 ]

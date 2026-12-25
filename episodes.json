@@ -5965,5 +5965,511 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "s007",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Bear Says Sorry",
+  "items": [
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Bear ran<br>very fast."
+   },
+   {
+    "big": "Puzzle",
+    "icon": "1f9e9",
+    "sub": "Oops! Bear bumped<br>Fox's puzzle."
+   },
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "sub": "Fox was<br>sad."
+   },
+   {
+    "big": "Sorry",
+    "icon": "1f4ac",
+    "sub": "Bear said,<br>I'm sorry!"
+   },
+   {
+    "big": "Friends",
+    "icon": "2764",
+    "sub": "They fixed it<br>together!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Say sorry and<br>help fix it!",
+  "yt": {
+   "title": "Bear Says Sorry 🐻 Short Story About Saying Sorry for Kids",
+   "description": "A short story about saying sorry: Bear bumps Fox's puzzle, says I'm sorry, and they fix it together.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "saying sorry",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s008",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Cat and Dog Take Turns",
+  "items": [
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "sub": "Cat wanted<br>the ball."
+   },
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "sub": "Dog wanted<br>the ball too."
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "First, Cat<br>had a turn."
+   },
+   {
+    "big": "Next",
+    "icon": "1f436",
+    "sub": "Then Dog<br>had a turn."
+   },
+   {
+    "big": "Fun!",
+    "icon": "2764",
+    "sub": "Taking turns<br>is fun!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Take turns<br>with friends!",
+  "yt": {
+   "title": "Cat and Dog Take Turns 🐱🐶 Short Story About Taking Turns for Kids",
+   "description": "A short story about taking turns: Cat and Dog both want the ball, so first Cat has a turn, then Dog. Taking turns is fun!\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "taking turns",
+    "sharing for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s009",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Thank You, Sheep",
+  "items": [
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "sub": "Pig was<br>hungry."
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "Sheep gave Pig<br>a big apple."
+   },
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "sub": "Yum! Pig<br>loved it."
+   },
+   {
+    "big": "Thanks",
+    "icon": "1f4ac",
+    "sub": "Pig said,<br>Thank you!"
+   },
+   {
+    "big": "Smile",
+    "icon": "2764",
+    "sub": "You're welcome!<br>said Sheep."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Always say<br>thank you!",
+  "yt": {
+   "title": "Thank You, Sheep 🐷🐑 Short Story About Saying Thank You",
+   "description": "A short story about good manners: Sheep gives hungry Pig an apple, and Pig says thank you.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "saying thank you",
+    "manners for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s010",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Brave Little Turtle",
+  "items": [
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "Little Turtle<br>saw the sea."
+   },
+   {
+    "big": "Sea",
+    "icon": "26f5",
+    "sub": "The sea looked<br>very big."
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Fish said,<br>Come and swim!"
+   },
+   {
+    "big": "Brave",
+    "icon": "1f422",
+    "sub": "Turtle was brave.<br>In she went!"
+   },
+   {
+    "big": "Yay!",
+    "icon": "2b50",
+    "sub": "Turtle can<br>swim!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "You can be<br>brave too!",
+  "yt": {
+   "title": "Brave Little Turtle 🐢 Short Story About Being Brave for Kids",
+   "description": "A short story about being brave: the sea looks very big, but Little Turtle is brave, goes in, and swims with Fish.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "being brave",
+    "stories about feelings",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s011",
+  "type": "cards",
+  "theme": "candy",
+  "title": "The Magic Word Please",
+  "items": [
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Mouse saw<br>the cookies."
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "sub": "Rabbit had<br>the cookie jar."
+   },
+   {
+    "big": "Please",
+    "icon": "1f4ac",
+    "sub": "May I have one,<br>please?"
+   },
+   {
+    "big": "Cookie",
+    "icon": "1f36a",
+    "sub": "Here you go!<br>said Rabbit."
+   },
+   {
+    "big": "Thanks",
+    "icon": "2764",
+    "sub": "Thank you!<br>said Mouse."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Please and<br>thank you!",
+  "yt": {
+   "title": "The Magic Word Please 🐭🍪 Short Story About Saying Please",
+   "description": "A short story about manners: Mouse asks Rabbit, May I have a cookie, please? Rabbit shares, and Mouse says thank you.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "saying please",
+    "manners for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s012",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Lily and the Butterfly",
+  "items": [
+   {
+    "big": "Lily",
+    "icon": "1f467",
+    "sub": "Lily saw<br>a butterfly."
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "It sat on<br>a flower."
+   },
+   {
+    "big": "Look",
+    "icon": "1f33c",
+    "sub": "Lily looked<br>very quietly."
+   },
+   {
+    "big": "Gentle",
+    "icon": "2764",
+    "sub": "She did not<br>touch it."
+   },
+   {
+    "big": "Bye-bye",
+    "icon": "1f98b",
+    "sub": "Bye-bye,<br>butterfly!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Be gentle<br>with animals!",
+  "yt": {
+   "title": "Lily and the Butterfly 🦋 Short Story About Being Gentle",
+   "description": "A short story about being gentle: Lily sees a butterfly on a flower, looks quietly without touching it, and waves bye-bye.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "being gentle",
+    "kindness to animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s013",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Sam Cleans Up",
+  "items": [
+   {
+    "big": "Toys",
+    "icon": "1f9f8",
+    "sub": "Toys were<br>everywhere!"
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Sam put away<br>the teddy."
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "Sam put away<br>the ball."
+   },
+   {
+    "big": "Books",
+    "icon": "1f4da",
+    "sub": "Sam put away<br>the books."
+   },
+   {
+    "big": "Done!",
+    "icon": "2b50",
+    "sub": "All clean!<br>Great job!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Clean up<br>your toys!",
+  "yt": {
+   "title": "Sam Cleans Up 🧸 Short Story About Tidying Up for Kids",
+   "description": "A short story about cleaning up: toys are everywhere, so Sam puts away the teddy, the ball and the books. All clean!\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "clean up song",
+    "tidy up for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s014",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Bunny Waits for a Carrot",
+  "items": [
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "Bunny planted<br>a little seed."
+   },
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "The sun<br>was warm."
+   },
+   {
+    "big": "Rain",
+    "icon": "1f308",
+    "sub": "Rain came,<br>then a rainbow!"
+   },
+   {
+    "big": "Wait",
+    "icon": "1f319",
+    "sub": "Day after day,<br>Bunny waited."
+   },
+   {
+    "big": "Carrot",
+    "icon": "1f955",
+    "sub": "A big carrot<br>grew! Yay!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Good things<br>take time!",
+  "yt": {
+   "title": "Bunny Waits for a Carrot 🐰🥕 Short Story About Waiting for Kids",
+   "description": "A short story about patience: Bunny plants a seed, the sun shines, the rain falls, and after waiting day after day a big carrot grows.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "patience for kids",
+    "how plants grow",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s015",
+  "type": "cards",
+  "theme": "night",
+  "title": "Owl Helps Kitten Home",
+  "items": [
+   {
+    "big": "Kitten",
+    "icon": "1f431",
+    "sub": "Kitten could not<br>find home."
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Owl said,<br>I can help!"
+   },
+   {
+    "big": "Map",
+    "icon": "1f5fa",
+    "sub": "Owl looked<br>at the map."
+   },
+   {
+    "big": "House",
+    "icon": "1f3e0",
+    "sub": "There is<br>your house!"
+   },
+   {
+    "big": "Home",
+    "icon": "2764",
+    "sub": "Kitten is home.<br>Hooray!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Kind friends<br>help!",
+  "yt": {
+   "title": "Owl Helps Kitten Home 🦉🐱 Short Story About Helping for Kids",
+   "description": "A short story about helping: Kitten cannot find home, so kind Owl looks at the map and helps Kitten get home.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "helping others",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s016",
+  "type": "cards",
+  "theme": "night",
+  "title": "Goodnight, Farm Animals",
+  "items": [
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "sub": "Goodnight,<br>Cow."
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "Goodnight,<br>Sheep."
+   },
+   {
+    "big": "Horse",
+    "icon": "1f434",
+    "sub": "Goodnight,<br>Horse."
+   },
+   {
+    "big": "Stars",
+    "icon": "2b50",
+    "sub": "Goodnight,<br>stars."
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Goodnight,<br>little one!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sweet<br>dreams!",
+  "yt": {
+   "title": "Goodnight, Farm Animals 🌙 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: say goodnight to the cow, the sheep, the horse and the stars. Goodnight, little one!\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime stories",
+    "farm animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s017",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Ana Shares Her Crayons",
+  "items": [
+   {
+    "big": "Ana",
+    "icon": "1f467",
+    "sub": "Ana had<br>many crayons."
+   },
+   {
+    "big": "Ben",
+    "icon": "1f466",
+    "sub": "Ben had<br>no crayons."
+   },
+   {
+    "big": "Share",
+    "icon": "1f58d",
+    "sub": "Ana shared<br>her crayons."
+   },
+   {
+    "big": "Draw",
+    "icon": "1f3a8",
+    "sub": "They drew<br>together."
+   },
+   {
+    "big": "Rainbow",
+    "icon": "1f308",
+    "sub": "They drew<br>a rainbow!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sharing<br>is caring!",
+  "yt": {
+   "title": "Ana Shares Her Crayons 🖍️ Short Story About Sharing for Kids",
+   "description": "A short story about sharing: Ana has many crayons and Ben has none, so Ana shares and they draw a rainbow together.\n\n#storiesforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "sharing for kids",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
  }
 ]
