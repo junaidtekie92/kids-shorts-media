@@ -1,0 +1,440 @@
+{
+ "id": "nova_e06",
+ "series": "nova",
+ "title": "How Nova Sees",
+ "next": "How Nova Listens",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "left"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "pop"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "One sunny morning, Mia and Leo came to play with Nova."
+    },
+    {
+     "who": "Mia",
+     "text": "Nova, how do you know it's us?",
+     "action": "hop"
+    },
+    {
+     "who": "Nova",
+     "text": "I can see you with my camera.",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f4f7",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.16
+      }
+     ]
+    },
+    {
+     "who": "Leo",
+     "text": "A camera? Like the one that takes photos?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Nova",
+     "text": "Yes! My camera works a little bit like eyes.",
+     "show": [
+      {
+       "icon": "1f4f7",
+       "x": 0.38,
+       "y": 0.2,
+       "size": 0.14
+      },
+      {
+       "icon": "1f441",
+       "x": 0.62,
+       "y": 0.2,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Can you blink your eyes like me? Blink, blink!",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nova",
+     "text": "My camera takes a picture. Then the computer inside me looks at it.",
+     "show": [
+      {
+       "icon": "1f4f7",
+       "x": 0.38,
+       "y": 0.2,
+       "size": 0.14
+      },
+      {
+       "icon": "1f4bb",
+       "x": 0.62,
+       "y": 0.2,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Leo",
+     "text": "What does a picture look like to a computer?"
+    },
+    {
+     "who": "Nova",
+     "text": "Let's look very, very close with a magnifying glass.",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f50d",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.17
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Up close, a picture is made of lots of tiny coloured dots."
+    },
+    {
+     "who": "Nova",
+     "text": "Each tiny dot is called a pixel. Can you say pixel?",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f3a8",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.16
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Pixel! Pixel! What a funny word!",
+     "action": "wiggle"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f34e",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 0.16
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nova",
+     "text": "This apple picture has thousands of tiny dots."
+    },
+    {
+     "who": "Nova",
+     "text": "Lots of red dots here, and a few green dots on top."
+    },
+    {
+     "who": "Leo",
+     "text": "So a picture is like a big puzzle of dots!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f9e9",
+       "x": 0.72,
+       "y": 0.2,
+       "size": 0.12
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "That's a great way to say it. The computer keeps each colour as a number."
+    },
+    {
+     "who": "Mia",
+     "text": "How do you know it's an apple, and not a ball?"
+    },
+    {
+     "who": "Nova",
+     "text": "People showed me lots and lots of apple pictures.",
+     "action": "spin"
+    },
+    {
+     "who": "Nova",
+     "text": "Now I can find the round shape and the red colour."
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Leo",
+     "text": "Let's play a game! Nova, what can you see?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Nova",
+     "text": "I see a flower!",
+     "show": [
+      {
+       "icon": "1f33c",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Yes! Now this one.",
+     "show": [
+      {
+       "icon": "1f98b",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "A butterfly! What can you see? Point and say it with me.",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f98b",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Narrator",
+     "text": "Then the sun went behind a cloud, and the forest got dark."
+    },
+    {
+     "who": "Leo",
+     "text": "What's this one, Nova?",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f98a",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "Hmm. It is too dark. I think it's a dog?"
+    },
+    {
+     "who": "Mia",
+     "text": "No, it's a fox!",
+     "action": "hop",
+     "show": [
+      {
+       "icon": "1f98a",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Nova",
+     "text": "Cameras need light to see well. In the dark, my guess was wrong."
+    },
+    {
+     "who": "Nova",
+     "text": "AI can make mistakes, so people check its answers.",
+     "action": "spin"
+    },
+    {
+     "who": "Leo",
+     "text": "My eyes need light too!"
+    },
+    {
+     "who": "Mia",
+     "text": "Nova, cameras take pictures. Is that okay?"
+    },
+    {
+     "who": "Nova",
+     "text": "Safety tip! Ask a grown-up before you take or share a photo.",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f4f7",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "And always ask people before you take their picture."
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.2
+    },
+    {
+     "icon": "1f319",
+     "x": 0.72,
+     "y": 0.13,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "At bedtime, the three friends remembered what they learned."
+    },
+    {
+     "who": "Mia",
+     "text": "Nova sees with a camera, a bit like eyes.",
+     "action": "hop"
+    },
+    {
+     "who": "Leo",
+     "text": "A picture is made of tiny dots called pixels.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Nova",
+     "text": "And I can still make mistakes, so people check.",
+     "action": "spin"
+    },
+    {
+     "who": "Narrator",
+     "text": "What can you see with your eyes right now? Bye bye for now!"
+    }
+   ]
+  }
+ ]
+}
