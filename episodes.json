@@ -6471,5 +6471,431 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e153",
+  "type": "count",
+  "theme": "candy",
+  "icon": "1f347",
+  "n": 6,
+  "title": "Let's Count Grapes!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>6 grapes!",
+  "yt": {
+   "title": "Count to 6 with Grapes! 🍇 Counting for Kids",
+   "description": "Let's count grapes from 1 to 6! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 6",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "grapes"
+   ]
+  }
+ },
+ {
+  "id": "e154",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Blue Things!",
+  "items": [
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "sub": "This whale<br>is blue"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "This fish<br>is blue"
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "sub": "This butterfly<br>is blue"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>blue things!",
+  "yt": {
+   "title": "Whale, Fish, Butterfly! 🐳🐟🦋 Blue Things for Kids",
+   "description": "This whale is blue, this fish is blue, and this butterfly is blue.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "blue",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e155",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f34e",
+  "n": 5,
+  "title": "Let's Count Apples!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 apples!",
+  "yt": {
+   "title": "Count to 5 with Apples! 🍎 Counting for Kids",
+   "description": "Let's count apples from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "apples"
+   ]
+  }
+ },
+ {
+  "id": "e156",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Purple Things!",
+  "items": [
+   {
+    "big": "Grapes",
+    "icon": "1f347",
+    "sub": "These grapes<br>are purple"
+   },
+   {
+    "big": "Caterpillar",
+    "icon": "1f41b",
+    "sub": "This caterpillar<br>is purple"
+   },
+   {
+    "big": "Alien",
+    "icon": "1f47e",
+    "sub": "This alien<br>is purple"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>purple things!",
+  "yt": {
+   "title": "Grapes, Caterpillar, Alien! 🍇🐛👾 Purple Things for Kids",
+   "description": "These grapes are purple, this caterpillar is purple, and this funny alien is purple.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "purple",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e158",
+  "type": "cards",
+  "theme": "sky",
+  "title": "White Things!",
+  "items": [
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "This sheep<br>is white"
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "sub": "This chicken<br>is white"
+   },
+   {
+    "big": "Flower",
+    "icon": "1f33c",
+    "sub": "This flower has<br>white petals"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>white things!",
+  "yt": {
+   "title": "Sheep, Chicken, Flower! 🐑🐔🌼 White Things for Kids",
+   "description": "This sheep is white, this chicken is white, and this flower has white petals.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "white",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e160",
+  "type": "cards",
+  "theme": "night",
+  "title": "Grey Things!",
+  "items": [
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "This elephant<br>is grey"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "This mouse<br>is grey"
+   },
+   {
+    "big": "Hippo",
+    "icon": "1f99b",
+    "sub": "This hippo<br>is grey"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>grey things!",
+  "yt": {
+   "title": "Elephant, Mouse, Hippo! 🐘🐭🦛 Grey Things for Kids",
+   "description": "This elephant is grey, this mouse is grey, and this hippo is grey.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colours for kids",
+    "grey",
+    "gray",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e162",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Mixing Colours!",
+  "items": [
+   {
+    "big": "Orange",
+    "icon": "1f34a",
+    "sub": "Red and yellow<br>make orange!"
+   },
+   {
+    "big": "Green",
+    "icon": "1f438",
+    "sub": "Blue and yellow<br>make green!"
+   },
+   {
+    "big": "Purple",
+    "icon": "1f347",
+    "sub": "Red and blue<br>make purple!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You can<br>mix colours!",
+  "yt": {
+   "title": "Mixing Colours! 🎨 Red, Yellow and Blue for Kids",
+   "description": "Mix paint colours! Red and yellow make orange, blue and yellow make green, and red and blue make purple.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "colour mixing for kids",
+    "mixing colors",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e164",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Rainbow Colours!",
+  "items": [
+   {
+    "big": "Red",
+    "icon": "1f34e",
+    "sub": "Red like<br>an apple"
+   },
+   {
+    "big": "Orange",
+    "icon": "1f34a",
+    "sub": "Orange like<br>an orange"
+   },
+   {
+    "big": "Yellow",
+    "icon": "2600",
+    "sub": "Yellow like<br>the sun"
+   },
+   {
+    "big": "Green",
+    "icon": "1f438",
+    "sub": "Green like<br>a frog"
+   },
+   {
+    "big": "Blue",
+    "icon": "1f433",
+    "sub": "Blue like<br>a whale"
+   },
+   {
+    "big": "Purple",
+    "icon": "1f347",
+    "sub": "Purple like<br>grapes"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know the<br>rainbow colours!",
+  "yt": {
+   "title": "Rainbow Colours! 🌈 Red, Orange, Yellow, Green, Blue, Purple",
+   "description": "Learn the colours of the rainbow: red like an apple, orange like an orange, yellow like the sun, green like a frog, blue like a whale and purple like grapes.\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "rainbow colors for kids",
+    "learn colours",
+    "colors for toddlers",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s018",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Bunny's Colour Walk",
+  "items": [
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "Bunny went<br>for a walk."
+   },
+   {
+    "big": "Apples",
+    "icon": "1f34e",
+    "sub": "Bunny found<br>red apples."
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Brown Bear<br>was hungry."
+   },
+   {
+    "big": "Share",
+    "icon": "2764",
+    "sub": "Bunny shared<br>an apple."
+   },
+   {
+    "big": "Rainbow",
+    "icon": "1f308",
+    "sub": "A rainbow!<br>A happy day!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sharing<br>is kind!",
+  "yt": {
+   "title": "Bunny's Colour Walk 🐰🍎 Short Story About Sharing for Kids",
+   "description": "A short story: Bunny goes for a walk, finds red apples, and shares one with hungry Brown Bear. Then they see a rainbow. Sharing is kind!\n\n#colorsforkids #toddlerlearning #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "stories about sharing",
+    "colours for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g015",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess by Colour!",
+  "items": [
+   {
+    "big": "Apple",
+    "icon": "1f34e",
+    "hint": "I am red and crunchy.",
+    "sub": "I am an apple!"
+   },
+   {
+    "big": "Banana",
+    "icon": "1f34c",
+    "hint": "I am yellow. Peel me!",
+    "sub": "I am a banana!"
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "hint": "I am green and I hop.",
+    "sub": "I am a frog!"
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "hint": "I am blue and very big.",
+    "sub": "I am a whale!"
+   },
+   {
+    "big": "Grapes",
+    "icon": "1f347",
+    "hint": "We are purple and grow in bunches.",
+    "sub": "We are grapes!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess by Colour! 🍎 Colour Guessing Game for Kids",
+   "description": "Who am I? Look at the shadow and listen to the colour clue: apple, banana, frog, whale and grapes.\n\n#guessinggame #colorsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guessing game for kids",
+    "colours for kids",
+    "learn colors",
+    "toddler learning",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g016",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Colour Clue!",
+  "items": [
+   {
+    "big": "Carrot",
+    "icon": "1f955",
+    "hint": "I am orange. Bunnies love me.",
+    "sub": "I am a carrot!"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "hint": "I am white and woolly.",
+    "sub": "Baa! I am a sheep."
+   },
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "hint": "I am grey with a long trunk.",
+    "sub": "I am an elephant!"
+   },
+   {
+    "big": "Strawberry",
+    "icon": "1f353",
+    "hint": "I am red with tiny seeds.",
+    "sub": "I am a strawberry!"
+   },
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "hint": "I am yellow and bright in the day.",
+    "sub": "I am the sun!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Colour Clue! 🥕 Who Am I? Game for Kids",
+   "description": "Who am I? Listen to the colour clue and guess from the shadow: carrot, sheep, elephant, strawberry and sun.\n\n#guessinggame #colorsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guessing game for kids",
+    "colours for kids",
+    "who am i game",
+    "toddler learning",
+    "preschool"
+   ]
+  }
  }
 ]
