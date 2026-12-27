@@ -6897,5 +6897,421 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "g017",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Farm Friend!",
+  "items": [
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "hint": "I eat grass and say moo.",
+    "sub": "I am a cow!"
+   },
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "hint": "I have a curly tail.",
+    "sub": "Oink! I am a pig."
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "hint": "I say baa.",
+    "sub": "I am a sheep!"
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "hint": "I have feathers and say cluck.",
+    "sub": "I am a chicken!"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "hint": "People can ride on my back.",
+    "sub": "Neigh! I am a horse."
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Farm Friend! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the farm animal: cow, pig, sheep, chicken and horse.\n\n#guesstheanimal #farmanimals #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "farm animals for kids",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g018",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess the Safari Animal!",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "hint": "I roar very loudly.",
+    "sub": "I am a lion!"
+   },
+   {
+    "big": "Giraffe",
+    "icon": "1f992",
+    "hint": "I am the tallest animal.",
+    "sub": "I am a giraffe!"
+   },
+   {
+    "big": "Zebra",
+    "icon": "1f993",
+    "hint": "I look like a horse with stripes.",
+    "sub": "I am a zebra!"
+   },
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "hint": "I have big ears and a trunk.",
+    "sub": "I am an elephant!"
+   },
+   {
+    "big": "Hippo",
+    "icon": "1f99b",
+    "hint": "I have a very big mouth.",
+    "sub": "I am a hippo!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Safari Animal! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the safari animal: lion, giraffe, zebra, elephant and hippo.\n\n#guesstheanimal #wildanimals #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "wild animals for kids",
+    "safari animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g019",
+  "type": "guess",
+  "theme": "beach",
+  "title": "Guess the Ocean Animal!",
+  "items": [
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "hint": "I breathe under water.",
+    "sub": "I am a fish!"
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "hint": "I breathe air through a hole on my head.",
+    "sub": "I am a whale!"
+   },
+   {
+    "big": "Shark",
+    "icon": "1f988",
+    "hint": "I have a fin on my back.",
+    "sub": "I am a shark!"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "hint": "I lay my eggs in the sand.",
+    "sub": "I am a sea turtle!"
+   },
+   {
+    "big": "Penguin",
+    "icon": "1f427",
+    "hint": "I am a bird that swims.",
+    "sub": "I am a penguin!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Ocean Animal! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the ocean animal: fish, whale, shark, turtle and penguin.\n\n#guesstheanimal #seaanimals #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "sea animals for kids",
+    "ocean animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g020",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess My Pet!",
+  "items": [
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "hint": "I say woof and I love to fetch.",
+    "sub": "I am a dog!"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "hint": "I purr when I am happy.",
+    "sub": "I am a cat!"
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "hint": "I hop and I love carrots.",
+    "sub": "I am a rabbit!"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "hint": "I swim in a fish tank.",
+    "sub": "I am a goldfish!"
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "hint": "I walk very slowly.",
+    "sub": "I am a turtle!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess My Pet! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the pet: dog, cat, rabbit, fish and turtle.\n\n#guesstheanimal #petsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "pets for kids",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g021",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess Who Can Fly!",
+  "items": [
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "hint": "I stay awake at night.",
+    "sub": "Hoot! I am an owl."
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "hint": "I buzz from flower to flower.",
+    "sub": "Buzz! I am a bee."
+   },
+   {
+    "big": "Butterfly",
+    "icon": "1f98b",
+    "hint": "I was a caterpillar before.",
+    "sub": "I am a butterfly!"
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "hint": "I am a bird with bright feathers.",
+    "sub": "I am a parrot!"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "hint": "I can fly, swim and walk.",
+    "sub": "Quack! I am a duck."
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess Who Can Fly! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the animal that flies: owl, bee, butterfly, parrot and duck.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "birds for kids",
+    "insects for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g022",
+  "type": "guess",
+  "theme": "night",
+  "title": "Guess the Forest Animal!",
+  "items": [
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "hint": "I am orange with a bushy tail.",
+    "sub": "I am a fox!"
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "hint": "I sleep for a long time in winter.",
+    "sub": "I am a bear!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "hint": "I am tiny and I squeak.",
+    "sub": "I am a mouse!"
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "hint": "I was a tadpole when I was little.",
+    "sub": "Ribbit! I am a frog."
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "hint": "I slide along on my tummy.",
+    "sub": "Hiss! I am a snake."
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Forest Animal! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess the forest animal: fox, bear, mouse, frog and snake.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "forest animals for kids",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g023",
+  "type": "guess",
+  "theme": "candy",
+  "title": "Guess the Animal Sound!",
+  "items": [
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "hint": "Woof, woof!",
+    "sub": "I am a dog!"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "hint": "Meow!",
+    "sub": "I am a cat!"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "hint": "Quack, quack!",
+    "sub": "I am a duck!"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "hint": "Baa, baa!",
+    "sub": "I am a sheep!"
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "hint": "Ribbit, ribbit!",
+    "sub": "I am a frog!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Animal Sound! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Listen to the sound, look at the shadow and guess the animal: dog, cat, duck, sheep and frog.\n\n#guesstheanimal #animalsounds #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "animal sounds for kids",
+    "animal sounds",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g024",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess Who Lives Here!",
+  "items": [
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "hint": "I live in a hive.",
+    "sub": "I am a bee!"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "hint": "I live in the water.",
+    "sub": "I am a fish!"
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "hint": "I live in a tree.",
+    "sub": "I am an owl!"
+   },
+   {
+    "big": "Rabbit",
+    "icon": "1f430",
+    "hint": "I live in a hole under the ground.",
+    "sub": "I am a rabbit!"
+   },
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "hint": "I can sleep in a dog house.",
+    "sub": "I am a dog!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess Who Lives Here! 🐾 Who Am I? Animal Quiz for Kids",
+   "description": "Who am I? Look at the shadow, listen to the clue and guess where each animal lives: bee, fish, owl, rabbit and dog.\n\n#guesstheanimal #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal",
+    "animal quiz for kids",
+    "who am i game",
+    "animal homes for kids",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
  }
 ]
