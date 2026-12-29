@@ -7543,5 +7543,476 @@
     "dinosaurs"
    ]
   }
+ },
+ {
+  "id": "s019",
+  "type": "cards",
+  "theme": "night",
+  "title": "Bunny's Bedtime",
+  "items": [
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "Bunny hopped<br>all day long."
+   },
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "Now the sun<br>is going down."
+   },
+   {
+    "big": "Home",
+    "icon": "1f3e0",
+    "sub": "Bunny hops<br>home to bed."
+   },
+   {
+    "big": "Story",
+    "icon": "1f4da",
+    "sub": "Mama reads<br>a little story."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "Goodnight,<br>little Bunny!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sleep tight!",
+  "yt": {
+   "title": "Bunny's Bedtime 🐰 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Bunny hops all day, the sun goes down, Bunny hops home, Mama reads a story and it's goodnight.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "bunny story",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s020",
+  "type": "cards",
+  "theme": "night",
+  "title": "Ben Can't Sleep",
+  "items": [
+   {
+    "big": "Ben",
+    "icon": "1f466",
+    "sub": "Ben could not<br>fall asleep."
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "He hugged<br>his teddy."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "He looked at<br>the quiet moon."
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "He counted<br>sleepy sheep."
+   },
+   {
+    "big": "Asleep",
+    "icon": "2b50",
+    "sub": "Soon Ben was<br>fast asleep."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sweet<br>dreams!",
+  "yt": {
+   "title": "Ben Can't Sleep 🧸 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Ben can't sleep, so he hugs his teddy, looks at the moon and counts sleepy sheep until he is fast asleep.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "counting sheep",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s021",
+  "type": "cards",
+  "theme": "night",
+  "title": "Owl Stays Up",
+  "items": [
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Owl wakes up<br>at night."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "The moon gives<br>a soft light."
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Little Mouse<br>is sleepy."
+   },
+   {
+    "big": "Goodnight",
+    "icon": "1f989",
+    "sub": "Owl says,<br>Goodnight, Mouse!"
+   },
+   {
+    "big": "Morning",
+    "icon": "2600",
+    "sub": "In the morning,<br>Owl goes to sleep."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Owls sleep<br>in the day!",
+  "yt": {
+   "title": "Owl Stays Up 🦉 Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Owl wakes up at night while little Mouse gets sleepy. In the morning, Owl goes to sleep. Many owls sleep in the day and are awake at night.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "owl story",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s022",
+  "type": "cards",
+  "theme": "night",
+  "title": "Goodnight, Sea Friends",
+  "items": [
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Goodnight,<br>little fish."
+   },
+   {
+    "big": "Whale",
+    "icon": "1f433",
+    "sub": "Goodnight,<br>big whale."
+   },
+   {
+    "big": "Turtle",
+    "icon": "1f422",
+    "sub": "Goodnight,<br>Turtle."
+   },
+   {
+    "big": "Penguin",
+    "icon": "1f427",
+    "sub": "Goodnight,<br>Penguin."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "The moon shines<br>on the sea."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sweet<br>dreams!",
+  "yt": {
+   "title": "Goodnight, Sea Friends 🐳 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: say goodnight to the little fish, the big whale, the turtle and the penguin while the moon shines on the sea.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "sea animals",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s023",
+  "type": "cards",
+  "theme": "night",
+  "title": "Lily Gets Ready for Bed",
+  "items": [
+   {
+    "big": "Lily",
+    "icon": "1f467",
+    "sub": "Lily gets ready<br>for bed."
+   },
+   {
+    "big": "Tidy",
+    "icon": "1f9e9",
+    "sub": "She puts away<br>her toys."
+   },
+   {
+    "big": "Story",
+    "icon": "1f4da",
+    "sub": "She reads<br>a story."
+   },
+   {
+    "big": "Hug",
+    "icon": "2764",
+    "sub": "She hugs<br>Mama goodnight."
+   },
+   {
+    "big": "Lights off",
+    "icon": "1f4a1",
+    "sub": "Click! Lights off.<br>Goodnight, Lily!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Bedtime is<br>cosy time!",
+  "yt": {
+   "title": "Lily Gets Ready for Bed 🌙 Bedtime Routine Story for Toddlers",
+   "description": "A calm bedtime routine story: Lily puts away her toys, reads a story, hugs Mama goodnight and turns off the light.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "bedtime routine for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s024",
+  "type": "cards",
+  "theme": "night",
+  "title": "Sleepy Puppy",
+  "items": [
+   {
+    "big": "Puppy",
+    "icon": "1f436",
+    "sub": "Puppy played<br>all day."
+   },
+   {
+    "big": "Ball",
+    "icon": "26bd",
+    "sub": "He chased<br>his ball."
+   },
+   {
+    "big": "Yawn",
+    "icon": "1f436",
+    "sub": "Puppy gave<br>a big yawn."
+   },
+   {
+    "big": "Bed",
+    "icon": "1f3e0",
+    "sub": "He went to<br>his bed."
+   },
+   {
+    "big": "Stars",
+    "icon": "2b50",
+    "sub": "Goodnight,<br>Puppy!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sleep tight!",
+  "yt": {
+   "title": "Sleepy Puppy 🐶 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Puppy plays all day and chases his ball, then gives a big yawn and goes to bed. Goodnight, Puppy!\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "puppy story",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s025",
+  "type": "cards",
+  "theme": "night",
+  "title": "Hello, Moon!",
+  "items": [
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "Hello, Moon!<br>You shine at night."
+   },
+   {
+    "big": "Stars",
+    "icon": "2b50",
+    "sub": "Hello, stars!<br>You twinkle."
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Owl says<br>hoo hoo."
+   },
+   {
+    "big": "Earth",
+    "icon": "1f30d",
+    "sub": "The world<br>is quiet now."
+   },
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Time to sleep,<br>little one."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sweet<br>dreams!",
+  "yt": {
+   "title": "Hello, Moon! 🌙 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: say hello to the moon and the twinkling stars, hear the owl say hoo hoo, and get ready to sleep.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "moon story",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s026",
+  "type": "cards",
+  "theme": "night",
+  "title": "Teddy's Lullaby",
+  "items": [
+   {
+    "big": "Teddy",
+    "icon": "1f9f8",
+    "sub": "Teddy sings<br>a soft song."
+   },
+   {
+    "big": "Song",
+    "icon": "1f3b5",
+    "sub": "La la la,<br>la la loo."
+   },
+   {
+    "big": "Kitty",
+    "icon": "1f431",
+    "sub": "Kitty curls up<br>to listen."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "The moon<br>is listening too."
+   },
+   {
+    "big": "Shh",
+    "icon": "2764",
+    "sub": "Shh... now<br>everyone is asleep."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sweet<br>dreams!",
+  "yt": {
+   "title": "Teddy's Lullaby 🧸 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Teddy sings a soft lullaby, Kitty curls up to listen, and soon everyone is asleep.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "lullaby story",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s027",
+  "type": "cards",
+  "theme": "night",
+  "title": "Goodnight, Forest",
+  "items": [
+   {
+    "big": "Fox",
+    "icon": "1f98a",
+    "sub": "Fox curls up<br>in her den."
+   },
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Bear sleeps<br>in his cave."
+   },
+   {
+    "big": "Bunny",
+    "icon": "1f430",
+    "sub": "Bunny sleeps<br>in her burrow."
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Owl stays awake<br>in the tree."
+   },
+   {
+    "big": "Forest",
+    "icon": "1f333",
+    "sub": "The forest<br>is quiet now."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Goodnight,<br>forest!",
+  "yt": {
+   "title": "Goodnight, Forest 🦊 Bedtime Story About Animal Homes",
+   "description": "A calm bedtime story about animal homes: Fox curls up in her den, Bear sleeps in his cave, Bunny sleeps in her burrow and Owl stays awake in the tree.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "forest animals",
+    "animal homes",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s028",
+  "type": "cards",
+  "theme": "night",
+  "title": "Duck Says Goodnight",
+  "items": [
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "Little Duck swam<br>all day."
+   },
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "Goodnight,<br>Frog!"
+   },
+   {
+    "big": "Fish",
+    "icon": "1f41f",
+    "sub": "Goodnight,<br>Fish!"
+   },
+   {
+    "big": "Mama",
+    "icon": "1f986",
+    "sub": "Duck snuggles<br>by Mama Duck."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "Goodnight,<br>Little Duck!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sleep tight!",
+  "yt": {
+   "title": "Duck Says Goodnight 🦆 Calm Bedtime Story for Toddlers",
+   "description": "A calm bedtime story: Little Duck swims all day, says goodnight to Frog and Fish, and snuggles by Mama Duck.\n\n#bedtimestories #storiesforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "short stories for toddlers",
+    "duck story",
+    "preschool"
+   ]
+  }
  }
 ]
