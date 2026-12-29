@@ -1248,7 +1248,7 @@
    "how": "buffer",
    "buffer_asset_id": "6b2e6f28c070b81a60d291fa",
    "playlist_added": false,
-   "note": "2026-12-25: Buffer create_post refused - 'Scheduled posts limit reached (10 of 10)'. Not retried. Schedule on a later run once a slot frees (2026-12-26 post goes out). 2026-12-26 21:15 run: Buffer still 10 of 10 scheduled; not scheduled, no new episode made. Next slot frees after the 2026-12-27 post goes out. 2026-12-27 21:15 run: Buffer still 10 of 10 scheduled (the slot freed by the 12-27 post was taken by comp15 on 2027-02-14); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-28 21:15 run: no Buffer error posts; Buffer still 10 of 10 scheduled (the slot freed by the 12-28 post was taken by comp16 on 2027-02-21); not scheduled, no new episode made. 2026-12-31 still free."
+   "note": "2026-12-25: Buffer create_post refused - 'Scheduled posts limit reached (10 of 10)'. Not retried. Schedule on a later run once a slot frees (2026-12-26 post goes out). 2026-12-26 21:15 run: Buffer still 10 of 10 scheduled; not scheduled, no new episode made. Next slot frees after the 2026-12-27 post goes out. 2026-12-27 21:15 run: Buffer still 10 of 10 scheduled (the slot freed by the 12-27 post was taken by comp15 on 2027-02-14); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-28 21:15 run: no Buffer error posts; Buffer still 10 of 10 scheduled (the slot freed by the 12-28 post was taken by comp16 on 2027-02-21); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-29 21:15 run: no Buffer error posts; Buffer still 10 of 10 scheduled (the slot freed by the 12-29 post was taken by comp17 on 2027-02-28); not scheduled, no new episode made. 2026-12-31 still free."
   }
  ],
  "upload_rules": {
