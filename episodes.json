@@ -8014,5 +8014,458 @@
     "preschool"
    ]
   }
+ },
+ {
+  "id": "e176",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Farm Animal Sounds!",
+  "items": [
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "sub": "The cow says<br>Moo!"
+   },
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "sub": "The pig says<br>Oink!"
+   },
+   {
+    "big": "Sheep",
+    "icon": "1f411",
+    "sub": "The sheep says<br>Baa!"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "sub": "The horse says<br>Neigh!"
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "sub": "The chicken says<br>Cluck!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>farm sounds!",
+  "yt": {
+   "title": "Farm Animal Sounds! Moo! Oink! Baa! Neigh! Cluck! 🐮 Animal Sounds for Kids",
+   "description": "Learn farm animal sounds: the cow says Moo!, the pig says Oink!, the sheep says Baa!, the horse says Neigh! and the chicken says Cluck!\n\n#animalsounds #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "farm animal sounds",
+    "animal sounds for kids",
+    "farm animals",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e177",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Pet Sounds!",
+  "items": [
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "sub": "The dog says<br>Woof, woof!"
+   },
+   {
+    "big": "Cat",
+    "icon": "1f431",
+    "sub": "The cat says<br>Meow!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "The mouse says<br>Squeak!"
+   },
+   {
+    "big": "Parrot",
+    "icon": "1f99c",
+    "sub": "The parrot says<br>Squawk!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>pet sounds!",
+  "yt": {
+   "title": "Pet Sounds! Woof! Meow! Squeak! Squawk! 🐶 Animal Sounds for Kids",
+   "description": "Learn pet sounds: the dog says Woof, woof!, the cat says Meow!, the mouse says Squeak! and the parrot says Squawk!\n\n#animalsounds #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "pet sounds",
+    "animal sounds for kids",
+    "pets for kids",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e178",
+  "type": "cards",
+  "theme": "beach",
+  "title": "Wild Animal Sounds!",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "The lion says<br>Roar!"
+   },
+   {
+    "big": "Tiger",
+    "icon": "1f42f",
+    "sub": "The tiger can<br>roar too!"
+   },
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "sub": "The elephant<br>trumpets! Toot!"
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "sub": "The snake says<br>Hiss!"
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "The owl says<br>Hoo, hoo!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>wild sounds!",
+  "yt": {
+   "title": "Wild Animal Sounds! Roar! Toot! Hiss! Hoo! 🦁 Animal Sounds for Kids",
+   "description": "Learn wild animal sounds: the lion and the tiger roar, the elephant trumpets, the snake says Hiss! and the owl says Hoo, hoo!\n\n#animalsounds #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "wild animal sounds",
+    "animal sounds for kids",
+    "jungle animals",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e179",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Pond and Garden Sounds!",
+  "items": [
+   {
+    "big": "Frog",
+    "icon": "1f438",
+    "sub": "The frog says<br>Ribbit!"
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "The duck says<br>Quack, quack!"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "sub": "The bee goes<br>Buzz, buzz!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You know<br>so many sounds!",
+  "yt": {
+   "title": "Pond and Garden Sounds! Ribbit! Quack! Buzz! 🐸 Animal Sounds for Kids",
+   "description": "Learn animal sounds at the pond and in the garden: the frog says Ribbit!, the duck says Quack, quack! and the bee goes Buzz, buzz!\n\n#animalsounds #animalsforkids #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "animal sounds for kids",
+    "frog sounds",
+    "duck sounds",
+    "animals for toddlers",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "e180",
+  "type": "count",
+  "theme": "sky",
+  "icon": "1f42e",
+  "n": 4,
+  "title": "Let's Count Mooing Cows!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>4 mooing cows!",
+  "yt": {
+   "title": "Count to 4 with Mooing Cows! 🐮 Counting for Kids",
+   "description": "Let's count mooing cows from 1 to 4! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 4",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "animal sounds"
+   ]
+  }
+ },
+ {
+  "id": "e181",
+  "type": "count",
+  "theme": "beach",
+  "icon": "1f986",
+  "n": 5,
+  "title": "Let's Count Quacking Ducks!",
+  "outro": "Great Job!",
+  "outro_sub": "You counted<br>5 quacking ducks!",
+  "yt": {
+   "title": "Count to 5 with Quacking Ducks! 🦆 Counting for Kids",
+   "description": "Let's count quacking ducks from 1 to 5! A fun counting video for toddlers and preschoolers. Count along with us!\n\n#counting #learnnumbers #kidslearning #preschool #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "counting for kids",
+    "learn numbers",
+    "count to 5",
+    "toddler learning",
+    "preschool",
+    "numbers for kids",
+    "animal sounds"
+   ]
+  }
+ },
+ {
+  "id": "g025",
+  "type": "guess",
+  "theme": "sky",
+  "title": "Guess the Farm Sound!",
+  "items": [
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "hint": "Moo, moo!",
+    "sub": "I am a cow!"
+   },
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "hint": "Oink, oink!",
+    "sub": "I am a pig!"
+   },
+   {
+    "big": "Horse",
+    "icon": "1f40e",
+    "hint": "Neigh!",
+    "sub": "I am a horse!"
+   },
+   {
+    "big": "Chicken",
+    "icon": "1f414",
+    "hint": "Cluck, cluck!",
+    "sub": "I am a chicken!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "hint": "Squeak, squeak!",
+    "sub": "I am a mouse!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Farm Sound! 🐷 Who Am I? Animal Sounds Quiz for Kids",
+   "description": "Who am I? Listen to the sound, look at the shadow and guess the farm animal: cow, pig, horse, chicken and mouse.\n\n#guesstheanimal #animalsounds #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal sound",
+    "animal sounds quiz",
+    "farm animal sounds",
+    "who am i game",
+    "animal sounds for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "g026",
+  "type": "guess",
+  "theme": "night",
+  "title": "Guess the Wild Sound!",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "hint": "Roar!",
+    "sub": "I am a lion!"
+   },
+   {
+    "big": "Snake",
+    "icon": "1f40d",
+    "hint": "Hiss, hiss!",
+    "sub": "I am a snake!"
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "hint": "Hoo, hoo!",
+    "sub": "I am an owl!"
+   },
+   {
+    "big": "Bee",
+    "icon": "1f41d",
+    "hint": "Buzz, buzz!",
+    "sub": "I am a bee!"
+   },
+   {
+    "big": "Elephant",
+    "icon": "1f418",
+    "hint": "I trumpet with<br>my long trunk!",
+    "sub": "I am an elephant!"
+   }
+  ],
+  "outro": "Great Job!",
+  "outro_sub": "You guessed<br>them all!",
+  "yt": {
+   "title": "Guess the Wild Sound! 🦁 Who Am I? Animal Sounds Quiz for Kids",
+   "description": "Who am I? Listen to the sound, look at the shadow and guess the animal: lion, snake, owl, bee and elephant.\n\n#guesstheanimal #animalsounds #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "guess the animal sound",
+    "animal sounds quiz",
+    "wild animal sounds",
+    "who am i game",
+    "animal sounds for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s029",
+  "type": "cards",
+  "theme": "sky",
+  "title": "Good Morning, Farm!",
+  "items": [
+   {
+    "big": "Sun",
+    "icon": "2600",
+    "sub": "The sun comes up<br>on the farm."
+   },
+   {
+    "big": "Hen",
+    "icon": "1f414",
+    "sub": "Cluck, cluck!<br>says Hen."
+   },
+   {
+    "big": "Cow",
+    "icon": "1f42e",
+    "sub": "Moo! says Cow.<br>Good morning!"
+   },
+   {
+    "big": "Pig",
+    "icon": "1f437",
+    "sub": "Oink! says Pig.<br>Time to eat!"
+   },
+   {
+    "big": "Hello",
+    "icon": "1f466",
+    "sub": "Good morning,<br>everyone!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Have a happy day!",
+  "yt": {
+   "title": "Good Morning, Farm! 🌞 Short Story for Toddlers with Animal Sounds",
+   "description": "A short morning story: the sun comes up on the farm, Hen says Cluck!, Cow says Moo!, Pig says Oink! and Sam says good morning to everyone.\n\n#storiesforkids #animalsounds #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "short stories for toddlers",
+    "farm animal sounds",
+    "good morning song",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s030",
+  "type": "cards",
+  "theme": "candy",
+  "title": "Lion's Soft Voice",
+  "items": [
+   {
+    "big": "Lion",
+    "icon": "1f981",
+    "sub": "Lion has a big,<br>loud ROAR!"
+   },
+   {
+    "big": "Mouse",
+    "icon": "1f42d",
+    "sub": "Little Mouse<br>jumps. Eek!"
+   },
+   {
+    "big": "Sorry",
+    "icon": "1f4ac",
+    "sub": "Sorry, Mouse,<br>says Lion softly."
+   },
+   {
+    "big": "Friends",
+    "icon": "2764",
+    "sub": "Now they play<br>with soft voices."
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Use a kind voice!",
+  "yt": {
+   "title": "Lion's Soft Voice 🦁 Short Story for Toddlers About Being Gentle",
+   "description": "A short kind story: Lion's big ROAR makes Little Mouse jump, so Lion says sorry in a soft voice, and now they play together gently.\n\n#storiesforkids #moralstories #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "stories for kids",
+    "moral stories for toddlers",
+    "short stories for toddlers",
+    "lion and mouse",
+    "kindness for kids",
+    "preschool"
+   ]
+  }
+ },
+ {
+  "id": "s031",
+  "type": "cards",
+  "theme": "night",
+  "title": "Quiet, Please!",
+  "items": [
+   {
+    "big": "Bear",
+    "icon": "1f43b",
+    "sub": "Little Bear<br>is sleeping."
+   },
+   {
+    "big": "Dog",
+    "icon": "1f436",
+    "sub": "Woof! Shh, Dog.<br>Quiet, please."
+   },
+   {
+    "big": "Duck",
+    "icon": "1f986",
+    "sub": "Quack! Shh, Duck.<br>Quiet, please."
+   },
+   {
+    "big": "Owl",
+    "icon": "1f989",
+    "sub": "Hoo! Shh, Owl.<br>Quiet, please."
+   },
+   {
+    "big": "Moon",
+    "icon": "1f319",
+    "sub": "Sweet dreams,<br>Little Bear!"
+   }
+  ],
+  "outro": "The End!",
+  "outro_sub": "Sleep tight!",
+  "yt": {
+   "title": "Quiet, Please! 🐻 Calm Bedtime Story for Toddlers with Animal Sounds",
+   "description": "A calm bedtime story: Little Bear is sleeping, so Dog, Duck and Owl learn to be quiet. Sweet dreams, Little Bear!\n\n#bedtimestories #animalsounds #shorts\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "tags": [
+    "bedtime stories",
+    "bedtime stories for toddlers",
+    "stories for kids",
+    "animal sounds",
+    "preschool"
+   ]
+  }
  }
 ]
