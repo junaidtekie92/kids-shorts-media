@@ -1,5 +1,8 @@
 # Hey Kido Cartoons – one new voiced episode per night (work only 5 pm – 5 am Taipei)
 
+> **2026-12-31: Buffer can no longer publish to YouTube. Rendering steps here still apply, but scheduling, titles, uploading and playlists now follow RUNBOOK_DAILY.md (Zapier, one upload a day, keyword-first titles). Where this file says Buffer, use RUNBOOK_DAILY.md.**
+
+
 Four original series live in `tool/cartoon/series.json` (characters, voices, colours, premise, episode list):
 **Pebble & Friends** (feelings & friendship), **Rocket Ruby** (space), **Little Rex** (dinosaurs), **Bibi the Bus** (vehicles), **AI for Kids with Nova** (what AI is, how it learns, staying safe — ages 4–8).
 Each run makes ONE episode, Nova every other day, the other four series in turn on the days between (see the daily-limit rule) (next episode number of that series
@@ -32,7 +35,7 @@ free day instead of making a new episode that night.
    - Use `action` (hop / wiggle / spin) on about a third of character lines; `x` positions 0.12–0.88, never overlapping.
    - Set `next` to the next episode's title.
    - Nova (AI) episodes: every fact must be true and simple; never claim AI is alive, has feelings like people, or is always right;
-     always include a short safety/grown-up reminder where it fits. Title format: `<title> | AI for Kids Episode N | Learn AI with Nova`.
+     always include a short safety/grown-up reminder where it fits. Title format: see RUNBOOK_DAILY.md §2 (`<Question>? AI for Kids – Nova Robot Ep N (Ages 4–8)`).
    - 100% original: no existing TV characters, names, songs, catchphrases or plots.
 3. `python3 tool/cartoon/make_episode.py ID --stills` → look at the PNGs in /tmp (no text cut off, characters not overlapping).
 4. `python3 tool/cartoon/make_episode.py ID` → `videos/cartoons/ID.mp4`. Push it.

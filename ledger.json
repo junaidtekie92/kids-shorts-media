@@ -1,1261 +1,1340 @@
 {
-  "done": [
-    {
-      "id": "e000-count-apples-5",
-      "publish_at": "2026-11-27T16:25",
-      "metricool_id": 444052577,
-      "status": "published"
-    },
-    {
-      "id": "e001",
-      "publish_at": "2026-11-27T16:50",
-      "metricool_id": 444067402,
-      "status": "published"
-    },
-    {
-      "id": "e002",
-      "publish_at": "2026-11-27T17:20",
-      "metricool_id": 444067420,
-      "status": "published"
-    },
-    {
-      "id": "e003",
-      "publish_at": "2026-11-27T17:50",
-      "metricool_id": 444067439,
-      "status": "published"
-    },
-    {
-      "id": "e004",
-      "publish_at": "2026-11-27T18:20",
-      "metricool_id": 444067447,
-      "status": "published"
-    },
-    {
-      "id": "e005",
-      "publish_at": "2026-11-27T18:50",
-      "metricool_id": 444067462,
-      "status": "published"
-    },
-    {
-      "id": "e006",
-      "publish_at": "2026-11-27T19:20",
-      "metricool_id": 444067474,
-      "status": "published"
-    },
-    {
-      "id": "e007",
-      "publish_at": "2026-11-28T09:00",
-      "metricool_id": 444097212,
-      "status": "published"
-    },
-    {
-      "id": "e008",
-      "publish_at": "2026-11-28T13:00",
-      "metricool_id": 444158581,
-      "status": "published"
-    },
-    {
-      "id": "e009",
-      "publish_at": "2026-11-28T19:00",
-      "metricool_id": 444221279,
-      "status": "published"
-    },
-    {
-      "id": "e010",
-      "publish_at": "2026-11-29T09:00",
-      "metricool_id": 444288418,
-      "status": "published"
-    },
-    {
-      "id": "e011",
-      "publish_at": "2026-11-29T13:00",
-      "metricool_id": 444359236,
-      "status": "published"
-    },
-    {
-      "id": "e012",
-      "publish_at": "2026-11-29T19:00",
-      "metricool_id": 444430446,
-      "status": "published"
-    },
-    {
-      "id": "e013",
-      "publish_at": "2026-11-30T09:00",
-      "metricool_id": 444502012,
-      "status": "published"
-    },
-    {
-      "id": "e014",
-      "publish_at": "2026-11-30T13:00",
-      "metricool_id": 444572900,
-      "status": "published"
-    },
-    {
-      "id": "e015",
-      "publish_at": "2026-11-30T19:00",
-      "metricool_id": 444640013,
-      "status": "published"
-    },
-    {
-      "id": "e016",
-      "publish_at": "2026-12-01T09:00",
-      "metricool_id": 444702476,
-      "status": "published"
-    },
-    {
-      "id": "e017",
-      "publish_at": "2026-12-01T13:00",
-      "metricool_id": 444760485,
-      "status": "published"
-    },
-    {
-      "id": "e018",
-      "publish_at": "2026-12-01T19:00",
-      "metricool_id": 444817224,
-      "status": "published"
-    },
-    {
-      "id": "e019",
-      "publish_at": "2026-12-02T09:00",
-      "metricool_id": 445266516,
-      "status": "published"
-    },
-    {
-      "id": "e020",
-      "publish_at": "2026-12-02T13:00",
-      "metricool_id": 445301466,
-      "status": "published"
-    },
-    {
-      "id": "e021",
-      "publish_at": "2026-12-02T19:00",
-      "metricool_id": 445341742,
-      "status": "published"
-    },
-    {
-      "id": "e022",
-      "publish_at": "2026-12-03T09:00",
-      "metricool_id": 445382286,
-      "status": "published"
-    },
-    {
-      "id": "e023",
-      "publish_at": "2026-12-03T13:00",
-      "metricool_id": 445428236,
-      "status": "published"
-    },
-    {
-      "id": "e024",
-      "publish_at": "2026-12-03T19:00",
-      "metricool_id": 445474816,
-      "status": "published"
-    },
-    {
-      "id": "e025",
-      "publish_at": "2026-12-04T09:00",
-      "metricool_id": 445519078,
-      "status": "published"
-    },
-    {
-      "id": "e026",
-      "publish_at": "2026-12-04T13:00",
-      "metricool_id": 445574096,
-      "status": "published"
-    },
-    {
-      "id": "e027",
-      "publish_at": "2026-12-04T19:00",
-      "metricool_id": 445625503,
-      "status": "published"
-    },
-    {
-      "id": "e028",
-      "publish_at": "2026-12-05T09:00",
-      "metricool_id": 445678691,
-      "status": "published"
-    },
-    {
-      "id": "e029",
-      "publish_at": "2026-12-05T13:00",
-      "metricool_id": 445729323,
-      "status": "published"
-    },
-    {
-      "id": "e030",
-      "publish_at": "2026-12-05T19:00",
-      "metricool_id": 445776031,
-      "status": "published"
-    },
-    {
-      "id": "e031",
-      "publish_at": "2026-12-06T09:00",
-      "metricool_id": 446222410,
-      "status": "published"
-    },
-    {
-      "id": "e032",
-      "publish_at": "2026-12-06T13:00",
-      "metricool_id": 446260548,
-      "status": "published"
-    },
-    {
-      "id": "e033",
-      "publish_at": "2026-12-06T19:00",
-      "metricool_id": 446300812,
-      "status": "published"
-    },
-    {
-      "id": "e034",
-      "publish_at": "2026-12-07T09:00",
-      "metricool_id": 446342710,
-      "status": "published"
-    },
-    {
-      "id": "e035",
-      "publish_at": "2026-12-07T13:00",
-      "metricool_id": 446387436,
-      "status": "published"
-    },
-    {
-      "id": "e036",
-      "publish_at": "2026-12-07T19:00",
-      "metricool_id": 446439289,
-      "status": "published"
-    },
-    {
-      "id": "e037",
-      "publish_at": "2026-12-08T09:00",
-      "metricool_id": 446495263,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e038",
-      "publish_at": "2026-12-08T13:00",
-      "metricool_id": 446548830,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e039",
-      "publish_at": "2026-12-08T19:00",
-      "metricool_id": 446606593,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e040",
-      "publish_at": "2026-12-09T09:00",
-      "metricool_id": 446665350,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e041",
-      "publish_at": "2026-12-09T13:00",
-      "metricool_id": 446721332,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e042",
-      "publish_at": "2026-12-09T19:00",
-      "metricool_id": 446777125,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e043",
-      "publish_at": "2026-12-10T09:00",
-      "metricool_id": 447457061,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e044",
-      "publish_at": "2026-12-10T13:00",
-      "metricool_id": 447630504,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e045",
-      "publish_at": "2026-12-10T19:00",
-      "metricool_id": 447714637,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e046",
-      "publish_at": "2026-12-11T09:00",
-      "metricool_id": 447808346,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e047",
-      "publish_at": "2026-12-11T13:00",
-      "metricool_id": 447907991,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e048",
-      "publish_at": "2026-12-11T19:00",
-      "metricool_id": 448005445,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e049",
-      "publish_at": "2026-12-12T09:00",
-      "metricool_id": 448106936,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e050",
-      "publish_at": "2026-12-12T13:00",
-      "metricool_id": 448202760,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e051",
-      "publish_at": "2026-12-12T19:00",
-      "metricool_id": 448289653,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e052",
-      "publish_at": "2026-12-13T09:00",
-      "metricool_id": 448372409,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e053",
-      "publish_at": "2026-12-13T13:00",
-      "metricool_id": 449067434,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e054",
-      "publish_at": "2026-12-13T19:00",
-      "metricool_id": 449136181,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e055",
-      "publish_at": "2026-12-14T09:00",
-      "metricool_id": 449216223,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e056",
-      "publish_at": "2026-12-14T13:00",
-      "metricool_id": 449299840,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e057",
-      "publish_at": "2026-12-14T19:00",
-      "metricool_id": 449385964,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e058",
-      "publish_at": "2026-12-15T09:00",
-      "metricool_id": 449568607,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e059",
-      "publish_at": "2026-12-15T13:00",
-      "metricool_id": 449666206,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e060",
-      "publish_at": "2026-12-15T19:00",
-      "metricool_id": 449757385,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e061",
-      "publish_at": "2026-12-16T09:00",
-      "metricool_id": 449840646,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e062",
-      "publish_at": "2026-12-16T13:00",
-      "metricool_id": 449923339,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e063",
-      "publish_at": "2026-12-16T19:00",
-      "metricool_id": 450008255,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e064",
-      "publish_at": "2026-12-17T09:00",
-      "metricool_id": 450660889,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e065",
-      "publish_at": "2026-12-17T13:00",
-      "metricool_id": 450731186,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e066",
-      "publish_at": "2026-12-17T19:00",
-      "metricool_id": 450806076,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e067",
-      "publish_at": "2026-12-18T09:00",
-      "metricool_id": 450884485,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e068",
-      "publish_at": "2026-12-18T13:00",
-      "metricool_id": 450963964,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e069",
-      "publish_at": "2026-12-18T19:00",
-      "metricool_id": 451045368,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e070",
-      "publish_at": "2026-12-19T09:00",
-      "metricool_id": 451230512,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e071",
-      "publish_at": "2026-12-19T13:00",
-      "metricool_id": 451322599,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e072",
-      "publish_at": "2026-12-19T19:00",
-      "metricool_id": 451403609,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e073",
-      "publish_at": "2026-12-20T09:00",
-      "metricool_id": 451486557,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e074",
-      "publish_at": "2026-12-20T13:00",
-      "metricool_id": 451564351,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e075",
-      "publish_at": "2026-12-20T19:00",
-      "metricool_id": 452214241,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e076",
-      "publish_at": "2026-12-21T09:00",
-      "metricool_id": 452284376,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e077",
-      "publish_at": "2026-12-21T13:00",
-      "metricool_id": 452370729,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e078",
-      "publish_at": "2026-12-21T19:00",
-      "metricool_id": 452450078,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e079",
-      "publish_at": "2026-12-22T09:00",
-      "metricool_id": 452527582,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e080",
-      "publish_at": "2026-12-22T13:00",
-      "metricool_id": 452611053,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e081",
-      "publish_at": "2026-12-22T19:00",
-      "metricool_id": 452702433,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e082",
-      "publish_at": "2026-12-23T09:00",
-      "metricool_id": 452800526,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e083",
-      "publish_at": "2026-12-23T13:00",
-      "metricool_id": 452898913,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e084",
-      "publish_at": "2026-12-23T19:00",
-      "metricool_id": 452989510,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e085",
-      "publish_at": "2026-12-24T09:00",
-      "metricool_id": 453068780,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e086",
-      "publish_at": "2026-12-24T13:00",
-      "metricool_id": 453142683,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e087",
-      "publish_at": "2026-12-24T19:00",
-      "metricool_id": 453790751,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e088",
-      "publish_at": "2026-12-25T09:00",
-      "metricool_id": 453860771,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e089",
-      "publish_at": "2026-12-25T13:00",
-      "metricool_id": 453934303,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e090",
-      "publish_at": "2026-12-25T19:00",
-      "metricool_id": 454013352,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e091",
-      "publish_at": "2026-12-26T09:00",
-      "metricool_id": 454096257,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e092",
-      "publish_at": "2026-12-26T13:00",
-      "metricool_id": 454268703,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e093",
-      "publish_at": "2026-12-26T19:00",
-      "metricool_id": 454359420,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e094",
-      "publish_at": "2026-12-27T09:00",
-      "metricool_id": 454447151,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e095",
-      "publish_at": "2026-12-27T13:00",
-      "metricool_id": 454525717,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e096",
-      "publish_at": "2026-12-27T19:00",
-      "metricool_id": 454598403,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e097",
-      "publish_at": "2026-12-28T09:00",
-      "metricool_id": 454672172,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e098",
-      "publish_at": "2026-12-28T13:00",
-      "metricool_id": 455198217,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e099",
-      "publish_at": "2026-12-28T19:00",
-      "metricool_id": 455239482,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e100",
-      "publish_at": "2026-12-29T09:00",
-      "metricool_id": 455281558,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e101",
-      "publish_at": "2026-12-29T13:00",
-      "metricool_id": 455330085,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e102",
-      "publish_at": "2026-12-29T19:00",
-      "metricool_id": 455375965,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e103",
-      "publish_at": "2026-12-30T09:00",
-      "metricool_id": 455428170,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e104",
-      "publish_at": "2026-12-30T13:00",
-      "metricool_id": 455477348,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e105",
-      "publish_at": "2026-12-30T19:00",
-      "metricool_id": 455537142,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e106",
-      "publish_at": "2026-12-31T09:00",
-      "metricool_id": 455592512,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e107",
-      "publish_at": "2026-12-31T13:00",
-      "metricool_id": 455649683,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e108",
-      "publish_at": "2026-12-31T19:00",
-      "metricool_id": 455699854,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e109",
-      "publish_at": "2027-01-01T09:00",
-      "metricool_id": 455749371,
-      "status": "expected"
-    },
-    {
-      "id": "e110",
-      "publish_at": "2027-01-01T13:00",
-      "metricool_id": 456193997,
-      "status": "expected"
-    },
-    {
-      "id": "e111",
-      "publish_at": "2027-01-01T19:00",
-      "metricool_id": 456235063,
-      "status": "expected"
-    },
-    {
-      "id": "e112",
-      "publish_at": "2027-01-02T09:00",
-      "metricool_id": 456277389,
-      "status": "expected"
-    },
-    {
-      "id": "e113",
-      "publish_at": "2027-01-02T13:00",
-      "metricool_id": 456323669,
-      "status": "expected"
-    },
-    {
-      "id": "e114",
-      "publish_at": "2027-01-02T19:00",
-      "metricool_id": 456371228,
-      "status": "expected"
-    },
-    {
-      "id": "e115",
-      "publish_at": "2027-01-03T09:00",
-      "metricool_id": 456425657,
-      "status": "expected"
-    },
-    {
-      "id": "e116",
-      "publish_at": "2027-01-03T13:00",
-      "metricool_id": 456486540,
-      "status": "expected"
-    },
-    {
-      "id": "e117",
-      "publish_at": "2027-01-03T19:00",
-      "metricool_id": 456543453,
-      "status": "expected"
-    },
-    {
-      "id": "e118",
-      "publish_at": "2027-01-04T09:00",
-      "metricool_id": 456616195,
-      "status": "expected"
-    },
-    {
-      "id": "e119",
-      "publish_at": "2027-01-04T13:00",
-      "metricool_id": 456675760,
-      "status": "expected"
-    },
-    {
-      "id": "e120",
-      "publish_at": "2027-01-04T19:00",
-      "metricool_id": 456734972,
-      "status": "expected"
-    },
-    {
-      "id": "e121",
-      "publish_at": "2027-01-05T09:00",
-      "metricool_id": 456793242,
-      "status": "expected"
-    },
-    {
-      "id": "e122",
-      "publish_at": "2027-01-05T13:00",
-      "metricool_id": 457405880,
-      "status": "expected"
-    },
-    {
-      "id": "e123",
-      "publish_at": "2027-01-05T19:00",
-      "metricool_id": 457477094,
-      "status": "expected"
-    },
-    {
-      "id": "e124",
-      "publish_at": "2027-01-06T09:00",
-      "metricool_id": 457552847,
-      "status": "expected"
-    },
-    {
-      "id": "e125",
-      "publish_at": "2027-01-06T13:00",
-      "metricool_id": 457629625,
-      "status": "expected"
-    },
-    {
-      "id": "e126",
-      "publish_at": "2027-01-06T19:00",
-      "metricool_id": 457715275,
-      "status": "expected"
-    },
-    {
-      "id": "e127",
-      "publish_at": "2027-01-07T09:00",
-      "metricool_id": 457809224,
-      "status": "expected"
-    },
-    {
-      "id": "e128",
-      "publish_at": "2027-01-07T13:00",
-      "metricool_id": 457904244,
-      "status": "expected"
-    },
-    {
-      "id": "e129",
-      "publish_at": "2027-01-07T19:00",
-      "metricool_id": 458000212,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e130",
-      "publish_at": "2027-01-08T09:00",
-      "metricool_id": 458094873,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e131",
-      "publish_at": "2027-01-08T13:00",
-      "metricool_id": 458186963,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e132",
-      "publish_at": "2027-01-08T19:00",
-      "metricool_id": 458273481,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e133",
-      "publish_at": "2027-01-09T09:00",
-      "metricool_id": 458358470,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e134",
-      "publish_at": "2027-01-09T13:00",
-      "metricool_id": 459024328,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e135",
-      "publish_at": "2027-01-09T19:00",
-      "metricool_id": 459082844,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e136",
-      "publish_at": "2027-01-10T09:00",
-      "metricool_id": 459149386,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e137",
-      "publish_at": "2027-01-10T13:00",
-      "metricool_id": 459216015,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e138",
-      "publish_at": "2027-01-10T19:00",
-      "metricool_id": 459289322,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e139",
-      "publish_at": "2027-01-11T09:00",
-      "metricool_id": 459367227,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e140",
-      "publish_at": "2027-01-11T13:00",
-      "metricool_id": 459453033,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e141",
-      "publish_at": "2027-01-11T19:00",
-      "metricool_id": 459540763,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e142",
-      "publish_at": "2027-01-12T09:00",
-      "metricool_id": 459629129,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e143",
-      "publish_at": "2027-01-12T13:00",
-      "metricool_id": 459713847,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e144",
-      "publish_at": "2027-01-12T19:00",
-      "metricool_id": 459789628,
-      "status": "failed_limit"
-    },
-    {
-      "id": "e145",
-      "publish_at": "2027-01-13T09:00",
-      "metricool_id": 459867601,
-      "status": "failed_limit"
-    }
-  ],
-  "monthly_limit": 20,
-  "publish_time_taipei": "19:00",
-  "direct_uploads": [
-    {
-      "id": "comp01_counting_3_to_10",
-      "published": "2026-12-09",
-      "url": "https://youtu.be/ynTwEHQyFSc",
-      "how": "YouTube Studio in browser"
-    }
-  ],
-  "long_videos": [
-    {
-      "id": "comp01_counting_3_to_10",
-      "title": "Counting 3 to 10 for Kids | Learn Numbers with Moons, Ducks, Fish & More",
-      "publish_at": "2026-12-09T15:2x",
-      "url": "https://youtu.be/ynTwEHQyFSc",
-      "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-      "playlist_added": true
-    },
-    {
-      "id": "comp02_counting_mix_1",
-      "title": "Counting for Kids 1 to 10 | Learn Numbers for Toddlers | Counting Compilation",
-      "publish_at": "2026-12-10T19:30",
-      "buffer_post_id": "6b1923718d93045528a6e4b1",
-      "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp09_guess_the_animal",
-      "title": "Guess the Animal for Kids | Animal Quiz for Toddlers | Farm, Wild & Sea Animals",
-      "publish_at": "2026-12-11T19:30",
-      "buffer_post_id": "6b1a75499e60d6d5f6957030",
-      "playlist": "Animals for Kids | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp03_animal_sounds_and_animals",
-      "title": "Animal Sounds for Kids | Farm Animals, Wild Animals & Pets for Toddlers",
-      "publish_at": "2026-12-12T19:30",
-      "buffer_post_id": "6b1bc5bafed779e3434af2aa",
-      "playlist": "Animals for Kids | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp10_short_stories_and_bedtime",
-      "title": "Short Stories for Toddlers | Friendship, Sharing & Bedtime Stories for Kids",
-      "publish_at": "2026-12-13T19:30",
-      "buffer_post_id": "6b1d17adeb81417f37fecde7",
-      "playlist": "Stories & Bedtime | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp04_abc_colours_fruits",
-      "title": "Learn ABC & Colors for Toddlers | Alphabet, Colours, Fruits & Vegetables",
-      "publish_at": "2026-12-14T19:30",
-      "buffer_post_id": "6b1e68f1bee0e9daaed08e63",
-      "playlist": "ABC & Colours | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp05_things_that_go_and_space",
-      "title": "Vehicles for Kids | Cars, Trains, Rockets & Space for Toddlers | Things That Go",
-      "publish_at": "2026-12-15T19:30",
-      "buffer_post_id": "6b1fba37be3397d923a659ec",
-      "playlist": "Vehicles & Space | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp06_counting_mix_2",
-      "title": "Counting for Kids | Count Animals & Fruits from 1 to 8 | Learn to Count for Toddlers",
-      "publish_at": "2026-12-27T17:30",
-      "buffer_post_id": "6b210c748c694ca812736ead",
-      "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-      "playlist_added": false,
-      "note": "rescheduled after Buffer daily-limit error"
-    },
-    {
-      "id": "comp07_more_animals",
-      "title": "Amazing Animals for Kids | Baby Animals, Animal Homes & Animal Facts for Toddlers",
-      "publish_at": "2027-01-03T17:30",
-      "buffer_post_id": "6b28f4868220ae66faa55e88",
-      "playlist": "Animals for Kids | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp08_counting_mix_3",
-      "title": "Counting for Kids 1 to 7 | Counting Fun for Preschool | Learn Numbers with Pictures",
-      "publish_at": "2027-01-10T17:30",
-      "buffer_post_id": "6b2a48f5acb865c48d90a7f7",
-      "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp11_guess_the_fruit_and_more",
-      "title": "Guess the Fruit for Kids | Who Am I? Guessing Game | Fruits, Food, Vehicles & Toys",
-      "publish_at": "2027-01-17T19:30",
-      "buffer_post_id": "6b2b9b51bb9e79a598e4239d",
-      "playlist": "Guess the Fruit & Food | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp12_opposites_for_kids",
-      "title": "Opposites for Kids | Big and Small, Hot and Cold, Up and Down | Learn Opposite Words",
-      "publish_at": "2027-01-24T19:30",
-      "buffer_post_id": "6b2ceb91a67e7d5caa842bc6",
-      "playlist": "Opposites | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp13_kindness_stories",
-      "title": "Stories for Kids | Moral Stories for Toddlers About Sharing, Saying Sorry & Kindness",
-      "publish_at": "2027-01-31T19:30",
-      "buffer_post_id": "6b2e3e6d2b0a871074c25c57",
-      "playlist": "Stories & Bedtime | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp14_colours_for_kids",
-      "title": "Colors for Kids | Learn Colours for Toddlers | Rainbow Colours, Colour Guessing Game",
-      "publish_at": "2027-02-07T19:30",
-      "buffer_post_id": "6b2f8dcd9150bd720a9f9b88",
-      "playlist": "ABC & Colours | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp15_guess_the_animal_2",
-      "title": "Guess the Animal for Kids #2 | Animal Quiz for Toddlers | Farm, Wild, Ocean & Pet Animals",
-      "publish_at": "2027-02-14T19:30",
-      "buffer_post_id": "6b30dfebcd21efd2627e1733",
-      "playlist": "Animals for Kids | Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp16_counting_to_10",
-      "title": "Counting to 10 for Kids | Count to 10 with Ducks, Bees, Stars & Dinosaurs for Toddlers",
-      "publish_at": "2027-02-21T19:30",
-      "buffer_post_id": "6b32339271989f3988103dc6",
-      "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-      "playlist_added": false
-    },
-    {
-      "id": "comp17_bedtime_stories",
-      "title": "Bedtime Stories for Kids | Calm Sleepy Stories for Toddlers with Moon, Owl & Teddy",
-      "publish_at": "2027-02-28T19:30",
-      "buffer_post_id": "6b3383002e0f5d2fa06f64e0",
-      "playlist": "Stories & Bedtime | Hey Kido",
-      "playlist_added": false
-    }
-  ],
-  "cartoons": [
-    {
-      "id": "pebble_e01",
-      "series": "pebble",
-      "episode": 1,
-      "title": "Pebble Makes a Friend",
-      "status": "scheduled",
-      "seconds": 119,
-      "publish_at": "2026-12-09T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b190d5e15c75033616e061e",
-      "playlist_added": false
-    },
-    {
-      "id": "ruby_e01",
-      "series": "ruby",
-      "episode": 1,
-      "title": "Hello, Moon!",
-      "status": "scheduled",
-      "seconds": 122,
-      "publish_at": "2026-12-10T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1956ffdbd5153a0d93e02b",
-      "playlist_added": false
-    },
-    {
-      "id": "rex_e01",
-      "series": "rex",
-      "episode": 1,
-      "title": "Rex Learns to Roar Softly",
-      "status": "scheduled",
-      "seconds": 126,
-      "publish_at": "2026-12-11T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1aaad6619aa8b764fd5d4a",
-      "playlist_added": false
-    },
-    {
-      "id": "bibi_e01",
-      "series": "bibi",
-      "episode": 1,
-      "title": "All Aboard, Bibi!",
-      "status": "scheduled",
-      "seconds": 127,
-      "publish_at": "2026-12-23T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1bfb07c493c6a0e725b5e3",
-      "playlist_added": false,
-      "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
-    },
-    {
-      "id": "pebble_e02",
-      "series": "pebble",
-      "episode": 2,
-      "title": "Sharing Is Fun",
-      "status": "scheduled",
-      "seconds": 121,
-      "publish_at": "2026-12-13T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1d4a9deb81417f370ec4e0",
-      "playlist_added": false
-    },
-    {
-      "id": "ruby_e02",
-      "series": "ruby",
-      "episode": 2,
-      "title": "Sunny Is So Hot",
-      "status": "scheduled",
-      "seconds": 125,
-      "publish_at": "2026-12-14T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1e9df02efac0defc1cc4cc",
-      "playlist_added": false
-    },
-    {
-      "id": "nova_e01",
-      "series": "nova",
-      "episode": 1,
-      "title": "Meet Nova the Robot",
-      "status": "scheduled",
-      "seconds": 120,
-      "publish_at": "2026-12-21T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b1fee4a42a6f4d895568e33",
-      "playlist_added": false,
-      "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
-    },
-    {
-      "id": "pebble_e03",
-      "series": "pebble",
-      "episode": 3,
-      "title": "Tuck Takes His Time",
-      "status": "scheduled",
-      "seconds": 131,
-      "publish_at": "2026-12-17T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2145de18da75b414da36fc",
-      "playlist_added": false
-    },
-    {
-      "id": "ruby_e03",
-      "series": "ruby",
-      "episode": 3,
-      "title": "Counting Stars",
-      "status": "scheduled",
-      "seconds": 120,
-      "publish_at": "2026-12-28T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2293004ddd7dad6789d31f",
-      "playlist_added": false,
-      "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
-    },
-    {
-      "id": "rex_e02",
-      "series": "rex",
-      "episode": 2,
-      "title": "Nessa's Long Neck",
-      "status": "scheduled",
-      "seconds": 119,
-      "publish_at": "2026-12-19T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b23e6599589d1069e60a2fc",
-      "playlist_added": false
-    },
-    {
-      "id": "bibi_e02",
-      "series": "bibi",
-      "episode": 2,
-      "title": "Carlo Slows Down",
-      "status": "scheduled",
-      "seconds": 122,
-      "publish_at": "2026-12-20T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2534463eb12fc3b6f54e2b",
-      "playlist_added": false
-    },
-    {
-      "id": "nova_e02",
-      "series": "nova",
-      "episode": 2,
-      "title": "What Is AI?",
-      "status": "scheduled",
-      "seconds": 122,
-      "publish_at": "2026-12-22T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2685fabd21f8f7dd1da5eb",
-      "playlist_added": false,
-      "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
-    },
-    {
-      "id": "pebble_e04",
-      "series": "pebble",
-      "episode": 4,
-      "title": "The Lost Ball",
-      "status": "scheduled",
-      "seconds": 132,
-      "publish_at": "2026-12-25T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b27daa8cdca2b4c2a89c3ff",
-      "playlist_added": false,
-      "note": "rescheduled 2026-12-21 after Buffer daily-limit error"
-    },
-    {
-      "id": "nova_e03",
-      "series": "nova",
-      "episode": 3,
-      "title": "Learning From Examples",
-      "status": "scheduled",
-      "seconds": 129,
-      "publish_at": "2026-12-24T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b292900a4e740bf158c1537",
-      "playlist_added": false
-    },
-    {
-      "id": "nova_e04",
-      "series": "nova",
-      "episode": 4,
-      "title": "Nova Sorts the Fruit",
-      "status": "scheduled",
-      "seconds": 127,
-      "publish_at": "2026-12-26T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2a7ac9bd52f7526cbfddad",
-      "playlist_added": false
-    },
-    {
-      "id": "nova_e05",
-      "series": "nova",
-      "episode": 5,
-      "title": "What Comes Next?",
-      "status": "scheduled",
-      "seconds": 116,
-      "publish_at": "2026-12-29T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2bce2a7817c3b69cbc55eb",
-      "playlist_added": false
-    },
-    {
-      "id": "ruby_e04",
-      "series": "ruby",
-      "episode": 4,
-      "title": "Home Sweet Earth",
-      "status": "buffer_error",
-      "seconds": 121,
-      "publish_at": "2026-12-30T17:30",
-      "how": "buffer",
-      "buffer_post_id": "6b2d219f2880381f195d6307",
-      "playlist_added": false,
-      "note": "2026-12-30 21:14 run: Buffer post status 'error' (daily posting limit, not published on 12-30). edit_post to 2026-12-31T17:30+08:00 refused: 'Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.' Not retried; still not published."
-    },
-    {
-      "id": "nova_e06",
-      "series": "nova",
-      "episode": 6,
-      "title": "How Nova Sees",
-      "status": "rendered_not_scheduled",
-      "seconds": 138,
-      "publish_at": null,
-      "intended_publish_at": "2026-12-31T17:30",
-      "how": "buffer",
-      "buffer_asset_id": "6b2e6f28c070b81a60d291fa",
-      "playlist_added": false,
-      "note": "2026-12-25: Buffer create_post refused - 'Scheduled posts limit reached (10 of 10)'. Not retried. Schedule on a later run once a slot frees (2026-12-26 post goes out). 2026-12-26 21:15 run: Buffer still 10 of 10 scheduled; not scheduled, no new episode made. Next slot frees after the 2026-12-27 post goes out. 2026-12-27 21:15 run: Buffer still 10 of 10 scheduled (the slot freed by the 12-27 post was taken by comp15 on 2027-02-14); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-28 21:15 run: no Buffer error posts; Buffer still 10 of 10 scheduled (the slot freed by the 12-28 post was taken by comp16 on 2027-02-21); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-29 21:15 run: no Buffer error posts; Buffer still 10 of 10 scheduled (the slot freed by the 12-29 post was taken by comp17 on 2027-02-28); not scheduled, no new episode made. 2026-12-31 still free. 2026-12-30 21:14 run: Buffer refuses automatic YouTube publishing on the Free plan (edit_post of ruby_e04); not scheduled, no new episode made."
-    }
-  ],
-  "upload_rules": {
-    "max_youtube_posts_per_day": 1,
-    "time": "17:30 Asia/Taipei",
-    "sundays": "long compilation (weekly)",
-    "other_days": "cartoon: Nova (AI for Kids) every other day, the other four series take turns on the days between"
+ "done": [
+  {
+   "id": "e000-count-apples-5",
+   "publish_at": "2026-11-27T16:25",
+   "metricool_id": 444052577,
+   "status": "published"
+  },
+  {
+   "id": "e001",
+   "publish_at": "2026-11-27T16:50",
+   "metricool_id": 444067402,
+   "status": "published"
+  },
+  {
+   "id": "e002",
+   "publish_at": "2026-11-27T17:20",
+   "metricool_id": 444067420,
+   "status": "published"
+  },
+  {
+   "id": "e003",
+   "publish_at": "2026-11-27T17:50",
+   "metricool_id": 444067439,
+   "status": "published"
+  },
+  {
+   "id": "e004",
+   "publish_at": "2026-11-27T18:20",
+   "metricool_id": 444067447,
+   "status": "published"
+  },
+  {
+   "id": "e005",
+   "publish_at": "2026-11-27T18:50",
+   "metricool_id": 444067462,
+   "status": "published"
+  },
+  {
+   "id": "e006",
+   "publish_at": "2026-11-27T19:20",
+   "metricool_id": 444067474,
+   "status": "published"
+  },
+  {
+   "id": "e007",
+   "publish_at": "2026-11-28T09:00",
+   "metricool_id": 444097212,
+   "status": "published"
+  },
+  {
+   "id": "e008",
+   "publish_at": "2026-11-28T13:00",
+   "metricool_id": 444158581,
+   "status": "published"
+  },
+  {
+   "id": "e009",
+   "publish_at": "2026-11-28T19:00",
+   "metricool_id": 444221279,
+   "status": "published"
+  },
+  {
+   "id": "e010",
+   "publish_at": "2026-11-29T09:00",
+   "metricool_id": 444288418,
+   "status": "published"
+  },
+  {
+   "id": "e011",
+   "publish_at": "2026-11-29T13:00",
+   "metricool_id": 444359236,
+   "status": "published"
+  },
+  {
+   "id": "e012",
+   "publish_at": "2026-11-29T19:00",
+   "metricool_id": 444430446,
+   "status": "published"
+  },
+  {
+   "id": "e013",
+   "publish_at": "2026-11-30T09:00",
+   "metricool_id": 444502012,
+   "status": "published"
+  },
+  {
+   "id": "e014",
+   "publish_at": "2026-11-30T13:00",
+   "metricool_id": 444572900,
+   "status": "published"
+  },
+  {
+   "id": "e015",
+   "publish_at": "2026-11-30T19:00",
+   "metricool_id": 444640013,
+   "status": "published"
+  },
+  {
+   "id": "e016",
+   "publish_at": "2026-12-01T09:00",
+   "metricool_id": 444702476,
+   "status": "published"
+  },
+  {
+   "id": "e017",
+   "publish_at": "2026-12-01T13:00",
+   "metricool_id": 444760485,
+   "status": "published"
+  },
+  {
+   "id": "e018",
+   "publish_at": "2026-12-01T19:00",
+   "metricool_id": 444817224,
+   "status": "published"
+  },
+  {
+   "id": "e019",
+   "publish_at": "2026-12-02T09:00",
+   "metricool_id": 445266516,
+   "status": "published"
+  },
+  {
+   "id": "e020",
+   "publish_at": "2026-12-02T13:00",
+   "metricool_id": 445301466,
+   "status": "published"
+  },
+  {
+   "id": "e021",
+   "publish_at": "2026-12-02T19:00",
+   "metricool_id": 445341742,
+   "status": "published"
+  },
+  {
+   "id": "e022",
+   "publish_at": "2026-12-03T09:00",
+   "metricool_id": 445382286,
+   "status": "published"
+  },
+  {
+   "id": "e023",
+   "publish_at": "2026-12-03T13:00",
+   "metricool_id": 445428236,
+   "status": "published"
+  },
+  {
+   "id": "e024",
+   "publish_at": "2026-12-03T19:00",
+   "metricool_id": 445474816,
+   "status": "published"
+  },
+  {
+   "id": "e025",
+   "publish_at": "2026-12-04T09:00",
+   "metricool_id": 445519078,
+   "status": "published"
+  },
+  {
+   "id": "e026",
+   "publish_at": "2026-12-04T13:00",
+   "metricool_id": 445574096,
+   "status": "published"
+  },
+  {
+   "id": "e027",
+   "publish_at": "2026-12-04T19:00",
+   "metricool_id": 445625503,
+   "status": "published"
+  },
+  {
+   "id": "e028",
+   "publish_at": "2026-12-05T09:00",
+   "metricool_id": 445678691,
+   "status": "published"
+  },
+  {
+   "id": "e029",
+   "publish_at": "2026-12-05T13:00",
+   "metricool_id": 445729323,
+   "status": "published"
+  },
+  {
+   "id": "e030",
+   "publish_at": "2026-12-05T19:00",
+   "metricool_id": 445776031,
+   "status": "published"
+  },
+  {
+   "id": "e031",
+   "publish_at": "2026-12-06T09:00",
+   "metricool_id": 446222410,
+   "status": "published"
+  },
+  {
+   "id": "e032",
+   "publish_at": "2026-12-06T13:00",
+   "metricool_id": 446260548,
+   "status": "published"
+  },
+  {
+   "id": "e033",
+   "publish_at": "2026-12-06T19:00",
+   "metricool_id": 446300812,
+   "status": "published"
+  },
+  {
+   "id": "e034",
+   "publish_at": "2026-12-07T09:00",
+   "metricool_id": 446342710,
+   "status": "published"
+  },
+  {
+   "id": "e035",
+   "publish_at": "2026-12-07T13:00",
+   "metricool_id": 446387436,
+   "status": "published"
+  },
+  {
+   "id": "e036",
+   "publish_at": "2026-12-07T19:00",
+   "metricool_id": 446439289,
+   "status": "published"
+  },
+  {
+   "id": "e037",
+   "publish_at": "2026-12-08T09:00",
+   "metricool_id": 446495263,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e038",
+   "publish_at": "2026-12-08T13:00",
+   "metricool_id": 446548830,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e039",
+   "publish_at": "2026-12-08T19:00",
+   "metricool_id": 446606593,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e040",
+   "publish_at": "2026-12-09T09:00",
+   "metricool_id": 446665350,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e041",
+   "publish_at": "2026-12-09T13:00",
+   "metricool_id": 446721332,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e042",
+   "publish_at": "2026-12-09T19:00",
+   "metricool_id": 446777125,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e043",
+   "publish_at": "2026-12-10T09:00",
+   "metricool_id": 447457061,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e044",
+   "publish_at": "2026-12-10T13:00",
+   "metricool_id": 447630504,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e045",
+   "publish_at": "2026-12-10T19:00",
+   "metricool_id": 447714637,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e046",
+   "publish_at": "2026-12-11T09:00",
+   "metricool_id": 447808346,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e047",
+   "publish_at": "2026-12-11T13:00",
+   "metricool_id": 447907991,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e048",
+   "publish_at": "2026-12-11T19:00",
+   "metricool_id": 448005445,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e049",
+   "publish_at": "2026-12-12T09:00",
+   "metricool_id": 448106936,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e050",
+   "publish_at": "2026-12-12T13:00",
+   "metricool_id": 448202760,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e051",
+   "publish_at": "2026-12-12T19:00",
+   "metricool_id": 448289653,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e052",
+   "publish_at": "2026-12-13T09:00",
+   "metricool_id": 448372409,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e053",
+   "publish_at": "2026-12-13T13:00",
+   "metricool_id": 449067434,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e054",
+   "publish_at": "2026-12-13T19:00",
+   "metricool_id": 449136181,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e055",
+   "publish_at": "2026-12-14T09:00",
+   "metricool_id": 449216223,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e056",
+   "publish_at": "2026-12-14T13:00",
+   "metricool_id": 449299840,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e057",
+   "publish_at": "2026-12-14T19:00",
+   "metricool_id": 449385964,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e058",
+   "publish_at": "2026-12-15T09:00",
+   "metricool_id": 449568607,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e059",
+   "publish_at": "2026-12-15T13:00",
+   "metricool_id": 449666206,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e060",
+   "publish_at": "2026-12-15T19:00",
+   "metricool_id": 449757385,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e061",
+   "publish_at": "2026-12-16T09:00",
+   "metricool_id": 449840646,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e062",
+   "publish_at": "2026-12-16T13:00",
+   "metricool_id": 449923339,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e063",
+   "publish_at": "2026-12-16T19:00",
+   "metricool_id": 450008255,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e064",
+   "publish_at": "2026-12-17T09:00",
+   "metricool_id": 450660889,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e065",
+   "publish_at": "2026-12-17T13:00",
+   "metricool_id": 450731186,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e066",
+   "publish_at": "2026-12-17T19:00",
+   "metricool_id": 450806076,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e067",
+   "publish_at": "2026-12-18T09:00",
+   "metricool_id": 450884485,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e068",
+   "publish_at": "2026-12-18T13:00",
+   "metricool_id": 450963964,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e069",
+   "publish_at": "2026-12-18T19:00",
+   "metricool_id": 451045368,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e070",
+   "publish_at": "2026-12-19T09:00",
+   "metricool_id": 451230512,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e071",
+   "publish_at": "2026-12-19T13:00",
+   "metricool_id": 451322599,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e072",
+   "publish_at": "2026-12-19T19:00",
+   "metricool_id": 451403609,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e073",
+   "publish_at": "2026-12-20T09:00",
+   "metricool_id": 451486557,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e074",
+   "publish_at": "2026-12-20T13:00",
+   "metricool_id": 451564351,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e075",
+   "publish_at": "2026-12-20T19:00",
+   "metricool_id": 452214241,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e076",
+   "publish_at": "2026-12-21T09:00",
+   "metricool_id": 452284376,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e077",
+   "publish_at": "2026-12-21T13:00",
+   "metricool_id": 452370729,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e078",
+   "publish_at": "2026-12-21T19:00",
+   "metricool_id": 452450078,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e079",
+   "publish_at": "2026-12-22T09:00",
+   "metricool_id": 452527582,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e080",
+   "publish_at": "2026-12-22T13:00",
+   "metricool_id": 452611053,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e081",
+   "publish_at": "2026-12-22T19:00",
+   "metricool_id": 452702433,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e082",
+   "publish_at": "2026-12-23T09:00",
+   "metricool_id": 452800526,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e083",
+   "publish_at": "2026-12-23T13:00",
+   "metricool_id": 452898913,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e084",
+   "publish_at": "2026-12-23T19:00",
+   "metricool_id": 452989510,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e085",
+   "publish_at": "2026-12-24T09:00",
+   "metricool_id": 453068780,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e086",
+   "publish_at": "2026-12-24T13:00",
+   "metricool_id": 453142683,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e087",
+   "publish_at": "2026-12-24T19:00",
+   "metricool_id": 453790751,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e088",
+   "publish_at": "2026-12-25T09:00",
+   "metricool_id": 453860771,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e089",
+   "publish_at": "2026-12-25T13:00",
+   "metricool_id": 453934303,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e090",
+   "publish_at": "2026-12-25T19:00",
+   "metricool_id": 454013352,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e091",
+   "publish_at": "2026-12-26T09:00",
+   "metricool_id": 454096257,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e092",
+   "publish_at": "2026-12-26T13:00",
+   "metricool_id": 454268703,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e093",
+   "publish_at": "2026-12-26T19:00",
+   "metricool_id": 454359420,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e094",
+   "publish_at": "2026-12-27T09:00",
+   "metricool_id": 454447151,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e095",
+   "publish_at": "2026-12-27T13:00",
+   "metricool_id": 454525717,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e096",
+   "publish_at": "2026-12-27T19:00",
+   "metricool_id": 454598403,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e097",
+   "publish_at": "2026-12-28T09:00",
+   "metricool_id": 454672172,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e098",
+   "publish_at": "2026-12-28T13:00",
+   "metricool_id": 455198217,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e099",
+   "publish_at": "2026-12-28T19:00",
+   "metricool_id": 455239482,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e100",
+   "publish_at": "2026-12-29T09:00",
+   "metricool_id": 455281558,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e101",
+   "publish_at": "2026-12-29T13:00",
+   "metricool_id": 455330085,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e102",
+   "publish_at": "2026-12-29T19:00",
+   "metricool_id": 455375965,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e103",
+   "publish_at": "2026-12-30T09:00",
+   "metricool_id": 455428170,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e104",
+   "publish_at": "2026-12-30T13:00",
+   "metricool_id": 455477348,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e105",
+   "publish_at": "2026-12-30T19:00",
+   "metricool_id": 455537142,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e106",
+   "publish_at": "2026-12-31T09:00",
+   "metricool_id": 455592512,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e107",
+   "publish_at": "2026-12-31T13:00",
+   "metricool_id": 455649683,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e108",
+   "publish_at": "2026-12-31T19:00",
+   "metricool_id": 455699854,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e109",
+   "publish_at": "2027-01-01T09:00",
+   "metricool_id": 455749371,
+   "status": "expected"
+  },
+  {
+   "id": "e110",
+   "publish_at": "2027-01-01T13:00",
+   "metricool_id": 456193997,
+   "status": "expected"
+  },
+  {
+   "id": "e111",
+   "publish_at": "2027-01-01T19:00",
+   "metricool_id": 456235063,
+   "status": "expected"
+  },
+  {
+   "id": "e112",
+   "publish_at": "2027-01-02T09:00",
+   "metricool_id": 456277389,
+   "status": "expected"
+  },
+  {
+   "id": "e113",
+   "publish_at": "2027-01-02T13:00",
+   "metricool_id": 456323669,
+   "status": "expected"
+  },
+  {
+   "id": "e114",
+   "publish_at": "2027-01-02T19:00",
+   "metricool_id": 456371228,
+   "status": "expected"
+  },
+  {
+   "id": "e115",
+   "publish_at": "2027-01-03T09:00",
+   "metricool_id": 456425657,
+   "status": "expected"
+  },
+  {
+   "id": "e116",
+   "publish_at": "2027-01-03T13:00",
+   "metricool_id": 456486540,
+   "status": "expected"
+  },
+  {
+   "id": "e117",
+   "publish_at": "2027-01-03T19:00",
+   "metricool_id": 456543453,
+   "status": "expected"
+  },
+  {
+   "id": "e118",
+   "publish_at": "2027-01-04T09:00",
+   "metricool_id": 456616195,
+   "status": "expected"
+  },
+  {
+   "id": "e119",
+   "publish_at": "2027-01-04T13:00",
+   "metricool_id": 456675760,
+   "status": "expected"
+  },
+  {
+   "id": "e120",
+   "publish_at": "2027-01-04T19:00",
+   "metricool_id": 456734972,
+   "status": "expected"
+  },
+  {
+   "id": "e121",
+   "publish_at": "2027-01-05T09:00",
+   "metricool_id": 456793242,
+   "status": "expected"
+  },
+  {
+   "id": "e122",
+   "publish_at": "2027-01-05T13:00",
+   "metricool_id": 457405880,
+   "status": "expected"
+  },
+  {
+   "id": "e123",
+   "publish_at": "2027-01-05T19:00",
+   "metricool_id": 457477094,
+   "status": "expected"
+  },
+  {
+   "id": "e124",
+   "publish_at": "2027-01-06T09:00",
+   "metricool_id": 457552847,
+   "status": "expected"
+  },
+  {
+   "id": "e125",
+   "publish_at": "2027-01-06T13:00",
+   "metricool_id": 457629625,
+   "status": "expected"
+  },
+  {
+   "id": "e126",
+   "publish_at": "2027-01-06T19:00",
+   "metricool_id": 457715275,
+   "status": "expected"
+  },
+  {
+   "id": "e127",
+   "publish_at": "2027-01-07T09:00",
+   "metricool_id": 457809224,
+   "status": "expected"
+  },
+  {
+   "id": "e128",
+   "publish_at": "2027-01-07T13:00",
+   "metricool_id": 457904244,
+   "status": "expected"
+  },
+  {
+   "id": "e129",
+   "publish_at": "2027-01-07T19:00",
+   "metricool_id": 458000212,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e130",
+   "publish_at": "2027-01-08T09:00",
+   "metricool_id": 458094873,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e131",
+   "publish_at": "2027-01-08T13:00",
+   "metricool_id": 458186963,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e132",
+   "publish_at": "2027-01-08T19:00",
+   "metricool_id": 458273481,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e133",
+   "publish_at": "2027-01-09T09:00",
+   "metricool_id": 458358470,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e134",
+   "publish_at": "2027-01-09T13:00",
+   "metricool_id": 459024328,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e135",
+   "publish_at": "2027-01-09T19:00",
+   "metricool_id": 459082844,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e136",
+   "publish_at": "2027-01-10T09:00",
+   "metricool_id": 459149386,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e137",
+   "publish_at": "2027-01-10T13:00",
+   "metricool_id": 459216015,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e138",
+   "publish_at": "2027-01-10T19:00",
+   "metricool_id": 459289322,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e139",
+   "publish_at": "2027-01-11T09:00",
+   "metricool_id": 459367227,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e140",
+   "publish_at": "2027-01-11T13:00",
+   "metricool_id": 459453033,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e141",
+   "publish_at": "2027-01-11T19:00",
+   "metricool_id": 459540763,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e142",
+   "publish_at": "2027-01-12T09:00",
+   "metricool_id": 459629129,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e143",
+   "publish_at": "2027-01-12T13:00",
+   "metricool_id": 459713847,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e144",
+   "publish_at": "2027-01-12T19:00",
+   "metricool_id": 459789628,
+   "status": "failed_limit"
+  },
+  {
+   "id": "e145",
+   "publish_at": "2027-01-13T09:00",
+   "metricool_id": 459867601,
+   "status": "failed_limit"
   }
+ ],
+ "monthly_limit": 20,
+ "publish_time_taipei": "19:00",
+ "direct_uploads": [
+  {
+   "id": "comp01_counting_3_to_10",
+   "published": "2026-12-09",
+   "url": "https://youtu.be/ynTwEHQyFSc",
+   "how": "YouTube Studio in browser"
+  }
+ ],
+ "long_videos": [
+  {
+   "id": "comp01_counting_3_to_10",
+   "title": "Counting 3 to 10 for Kids | Learn Numbers with Moons, Ducks, Fish & More",
+   "publish_at": "2026-12-09T15:2x",
+   "url": "https://youtu.be/ynTwEHQyFSc",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": true,
+   "youtube_id": "ynTwEHQyFSc",
+   "status": "published"
+  },
+  {
+   "id": "comp02_counting_mix_1",
+   "title": "Counting for Kids 1 to 10 | Learn Numbers for Toddlers | Counting Compilation",
+   "publish_at": "2026-12-10T19:30",
+   "buffer_post_id": "6b1923718d93045528a6e4b1",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "mmyLlmUn_wE",
+   "status": "published"
+  },
+  {
+   "id": "comp09_guess_the_animal",
+   "title": "Guess the Animal for Kids | Animal Quiz for Toddlers | Farm, Wild & Sea Animals",
+   "publish_at": "2026-12-11T19:30",
+   "buffer_post_id": "6b1a75499e60d6d5f6957030",
+   "playlist": "Animals for Kids | Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "vYJFxbdlEXU",
+   "status": "published"
+  },
+  {
+   "id": "comp03_animal_sounds_and_animals",
+   "title": "Animal Sounds for Kids | Farm Animals, Wild Animals & Pets for Toddlers",
+   "publish_at": "2026-12-12T19:30",
+   "buffer_post_id": "6b1bc5bafed779e3434af2aa",
+   "playlist": "Animals for Kids | Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "dsExUuDbko8",
+   "status": "published"
+  },
+  {
+   "id": "comp10_short_stories_and_bedtime",
+   "title": "Short Stories for Toddlers | Friendship, Sharing & Bedtime Stories for Kids",
+   "publish_at": "2026-12-13T19:30",
+   "buffer_post_id": "6b1d17adeb81417f37fecde7",
+   "playlist": "Stories & Bedtime | Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "3qeJmI5_Sx0",
+   "status": "published"
+  },
+  {
+   "id": "comp04_abc_colours_fruits",
+   "title": "Learn ABC & Colors for Toddlers | Alphabet, Colours, Fruits & Vegetables",
+   "publish_at": "2026-12-14T19:30",
+   "buffer_post_id": "6b1e68f1bee0e9daaed08e63",
+   "playlist": "ABC & Colours | Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "d9MU9RuQ6vw",
+   "status": "published"
+  },
+  {
+   "id": "comp05_things_that_go_and_space",
+   "title": "Vehicles for Kids | Cars, Trains, Rockets & Space for Toddlers | Things That Go",
+   "publish_at": "2026-12-15T19:30",
+   "buffer_post_id": "6b1fba37be3397d923a659ec",
+   "playlist": "Vehicles & Space | Hey Kido",
+   "playlist_added": false,
+   "youtube_id": "TxgfeUr6MLA",
+   "status": "published"
+  },
+  {
+   "id": "comp06_counting_mix_2",
+   "title": "Counting for Kids | Count Animals & Fruits from 1 to 8 | Learn to Count for Toddlers",
+   "publish_at": "2026-12-27T17:30",
+   "buffer_post_id": "6b210c748c694ca812736ead",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": false,
+   "note": "rescheduled after Buffer daily-limit error",
+   "youtube_id": "CDlfGv_18jk",
+   "status": "published"
+  },
+  {
+   "id": "comp07_more_animals",
+   "title": "Amazing Animals for Kids | Baby Animals, Animal Homes & Animal Facts for Toddlers",
+   "buffer_post_id": "6b28f4868220ae66faa55e88",
+   "playlist": "Animals for Kids | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Discover amazing animals with Hey Kido: baby animals, animals with wings, fur and tails, where animals live, what animals eat, and fast and slow animals. Simple animal facts for toddlers and preschoolers.\n\nChapters:\n0:00 Intro\n0:04 Forest Friends\n0:18 Who Has Stripes\n0:33 Hop, Swim, Fly\n0:48 Animal Ears\n1:03 Long Neck, Long Trunk\n1:18 What Do Animals Eat\n1:32 Animals With Wings\n1:47 Animals With Fur\n2:02 Where Do Animals Live\n2:17 Animals With Tails\n2:32 Animals That Lay Eggs\n2:46 Baby Animals\n3:01 How Many Legs\n3:16 More Baby Animals\n3:31 Fast and Slow\n3:46 Black and White\n\nWatch more: Hey Kido playlists on our channel.\n\n#animalsforkids #toddlerlearning #preschool\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp08_counting_mix_3",
+   "title": "Counting for Kids 1 to 7 | Counting Fun for Preschool | Learn Numbers with Pictures",
+   "buffer_post_id": "6b2a48f5acb865c48d90a7f7",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Counting fun with Hey Kido! Little learners count colourful pictures up to 4, 5, 6 and 7: animals, food, vehicles and more. Great for preschool counting practice and early maths.\n\nChapters:\n0:00 Intro\n0:04 Count to 4: Caterpillars\n0:21 Count to 5: Mushrooms\n0:42 Count to 6: Puzzle pieces\n1:06 Count to 7: Tomatoes\n1:33 Count to 4: Horses\n1:51 Count to 5: Sheep\n2:11 Count to 6: Keys\n2:35 Count to 7: Tigers\n3:02 Count to 4: Trains\n3:20 Count to 5: Cows\n3:41 Count to 6: Pigs\n4:04 Count to 4: Helicopters\n4:22 Count to 5: Bears\n4:43 Count to 6: Mice\n5:07 Count to 4: Zebras\n5:25 Count to 5: Parrots\n5:45 Count to 6: Cherries\n6:09 Count to 4: Croissants\n6:27 Count to 5: Elephants\n6:48 Count to 6: Foxes\n7:12 Count to 5: Crocodiles\n7:32 Count to 6: Houses\n7:56 Count to 5: Dinosaurs\n\nWatch more: Hey Kido playlists on our channel.\n\n#learnnumbers #toddlerlearning #preschool\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp11_guess_the_fruit_and_more",
+   "title": "Guess the Fruit for Kids | Who Am I? Guessing Game | Fruits, Food, Vehicles & Toys",
+   "buffer_post_id": "6b2b9b51bb9e79a598e4239d",
+   "playlist": "Guess the Fruit & Food | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Who am I? Play a fun guessing game with Hey Kido! Look at the shadow, listen to the clue, shout your answer, then see if you were right. Guess fruits, foods, vehicles, things that fly, toys, things at home, and the sun, moon and stars, with simple fruit and vehicle facts in between. A calm quiz for toddlers and preschoolers.\n\nChapters:\n0:00 Intro\n0:04 Guess the Fruit\n0:34 Fruit Facts\n0:49 Guess the Juicy Fruit\n1:20 Fruits on Trees\n1:35 Fruits With Seeds\n1:49 Guess the Food\n2:20 Things That Grow\n2:35 Guess the Vehicle\n3:06 Things With Wheels\n3:21 Vehicle Sounds\n3:36 Guess What Flies\n4:06 Up in the Air\n4:21 Guess the Toy\n4:52 Let's Play\n5:07 Guess What's at Home\n5:38 What Is It For\n5:52 Guess the Sky and Space\n6:23 Sun, Moon, Earth\n6:38 Look Up at Night\n\nWatch more: Hey Kido playlists on our channel.\n\n#guessthefruit #toddlerlearning #preschool\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp12_opposites_for_kids",
+   "title": "Opposites for Kids | Big and Small, Hot and Cold, Up and Down | Learn Opposite Words",
+   "buffer_post_id": "6b2ceb91a67e7d5caa842bc6",
+   "playlist": "Opposites | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Learn opposites with Hey Kido! Big and small, tall and short, up and down, hot and cold, loud and quiet, heavy and light, hard and soft, long and short, day and night, and one and many. Simple pictures of animals and everyday things help toddlers and preschoolers learn opposite words, with a short story about a big friend and a little friend.\n\nChapters:\n0:00 Intro\n0:04 Big and Small\n0:18 Tall and Short\n0:36 Fast and Slow\n0:51 Up and Down\n1:09 Day and Night\n1:24 Hot and Cold\n1:38 Black and White\n1:53 Loud and Quiet\n2:11 Big Friend, Little Friend\n2:32 Heavy and Light\n2:50 Long Neck, Long Trunk\n3:04 Hard and Soft\n3:22 Big Cats, Little Cats\n3:37 Long and Short\n3:55 Big and Small (part 2)\n4:10 Land or Water\n4:30 Who Can Swim\n4:45 Where Do Animals Live\n5:00 One and Many\n5:18 Up in the Air\n5:33 Look Up\n5:47 Look Up at Night\n6:02 Big, Big Animals\n6:17 Little Duck Finds a Friend\n\nWatch more: Hey Kido playlists on our channel.\n\n#opposites #toddlerlearning #preschool\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp13_kindness_stories",
+   "title": "Stories for Kids | Moral Stories for Toddlers About Sharing, Saying Sorry & Kindness",
+   "buffer_post_id": "6b2e3e6d2b0a871074c25c57",
+   "playlist": "Stories & Bedtime | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Story time with Hey Kido! Gentle short stories for toddlers and preschoolers, each with a kind little lesson: saying sorry, taking turns, saying please and thank you, sharing, helping a friend, being brave, being gentle with animals, cleaning up and waiting patiently. The video ends with calm bedtime stories to say goodnight.\n\nChapters:\n0:00 Intro\n0:04 Little Duck Finds a Friend\n0:24 Bear Says Sorry\n0:45 Bunny Shares\n1:06 Cat and Dog Take Turns\n1:27 Thank You, Sheep\n1:48 Puppy Helps\n2:08 Brave Little Turtle\n2:29 The Magic Word Please\n2:50 Big Friend, Little Friend\n3:11 Lily and the Butterfly\n3:32 Sam Cleans Up\n3:52 Ana Shares Her Crayons\n4:13 Busy Bee\n4:34 Bunny Waits for a Carrot\n4:55 Owl Helps Kitten Home\n5:16 Thank You, Animals\n5:30 Time for Bed\n5:51 Look Up at Night\n6:06 Goodnight, Farm Animals\n\nWatch more: Hey Kido playlists on our channel.\n\n#storiesforkids #moralstories #toddlerlearning\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp14_colours_for_kids",
+   "title": "Colors for Kids | Learn Colours for Toddlers | Rainbow Colours, Colour Guessing Game",
+   "buffer_post_id": "6b2f8dcd9150bd720a9f9b88",
+   "playlist": "ABC & Colours | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Learn colours with Hey Kido! Toddlers and preschoolers learn red, orange, yellow, green, blue, purple, white, grey, brown, black and more: things that are each colour, the colours of the rainbow, and how mixing paint makes new colours (red and yellow make orange, blue and yellow make green, red and blue make purple). Play a colour guessing game, count apples and grapes, and enjoy a short story about sharing.\n\nChapters:\n0:00 Intro\n0:04 Rainbow Colours\n0:27 Learn Your Colours\n0:42 Learn Your Colours (part 2)\n0:57 Guess by Colour\n1:28 Red Things\n1:43 Blue Things\n1:57 Count to 6: Grapes\n2:21 Purple Things\n2:36 Yellow Things\n2:51 Mixing Colours\n3:06 Orange Things\n3:20 Green Things\n3:35 Guess the Colour Clue\n4:06 White Things\n4:21 Grey Things\n4:36 Brown Things\n4:50 Black and White\n5:05 Fruit Colours\n5:20 Colourful Food\n5:35 Count to 5: Apples\n5:56 Count to 4: Rainbows\n6:13 Bunny's Colour Walk\n\nWatch more: Hey Kido playlists on our channel.\n\n#colorsforkids #toddlerlearning #preschool\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp15_guess_the_animal_2",
+   "title": "Guess the Animal for Kids #2 | Animal Quiz for Toddlers | Farm, Wild, Ocean & Pet Animals",
+   "buffer_post_id": "6b30dfebcd21efd2627e1733",
+   "playlist": "Animals for Kids | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Guess the animal with Hey Kido! In this calm animal quiz for toddlers and preschoolers, look at the shadow, listen to the clue, shout your answer and then see the animal. Guess farm animals, safari animals, ocean animals, pets, animals that fly and forest animals, play a guess the animal sound game, and find out where animals live. Simple, true animal facts for little learners.\n\nChapters:\n0:00 Intro\n0:04 Farm Animals\n0:18 Guess the Farm Friend\n0:49 Wild Animals\n1:07 Guess the Safari Animal\n1:38 Under the Sea\n1:56 Guess the Ocean Animal\n2:26 Our Pets\n2:44 Guess My Pet\n3:15 Animals That Fly\n3:33 Guess Who Can Fly\n4:04 Forest Friends\n4:18 Guess the Forest Animal\n4:49 What Do Animals Say\n5:07 Guess the Animal Sound\n5:38 Where Do Animals Live\n5:53 Guess Who Lives Here\n6:23 Guess the Wild Animal\n6:54 Guess the Animal\n\nWatch more: Hey Kido playlists on our channel.\n\n#guesstheanimal #animalsforkids #toddlerlearning\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp16_counting_to_10",
+   "title": "Counting to 10 for Kids | Count to 10 with Ducks, Bees, Stars & Dinosaurs for Toddlers",
+   "buffer_post_id": "6b32339271989f3988103dc6",
+   "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Counting to 10 with Hey Kido! Toddlers and preschoolers count along from 1 to 8, 1 to 9 and 1 to 10 with cars, butterflies, turtles, dinosaurs, strawberries, fish, frogs, balloons, flowers, ducks, stars, apples and bees. Each number is shown big and clear, so little learners can count along on their fingers. A calm counting video for early maths.\n\nChapters:\n0:00 Intro\n0:04 Count to 6: Snakes\n0:27 Count to 7: Broccoli\n0:54 Count to 8: Cars\n1:24 Count to 8: Flying Butterflies\n1:54 Count to 8: Spaceships\n2:24 Count to 8: Slow Turtles\n2:53 Count to 8: Cookies\n3:23 Count to 8: Big Dinosaurs\n3:53 Count to 9: Strawberries\n4:26 Count to 9: Swimming Fish\n4:58 Count to 9: Frogs\n5:31 Count to 9: Party Balloons\n6:04 Count to 9: Spring Flowers\n6:37 Count to 10: Balls\n7:13 Count to 10: Little Ducks\n7:48 Count to 10: Twinkly Stars\n8:24 Count to 10: Red Apples\n9:00 Count to 10: Busy Bees\n\nWatch more: Hey Kido playlists on our channel.\n\n#countingto10 #learnnumbers #toddlerlearning\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  },
+  {
+   "id": "comp17_bedtime_stories",
+   "title": "Bedtime Stories for Kids | Calm Sleepy Stories for Toddlers with Moon, Owl & Teddy",
+   "buffer_post_id": "6b3383002e0f5d2fa06f64e0",
+   "playlist": "Stories & Bedtime | Hey Kido",
+   "playlist_added": false,
+   "status": "stock",
+   "description": "Bedtime stories with Hey Kido! Calm, gentle short stories for toddlers and preschoolers to watch before sleep: Bunny hops home to bed, Lily gets ready for bed, Ben counts sleepy sheep, Puppy gives a big yawn, Owl wakes up at night, Teddy sings a soft lullaby, and the forest and sea animals say goodnight. With quiet counting of moons, stars, teddy bears and owls in between. Sweet dreams!\n\nChapters:\n0:00 Intro\n0:04 Day and Night\n0:18 Time for Bed\n0:39 Bunny's Bedtime\n1:00 Lily Gets Ready for Bed\n1:21 Ben Can't Sleep\n1:42 Count to 3: Moons\n1:56 Sleepy Puppy\n2:17 Owl Stays Up\n2:38 Hello, Moon\n2:59 Look Up at Night\n3:14 Goodnight, Sea Friends\n3:34 Teddy's Lullaby\n3:55 Count to 10: Twinkly Stars\n4:31 Goodnight, Forest\n4:52 Duck Says Goodnight\n5:13 Count to 4: Teddy Bears\n5:30 Count to 5: Owls\n5:51 Count to 6: Stars\n6:15 Goodnight, Farm Animals\n\nWatch more: Hey Kido playlists on our channel.\n\n#bedtimestories #storiesforkids #toddlerlearning\n\nIllustrations: Twemoji (CC-BY 4.0).",
+   "note": "2026-12-31: Buffer free plan stopped automatic YouTube publishing; Buffer post moved to draft. Upload via Zapier per RUNBOOK_DAILY.md."
+  }
+ ],
+ "cartoons": [
+  {
+   "id": "pebble_e01",
+   "series": "pebble",
+   "episode": 1,
+   "title": "Pebble Makes a Friend",
+   "status": "published",
+   "seconds": 119,
+   "publish_at": "2026-12-09T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b190d5e15c75033616e061e",
+   "playlist_added": false,
+   "youtube_id": "SlAMQqT7JH4"
+  },
+  {
+   "id": "ruby_e01",
+   "series": "ruby",
+   "episode": 1,
+   "title": "Hello, Moon!",
+   "status": "published",
+   "seconds": 122,
+   "publish_at": "2026-12-10T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1956ffdbd5153a0d93e02b",
+   "playlist_added": false,
+   "youtube_id": "oOc7U6Y8UO0"
+  },
+  {
+   "id": "rex_e01",
+   "series": "rex",
+   "episode": 1,
+   "title": "Rex Learns to Roar Softly",
+   "status": "published",
+   "seconds": 126,
+   "publish_at": "2026-12-11T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1aaad6619aa8b764fd5d4a",
+   "playlist_added": false,
+   "youtube_id": "XEFnF8R9FqY"
+  },
+  {
+   "id": "bibi_e01",
+   "series": "bibi",
+   "episode": 1,
+   "title": "All Aboard, Bibi!",
+   "status": "published",
+   "seconds": 127,
+   "publish_at": "2026-12-23T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1bfb07c493c6a0e725b5e3",
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error",
+   "youtube_id": "WaOAUl-2b_4"
+  },
+  {
+   "id": "pebble_e02",
+   "series": "pebble",
+   "episode": 2,
+   "title": "Sharing Is Fun",
+   "status": "published",
+   "seconds": 121,
+   "publish_at": "2026-12-13T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1d4a9deb81417f370ec4e0",
+   "playlist_added": false,
+   "youtube_id": "vC9S1ECWRwc"
+  },
+  {
+   "id": "ruby_e02",
+   "series": "ruby",
+   "episode": 2,
+   "title": "Sunny Is So Hot",
+   "status": "published",
+   "seconds": 125,
+   "publish_at": "2026-12-14T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1e9df02efac0defc1cc4cc",
+   "playlist_added": false,
+   "youtube_id": "I0BIayIVAQY"
+  },
+  {
+   "id": "nova_e01",
+   "series": "nova",
+   "episode": 1,
+   "title": "Meet Nova the Robot",
+   "status": "published",
+   "seconds": 120,
+   "publish_at": "2026-12-21T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b1fee4a42a6f4d895568e33",
+   "playlist_added": true,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error",
+   "youtube_id": "i33wyreBeoY"
+  },
+  {
+   "id": "pebble_e03",
+   "series": "pebble",
+   "episode": 3,
+   "title": "Tuck Takes His Time",
+   "status": "published",
+   "seconds": 131,
+   "publish_at": "2026-12-17T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2145de18da75b414da36fc",
+   "playlist_added": false,
+   "youtube_id": "1QAdauR0LSM"
+  },
+  {
+   "id": "ruby_e03",
+   "series": "ruby",
+   "episode": 3,
+   "title": "Counting Stars",
+   "status": "published",
+   "seconds": 120,
+   "publish_at": "2026-12-28T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2293004ddd7dad6789d31f",
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error",
+   "youtube_id": "pQp5mJgggmM"
+  },
+  {
+   "id": "rex_e02",
+   "series": "rex",
+   "episode": 2,
+   "title": "Nessa's Long Neck",
+   "status": "published",
+   "seconds": 119,
+   "publish_at": "2026-12-19T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b23e6599589d1069e60a2fc",
+   "playlist_added": false,
+   "youtube_id": "0Tq55lIaDao"
+  },
+  {
+   "id": "bibi_e02",
+   "series": "bibi",
+   "episode": 2,
+   "title": "Carlo Slows Down",
+   "status": "published",
+   "seconds": 122,
+   "publish_at": "2026-12-20T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2534463eb12fc3b6f54e2b",
+   "playlist_added": false,
+   "youtube_id": "ddWrG4pEkro"
+  },
+  {
+   "id": "nova_e02",
+   "series": "nova",
+   "episode": 2,
+   "title": "What Is AI?",
+   "status": "published",
+   "seconds": 122,
+   "publish_at": "2026-12-22T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2685fabd21f8f7dd1da5eb",
+   "playlist_added": true,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error",
+   "youtube_id": "fwId8g-XMUk"
+  },
+  {
+   "id": "pebble_e04",
+   "series": "pebble",
+   "episode": 4,
+   "title": "The Lost Ball",
+   "status": "published",
+   "seconds": 132,
+   "publish_at": "2026-12-25T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b27daa8cdca2b4c2a89c3ff",
+   "playlist_added": false,
+   "note": "rescheduled 2026-12-21 after Buffer daily-limit error",
+   "youtube_id": "0vQ7V-X_ZXc"
+  },
+  {
+   "id": "nova_e03",
+   "series": "nova",
+   "episode": 3,
+   "title": "Learning From Examples",
+   "status": "published",
+   "seconds": 129,
+   "publish_at": "2026-12-24T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b292900a4e740bf158c1537",
+   "playlist_added": true,
+   "youtube_id": "dE22YoqdPlY"
+  },
+  {
+   "id": "nova_e04",
+   "series": "nova",
+   "episode": 4,
+   "title": "Nova Sorts the Fruit",
+   "status": "published",
+   "seconds": 127,
+   "publish_at": "2026-12-26T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2a7ac9bd52f7526cbfddad",
+   "playlist_added": true,
+   "youtube_id": "-J2c60zSaDg"
+  },
+  {
+   "id": "nova_e05",
+   "series": "nova",
+   "episode": 5,
+   "title": "What Comes Next?",
+   "status": "published",
+   "seconds": 116,
+   "publish_at": "2026-12-29T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2bce2a7817c3b69cbc55eb",
+   "playlist_added": true,
+   "youtube_id": "RAe4KlIl088"
+  },
+  {
+   "id": "ruby_e04",
+   "series": "ruby",
+   "episode": 4,
+   "title": "Home Sweet Earth",
+   "status": "stock",
+   "seconds": 121,
+   "publish_at": "2026-12-30T17:30",
+   "how": "buffer",
+   "buffer_post_id": "6b2d219f2880381f195d6307",
+   "playlist_added": false,
+   "note": "Never published (Buffer daily limit 12-30, then Buffer free plan stopped YouTube publishing). Upload via Zapier on the next story day."
+  },
+  {
+   "id": "nova_e06",
+   "series": "nova",
+   "episode": 6,
+   "title": "How Does AI See? AI for Kids – Nova Robot Ep 6 (Ages 4–8)",
+   "status": "published",
+   "seconds": 138,
+   "publish_at": "2026-12-31T18:05",
+   "how": "zapier",
+   "playlist_added": true,
+   "note": "Uploaded 2026-12-31 via Zapier youtube_upload_video (public), with hi/ur titles.",
+   "youtube_id": "txILcqDtfN4"
+  }
+ ],
+ "upload_rules": {
+  "how": "Zapier YouTube (youtube_upload_video, public, made_for_kids true). Buffer's free plan refuses automatic YouTube publishing since 2026-12-30.",
+  "max_long_uploads_per_day": 1,
+  "run_time": "17:23 Asia/Taipei (uploads go public immediately)",
+  "weekly_rotation": {
+   "Mon": "new Nova episode",
+   "Tue": "learning compilation (stock)",
+   "Wed": "new Nova episode",
+   "Thu": "story episode (other series, in turn)",
+   "Fri": "new Nova episode",
+   "Sat": "marathon (6 episodes joined)",
+   "Sun": "learning compilation (stock)"
+  },
+  "see": "RUNBOOK_DAILY.md"
+ },
+ "marathons": [
+  {
+   "id": "nova_marathon_01",
+   "episodes": [
+    "nova_e01",
+    "nova_e02",
+    "nova_e03",
+    "nova_e04",
+    "nova_e05",
+    "nova_e06"
+   ],
+   "seconds": 752,
+   "status": "stock",
+   "chapters": "0:00 Meet Nova the Robot\n1:59 What Is AI?\n4:01 Learning From Examples\n6:10 Nova Sorts the Fruit\n8:17 What Comes Next?\n10:13 How Nova Sees"
+  }
+ ],
+ "playlists": {
+  "AI for Kids with Nova the Robot | Hey Kido": "PLCE4xUUmnD8w",
+  "Counting for Kids | Learn Numbers with Hey Kido": "PLBJeWZbyDKA4",
+  "Learning Shorts for Toddlers | Hey Kido": "PLSO4Rurdb_WA"
+ }
 }

@@ -1,5 +1,8 @@
 # Hey Kido – weekly full-length video (one per week, released on Sunday) (runs between 5 pm and 5 am Taipei only)
 
+> **2026-12-31: Buffer can no longer publish to YouTube. Rendering steps here still apply, but scheduling, titles, uploading and playlists now follow RUNBOOK_DAILY.md (Zapier, one upload a day, keyword-first titles). Where this file says Buffer, use RUNBOOK_DAILY.md.**
+
+
 One run = one new full-length landscape compilation (about 5–10 minutes), scheduled on YouTube
 through **Buffer** for the next evening. Shorts keep going through Metricool (see RUNBOOK.md); do not touch them here.
 
