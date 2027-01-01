@@ -904,7 +904,7 @@
    "publish_at": "2026-12-10T19:30",
    "buffer_post_id": "6b1923718d93045528a6e4b1",
    "playlist": "Counting for Kids | Learn Numbers with Hey Kido",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "mmyLlmUn_wE",
    "status": "published"
   },
@@ -1071,7 +1071,7 @@
    "publish_at": "2026-12-09T17:30",
    "how": "buffer",
    "buffer_post_id": "6b190d5e15c75033616e061e",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "SlAMQqT7JH4"
   },
   {
@@ -1084,7 +1084,7 @@
    "publish_at": "2026-12-10T17:30",
    "how": "buffer",
    "buffer_post_id": "6b1956ffdbd5153a0d93e02b",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "oOc7U6Y8UO0"
   },
   {
@@ -1299,6 +1299,19 @@
    "playlist_added": true,
    "note": "Uploaded 2026-12-31 via Zapier youtube_upload_video (public), with hi/ur titles.",
    "youtube_id": "txILcqDtfN4"
+  },
+  {
+   "id": "nova_e07",
+   "series": "nova",
+   "episode": 7,
+   "title": "How Does AI Listen? AI for Kids – Nova Robot Ep 7 (Ages 4–8)",
+   "status": "published",
+   "seconds": 127,
+   "publish_at": "2027-01-01T17:45",
+   "how": "zapier",
+   "playlist_added": true,
+   "youtube_id": "QxyUTIet4sw",
+   "note": "Uploaded 2027-01-01 via Zapier youtube_upload_video (public), with hi/ur localizations."
   }
  ],
  "upload_rules": {
@@ -1335,6 +1348,8 @@
  "playlists": {
   "AI for Kids with Nova the Robot | Hey Kido": "PLCE4xUUmnD8w",
   "Counting for Kids | Learn Numbers with Hey Kido": "PLBJeWZbyDKA4",
-  "Learning Shorts for Toddlers | Hey Kido": "PLSO4Rurdb_WA"
+  "Learning Shorts for Toddlers | Hey Kido": "PLSO4Rurdb_WA",
+  "Pebble & Friends – Kids Cartoon Stories | Hey Kido": "PLWEEnK94CoCs",
+  "Rocket Ruby – Space Cartoon for Kids | Hey Kido": "PLYgYbVvXpDRw"
  }
 }
