@@ -1,0 +1,386 @@
+{
+ "id": "nova_e07",
+ "series": "nova",
+ "title": "How Nova Listens",
+ "next": "Oops! Nova Makes a Mistake",
+ "scenes": [
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "left"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "pop"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "One morning, Mia and Leo whispered hello to Nova."
+    },
+    {
+     "who": "Nova",
+     "text": "Hello, Mia! Hello, Leo!",
+     "action": "spin"
+    },
+    {
+     "who": "Leo",
+     "text": "Wow! How did you hear us?",
+     "action": "hop"
+    },
+    {
+     "who": "Nova",
+     "text": "I have a microphone. It works a little bit like ears.",
+     "show": [
+      {
+       "icon": "1f3a4",
+       "x": 0.38,
+       "y": 0.2,
+       "size": 0.14
+      },
+      {
+       "icon": "1f442",
+       "x": 0.62,
+       "y": 0.2,
+       "size": 0.14
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Can you touch your ears like me? Ear, ear!",
+     "action": "wiggle"
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Leo",
+     "text": "But what is a sound, Nova?"
+    },
+    {
+     "who": "Nova",
+     "text": "When things shake very fast, they make sound.",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f3b5",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Nova",
+     "text": "Put your hand on your neck and hum. Hmmmm.",
+     "show": [
+      {
+       "icon": "1f3b5",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "It tickles! My neck is shaking!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "The shaking moves through the air, all the way to our ears."
+    },
+    {
+     "who": "Nova",
+     "text": "My microphone catches that shaking, and my computer listens.",
+     "show": [
+      {
+       "icon": "1f3a4",
+       "x": 0.38,
+       "y": 0.2,
+       "size": 0.14
+      },
+      {
+       "icon": "1f4bb",
+       "x": 0.62,
+       "y": 0.2,
+       "size": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "Leo",
+     "text": "Let's play a sound game! Nova, what is this?",
+     "action": "wiggle"
+    },
+    {
+     "who": "Narrator",
+     "text": "Leo said: Moo!"
+    },
+    {
+     "who": "Nova",
+     "text": "That sounds like a cow!",
+     "show": [
+      {
+       "icon": "1f42e",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Mia",
+     "text": "Now me! Quack, quack!",
+     "action": "hop"
+    },
+    {
+     "who": "Nova",
+     "text": "A duck! Can you say quack, quack with Mia?",
+     "action": "spin",
+     "show": [
+      {
+       "icon": "1f986",
+       "x": 0.5,
+       "y": 0.2,
+       "size": 0.15
+      }
+     ]
+    },
+    {
+     "who": "Leo",
+     "text": "How do you know which sound it is?"
+    },
+    {
+     "who": "Nova",
+     "text": "People let me hear lots and lots of examples. That's how I learned."
+    }
+   ]
+  },
+  {
+   "bg": "sky",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f4ac",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 0.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "Mia",
+     "text": "Can you understand words too?"
+    },
+    {
+     "who": "Nova",
+     "text": "Yes. Voice helpers turn the sounds we say into words.",
+     "action": "spin"
+    },
+    {
+     "who": "Nova",
+     "text": "This is called speech recognition. It's a long name!"
+    },
+    {
+     "who": "Leo",
+     "text": "Speech... recog... nition!",
+     "action": "hop"
+    },
+    {
+     "who": "Narrator",
+     "text": "Then Mia and Leo both talked at the same time, very loudly."
+    },
+    {
+     "who": "Nova",
+     "text": "Oh dear. Too much noise! I could not understand.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Nova",
+     "text": "When it's noisy, I can get words wrong. One at a time helps me."
+    }
+   ]
+  },
+  {
+   "bg": "candy",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "1f512",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 0.14
+    }
+   ],
+   "lines": [
+    {
+     "who": "Mia",
+     "text": "Nova, can I tell a voice helper anything?"
+    },
+    {
+     "who": "Nova",
+     "text": "Safety tip! Never say secrets, your address or passwords to a computer.",
+     "action": "spin"
+    },
+    {
+     "who": "Nova",
+     "text": "Always ask a grown-up before you talk to a voice helper."
+    },
+    {
+     "who": "Leo",
+     "text": "And a voice helper is a machine, not a person, right?"
+    },
+    {
+     "who": "Nova",
+     "text": "That's right! It's a helpful tool, and it can make mistakes.",
+     "action": "hop"
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "cast": [
+    {
+     "name": "Mia",
+     "x": 0.15,
+     "enter": "none"
+    },
+    {
+     "name": "Nova",
+     "x": 0.5,
+     "enter": "none"
+    },
+    {
+     "name": "Leo",
+     "x": 0.85,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "icon": "2b50",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 0.2
+    },
+    {
+     "icon": "1f319",
+     "x": 0.72,
+     "y": 0.13,
+     "size": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Narrator",
+     "text": "At bedtime, the three friends remembered what they learned."
+    },
+    {
+     "who": "Mia",
+     "text": "Sound is made when things shake.",
+     "action": "hop"
+    },
+    {
+     "who": "Leo",
+     "text": "Nova listens with a microphone, a bit like ears.",
+     "action": "wiggle"
+    },
+    {
+     "who": "Nova",
+     "text": "And I hear best when it is quiet, one voice at a time.",
+     "action": "spin"
+    },
+    {
+     "who": "Narrator",
+     "text": "What quiet sounds can you hear right now? Bye bye for now!"
+    }
+   ]
+  }
+ ]
+}
