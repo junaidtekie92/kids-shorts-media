@@ -914,7 +914,7 @@
    "publish_at": "2026-12-11T19:30",
    "buffer_post_id": "6b1a75499e60d6d5f6957030",
    "playlist": "Animals for Kids | Hey Kido",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "vYJFxbdlEXU",
    "status": "published"
   },
@@ -924,7 +924,7 @@
    "publish_at": "2026-12-12T19:30",
    "buffer_post_id": "6b1bc5bafed779e3434af2aa",
    "playlist": "Animals for Kids | Hey Kido",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "dsExUuDbko8",
    "status": "published"
   },
@@ -1097,7 +1097,7 @@
    "publish_at": "2026-12-11T17:30",
    "how": "buffer",
    "buffer_post_id": "6b1aaad6619aa8b764fd5d4a",
-   "playlist_added": false,
+   "playlist_added": true,
    "youtube_id": "XEFnF8R9FqY"
   },
   {
@@ -1341,8 +1341,15 @@
     "nova_e06"
    ],
    "seconds": 752,
-   "status": "stock",
-   "chapters": "0:00 Meet Nova the Robot\n1:59 What Is AI?\n4:01 Learning From Examples\n6:10 Nova Sorts the Fruit\n8:17 What Comes Next?\n10:13 How Nova Sees"
+   "status": "published",
+   "chapters": "0:00 Meet Nova the Robot\n1:59 What Is AI?\n4:01 Learning From Examples\n6:10 Nova Sorts the Fruit\n8:17 What Comes Next?\n10:13 How Nova Sees",
+   "youtube_id": "T__5jwS-fJM",
+   "publish_at": "2027-01-02T17:30",
+   "how": "zapier",
+   "playlist_added": true,
+   "title": "AI for Kids – Nova Robot Episodes 1–6 (12 min) | Learn AI for Kids",
+   "mp4": "videos/cartoons/nova_marathon_01.mp4",
+   "playlist": "AI for Kids with Nova the Robot | Hey Kido"
   }
  ],
  "playlists": {
@@ -1350,6 +1357,8 @@
   "Counting for Kids | Learn Numbers with Hey Kido": "PLBJeWZbyDKA4",
   "Learning Shorts for Toddlers | Hey Kido": "PLSO4Rurdb_WA",
   "Pebble & Friends – Kids Cartoon Stories | Hey Kido": "PLWEEnK94CoCs",
-  "Rocket Ruby – Space Cartoon for Kids | Hey Kido": "PLYgYbVvXpDRw"
+  "Rocket Ruby – Space Cartoon for Kids | Hey Kido": "PLYgYbVvXpDRw",
+  "Little Rex – Dinosaur Cartoon for Kids | Hey Kido": "PLWAeNfgpyKCA",
+  "Animals for Kids | Hey Kido": "PLHFqAfYUCAtc"
  }
 }
